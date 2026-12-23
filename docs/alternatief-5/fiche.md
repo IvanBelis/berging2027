@@ -1,55 +1,61 @@
 # Alternatief 5 — "Salie 3-Kast + Hoek"
 
-> **Variant op Alternatief 4 met 1 gerichte aanpassing:** langs de **Blinde muur** staan **3 plafondhoge kasten** (`52 + 40 + 40 cm`) i.p.v. 2; de kleine `38 cm` voorraaddeur onder het aanrecht vervalt en het eiken aanrecht wordt kleiner (`70 × 76 cm`). De **hoekkast**, **waskolom naast de garagedeur (`15 cm` vrije wand, zonder nis-licht)**, **extra kast (`75 × 50 cm`) links van de buitendeur**, **ingefreesde grepen** en **enkele handdoekstang** blijven identiek aan Alternatief 4.
+> **Variant op Alternatief 4 (`3 × 40 = 120 cm`, dieptes `60 / 60 / 40 cm`, volledig greeploos, open wand boven eiken tablet + hangende bovenkasten):** langs de **Blinde muur** staan **3 gelijke plafondhoge kasten** (`40 + 40 + 40 = 120 cm`): **bezemkast (`40 × 60 cm`)** en **Voorraad 1 (`40 × 60 cm`)** op `60 cm` diep, gevolgd door **Voorraad 2 (`40 × 40 cm`)** op `40 cm` diep (`20 cm` terugliggend). Boven wasmachine en droger ligt enkel een **`3 cm` eiken tablet (`134 × 70 cm`)** met daarboven **`45 cm` volledig open zandbeige muur** en **hangende salie bovenkasten (`40 cm` diep, `H 173–248 cm`)**. Alle kasten en lades hebben een **visueel onzichtbare verdekte greepopening** in dezelfde matte saliekleur `#B4BCA4`.
 >
-> *Status:* alle **4 schaaltekeningen** én de **2 foto-impressies** (`impressie-1.png` en `impressie-2.png`, `1248 × 832` PNG) zijn compleet, opgenomen in `index.html` en gepubliceerd in `docs/`.
+> *Status:* alle **4 schaaltekeningen**, beide **3D-maatvaste foto-impressies** (`1248 × 832` PNG) en de galerij zijn bijgewerkt in `alternatieven/` en gepubliceerd naar `docs/` (GitHub Pages).
 
 ---
 
-## 1. Bouwkundig aandachtspunt (`26 cm` opening!)
+## 1. Bouwkundige aandachtspunten (`39,4 cm` diag. opening & `3 cm` deurspeling)
 
-> **Let op (duidelijk zichtbaar op [plattegrond.svg](plattegrond.svg) en [aanzicht-garagemuur.svg](aanzicht-garagemuur.svg)):**
-> Doordat de **3e plafondhoge kast (`Voorraad 2`, `x = 99..139`, `50 cm` diep, `H 248 cm`)** precies tot aan de lijn van de **`70 cm` diepe waskolom (`x = 139..209, y = 76..210, H 248 cm`)** doorloopt, blijft in de **voorgrond** nog maar een opening van **`26 cm`** (`y = 50..76 cm`) over tussen beide hoge kasten *(vergroot t.o.v. `10 cm` door de vrije wand naast de garagedeur te versmallen van `31 cm` naar `15 cm`)*.
+> **1. Hoekopening (`16 × 36 cm` — `39,4 cm` diagonaal, duidelijk ruimer dan `30,5 cm`):**
+> Door **Voorraadkast 2** te versmallen in diepte naar **`40 cm`** ontstaat tussen `(123, 40)` en de `70 cm` diepe waskolom `(139, 76)`:
+> - **Recht van voren (X):** **`16 cm`** (`x = 123..139 cm`)
+> - **In diepte (Y):** **`36 cm`** (`y = 40..76 cm`, **`+10 cm` winst**)
+> - **Diagonaal vrij:** `√(16² + 36²) =` **`39,4 cm`** (~`39,5 cm` — bijna `+9 cm` ruimer!)
 >
-> Het **`70 × 76 cm` eiken aanrecht**, de **onderliggende hoekkast**, het **pegboard**, de **2 zwevende planken** en de **enkele handdoekstang** blijven daardoor in 3D beperkt bereikbaar vanuit de kamer.
+> **2. Buitendeur-speling (`3 cm` bij `60 cm` diepe kasten, `23 cm` bij `40 cm` diepe Voorraad 2):**
+> - Langs Bezemkast & Voorraad 1 (`x = 0..83, y = 0..60`): **`3 cm` vrij** (vlak deurblad; discrete vloerstopper bij `~88–90°` aanbevolen).
+> - Langs Voorraad 2 (`x = 83..123, y = 0..40`): **`23 cm` vrij** — precies ter hoogte van de deurklink (`x ≈ 92–100 cm`), zodat de klink volledig vrij in de nis valt!
+> - Scharnier van Voorraad 2 zit links (`x = 83`) met **`86°`-begrenzer** zodat de deur vrij langs het `20 cm` uitstekende zijpaneel van Voorraad 1 opent en vrij blijft van de waskolom.
 
 ---
 
 ## 2. Foto-impressies & schaaltekeningen (`1 cm = 2 px`)
 
-### 2.0 Foto-impressies (`1248 × 832` PNG)
+### 2.0 Foto-impressies (`1248 × 832` PNG, 3D-maatvast)
 
 ![Impressie 1 Alternatief 5 — zicht vanuit keukendeur](impressie-1.png)
 
-*Impressie 1: zicht vanuit de keukendeur met de 3 plafondhoge salie kasten langs de Blinde muur, de smalle opening naar de `70 × 76 cm` hoek, waskolom zonder nis-licht en `15 cm` vrije wand naast de garagedeur.*
+*Impressie 1: schaalgetrouw zicht vanuit de keukendeur met de **`20 cm` dieptesprong** (`60 / 60 / 40 cm`), **`3 cm` speling** bij de enkele glazen buitendeur, **volledig greeploze matte salie fronten**, **open zandbeige wand boven het eiken tablet** en **`40 cm` diepe hangende bovenkasten** (zonder verlichting eronder).*
 
-![Impressie 2 Alternatief 5 — zicht vanuit buitendeur](impressie-2.png)
+![Impressie 2 Alternatief 5 — diagonaal zicht op dieptesprong & open wand](impressie-2.png)
 
-*Impressie 2: zicht diagonaal vanuit de buitendeur op de 3 plafondhoge kasten, de smalle nis-opening met pegboard en de waskolom zonder verlichting. (Voor exacte schaalverhoudingen van de **`26 cm` opening** zijn [plattegrond.svg](plattegrond.svg) en [aanzicht-garagemuur.svg](aanzicht-garagemuur.svg) leidend.)*
+*Impressie 2: diagonaal zicht vanaf het eiken kozijn van de buitendeur op de **`20 cm` terugliggende Voorraad 2** (`40 cm` diep), de **`39,4 cm` diagonale onderopening (`16 × 36 cm`)**, de **volledig open muur** tot in de hoek (pegboard, 2 planken & bronzen stang vol zichtbaar) en de 4 **hangende bovenkasten (`40 cm` diep)**.*
 
 ### 2.1 Plattegrond (`plattegrond.svg`)
 
 ![Plattegrond Alternatief 5 — Salie 3-Kast + Hoek](plattegrond.svg)
 
-*Oorsprong `(x = 0, y = 0)` is de binnenhoek Buitenmuur / Blinde muur. De rode markering toont de **`26 cm` opening** (`y = 50..76 cm`) tussen Voorraad 2 en de waskolom. De vrije doorgang tussen waskolom (`y = 76..210`) en extra kast (`y = 207..282`) bedraagt **`89 cm`** (met `3 cm` lichte overlap in lengte).*
+*Oorsprong `(x = 0, y = 0)` is de binnenhoek Buitenmuur / Blinde muur. De rode markering toont de **`39,4 cm` diagonale opening (`16 × 36 cm`)** tussen `(123, 40)` en `(139, 76)`. De vrije doorgang tussen waskolom (`y = 76..210`) en extra kast (`y = 207..282`) bedraagt **`89 cm`** (met `3 cm` lichte overlap in lengte).*
 
 ### 2.2 Vooraanzicht Blinde muur (`aanzicht-blinde-muur.svg`)
 
 ![Vooraanzicht Blinde muur Alternatief 5 — Salie 3-Kast + Hoek](aanzicht-blinde-muur.svg)
 
-*Doorsnede op `y = 76 cm` (`209 × 248 cm`): `52 cm` bezemkast, `40 cm` Voorraad 1, `40 cm` Voorraad 2 (symmetrisch gepaarde verticale eiken grepen) en de kleinere `70 × 76 cm` hoekkast met 2 smalle planken (`55 cm`) en enkele bronzen handdoekstang (`46 cm`).*
+*Doorsnede op `y = 76 cm` (`209 × 248 cm`): `3 cm` paslat (`60d`), **`40 × 60` bezemkast, `40 × 60` Voorraad 1 en `40 × 40` Voorraad 2 (`20 cm` terugliggend)** — samen `120 cm` met onzichtbare verdekte schaduwvoegen in dezelfde saliekleur — gevolgd door de **`86 × 76 cm` L-hoekkast** met 2 planken (`65 cm`) en enkele bronzen handdoekstang (`52 cm`).*
 
 ### 2.3 Vooraanzicht Garagemuur (`aanzicht-garagemuur.svg`)
 
 ![Vooraanzicht Garagemuur Alternatief 5 — Salie 3-Kast + Hoek](aanzicht-garagemuur.svg)
 
-*Waskolom (`134 cm`, open eiken nis zonder licht, ingefreesde onderlijst `H 173 cm`), **`15 cm` vrije wand** en garagedeur. Links de `70 × 76 cm` hoekkast met daarop een **halftransparante, gestippelde voorgrond-overlay van Voorraadkast 2 (`50 cm` diep, `H 248 cm`)**, zodat de echte **`26 cm` opening** (`y = 50..76 cm`) op schaal zichtbaar is.*
+*Waskolom onder (`H 0–128 cm`, `70 cm` diep), **`45 cm` volledig open zandbeige wand** boven het `3 cm` eiken tablet, **`40 cm` diepe hangende bovenkasten (`H 173–248 cm`)** met terugliggende onderlijst, **`15 cm` vrije wand** en garagedeur. Links de `86 × 76 cm` L-hoekkast met halftransparante voorgrond-overlay van Voorraadkast 2 (`40 cm` diep, `16 cm` vóór de waskast), zodat de **`36 cm` diepte-opening (`39,4 cm` diagonaal)** op schaal zichtbaar is.*
 
 ### 2.4 Vooraanzicht Buitenmuur (`aanzicht-buitenmuur.svg`)
 
 ![Vooraanzicht Buitenmuur Alternatief 5 — Salie 3-Kast + Hoek](aanzicht-buitenmuur.svg)
 
-*Identiek aan Alternatief 4: behouden Open kast (`40 × 60`), extra plafondhoge salie kast (`75 × 50 cm`) links van de deur, `40 cm` vrije wand met schakelaar, enkele glazen buitendeur (`104 cm`), `13 cm` vrij en zijpaneel van de `52 × 50 cm` bezemkast.*
+*Behouden Open kast (`40 × 60`), extra plafondhoge greeploze salie kast (`75 × 50 cm`) links van de deur, `40 cm` vrije wand met schakelaar, enkele glazen buitendeur (`104 cm`), **`3 cm` vrij** en zijpaneel van de **`60 cm` diepe** bezemkast.*
 
 ---
 
@@ -59,54 +65,50 @@
 
 | Segment (`x`, in cm) | Breedte | Diepte | Hoogte | Element & invulling |
 | :--- | :---: | :---: | :---: | :--- |
-| `0 – 3` | 3 cm | 50 cm | 248 cm | Paslat gedempt salie |
-| `3 – 55` | **52 cm** | 50 cm | 248 cm | **Plafondhoge bezemkast** (`1` deur, verticale ingefreesde eiken greep rechts): laadpunt steelstofzuiger, bezem/dweil, losse strijkplank |
-| `55 – 57` | 2 cm | 50 cm | 248 cm | Paslat gedempt salie |
-| `57 – 97` | **40 cm** | 50 cm | 248 cm | **Plafondhoge voorraadkast 1** (`1` deur, verticale ingefreesde eiken greep rechts) |
-| `97 – 99` | 2 cm | 50 cm | 248 cm | Paslat gedempt salie |
-| `99 – 139` | **40 cm** | 50 cm | 248 cm | **Plafondhoge voorraadkast 2** (`1` deur, verticale ingefreesde eiken greep links — symmetrisch met Voorraad 1) |
-| `139 – 209` | **70 cm** | **76 cm** | 92 cm | **Kleinere hoekkast + kleiner eiken aanrecht** (ingefreesde greep bovenaan, doorlopende L-legplanken, 2 planken `55 cm` op `H 150`/`185 cm`, enkele bronzen stang `46 cm` op `H 142 cm`, `Ø 10 cm` buis in `10 cm` schacht) — **`26 cm` opening voorzijde!** |
+| `0 – 3` | 3 cm | **60 cm** | 248 cm | Paslat gedempt salie (draairuimte linkerdeur langs Buitenmuur) |
+| `3 – 43` | **40 cm** | **60 cm** | 248 cm | **Plafondhoge bezemkast** (`1` deur, scharnier links, verdekte salie greepopening): steelstofzuiger, bezem/dweil, losse strijkplank |
+| `43 – 83` | **40 cm** | **60 cm** | 248 cm | **Plafondhoge voorraadkast 1** (`1` deur, scharnier links, verdekte salie greepopening) |
+| `83 – 123` | **40 cm** | **40 cm** | 248 cm | **Plafondhoge voorraadkast 2** (`20 cm` terugliggend, `1` deur, scharnier links op `x = 83` met `86°`-begrenzer, verdekte salie greepopening) |
+| `123 – 209` | **86 cm** | **40 / 76 cm** | 92 cm | **L-hoekkast + eiken aanrecht** (`16 × 40 cm` voorstrook + `70 × 76 cm` hoekdeel, verdekte horizontale schaduwvoeg, `36 cm` draaideur op `x = 139, y = 40..76` of L-vouwdeur `16 + 36 cm`, doorlopende L-legplanken, 2 planken `65 cm` op `H 150`/`185 cm`, enkele bronzen stang `52 cm` op `H 142 cm`, `Ø 10 cm` buis in `10 cm` schacht) — **`39,4 cm` diag. opening (`16 × 36 cm`)!** |
 
-*Somcontrole Blinde muur:* `3 + 52 + 2 + 40 + 2 + 40 + 70 = 209 cm`.
-*Speling buitendeur:* `63 − 50 = 13 cm` vrij langs de volledige Blinde muur.
+*Somcontrole Blinde muur:* `3 + 40 + 40 + 40 + 86 = 209 cm` *(de 3 kasten samen exact `120 cm`, directe aansluiting met normale `2–3 mm` deurvoeg zonder brede tussenpaslatten)*.
+*Speling buitendeur:* **`3 cm` vrij** langs Bezemkast & Voorraad 1 (`60 cm` diep) en **`23 cm` vrij** langs Voorraad 2 (`40 cm` diep, ruimte voor deurklink).
 
 ### 3.2 Garagemuur, Buitenmuur & Keukenmuur
 
-Volledig gelijk aan [Alternatief 4](../alternatief-4/fiche.md):
-- **Garagemuur (`325 cm`):** `76 cm` hoekwerkblad (`y = 0..76`, pegboard `44 × 56 cm`), `67 cm` droogkast (`y = 76..143`), `67 cm` wasmachine (`y = 143..210`) in plafondhoge waskolom **zonder nis-licht** met **ingefreesde onderlijst op `H 173 cm`**, **`15 cm` vrije wand** (`y = 210..225`), garagedeur (`97 cm` incl. kozijn, `82 cm` opening), `3 cm*` eindstrook (`*6 cm` in deursom `328 cm`).
-- **Buitenmuur (`325 cm`):** `50 cm` zijwand bezemkast, `13 cm` vrij, `104 cm` enkele glazen buitendeur, `40 cm` vrij met schakelaar, **`75 × 50 cm` extra plafondhoge salie kast** (voorraad + medicijnvak), `3 cm` paslat, `40 × 60 cm` te behouden Open kast.
+- **Garagemuur (`325 cm`):** `76 cm` hoekwerkblad (`y = 0..76`, pegboard `44 × 56 cm`), `67 cm` droogkast (`y = 76..143`) en `67 cm` wasmachine (`y = 143..210`) in **`70 cm` diepe onderkast (`H 0–128 cm`)** met `3 cm` eiken tablet, **`45 cm` volledig open zandbeige wand (`H 128–173 cm`, géén zij-/achterwanden)** en **4 hangende salie bovenkasten (`40 cm` diep, `H 173–248 cm`, terugliggende onderlijst, geen licht)**, **`15 cm` vrije wand** (`y = 210..225`), garagedeur (`97 cm` incl. kozijn, `82 cm` opening), `3 cm*` eindstrook (`*6 cm` in deursom `328 cm`).
+- **Buitenmuur (`325 cm`):** **`60 cm` zijwand bezemkast**, **`3 cm` vrij**, `104 cm` enkele glazen buitendeur, `40 cm` vrij met schakelaar, **`75 × 50 cm` extra plafondhoge greeploze salie kast** (voorraad + medicijnvak), `3 cm` paslat, `40 × 60 cm` te behouden Open kast.
 - **Keukenmuur (`209 cm`):** `60 cm` diepte Open kast, `97 cm` keukendeur (`82 cm` opening), `52 cm` vrije wand (`51 cm` in `Afmetingen.md`).
 
 ---
 
-## 4. Kleurenpalet, grepen, ventilatie & verlichting
+## 4. Kleurenpalet, greeploze afwerking, ventilatie & verlichting
 
-Identiek aan **Alternatief 4**:
 - **Kleurenpalet:** zachte salie `#B4BCA4`, natuurlijk geolied eik `#BC8F5F`, warm zandbeige `#E6DCCB`, geborsteld brons `#9C7A4E`, terracotta `#C47A5A`, vloertegels `60 × 60` matte greige `#CFC6B8`, plafond `#F5F1E8`.
-- **Grepen:** verticale ingefreesde grepen (eiken inleg, `H 95–125 cm`) op alle hoge kasten; horizontale ingefreesde grepen bovenaan de sokkellades en hoekkast; doorlopende **ingefreesde onderlijst op `H 173 cm`** op de 4 bovenkasten boven de open nis.
+- **Handgrepen (visueel onzichtbaar, géén andere kleur):** alle hoge kasten, de `L-hoekkast` en de `2` sokkellades zijn **volledig vlak in mat salie `#B4BCA4`** met een **verdekte vingeropening** (45°-afgeschuinde rand / terugliggende schaduwvoeg in exact dezelfde saliekleur — geen eiken inleg en geen metalen grepen). De 4 bovenkasten openen via de **doorlopende terugliggende kastbodem / overstekende deuronderkant op `H 173 cm`**. Alleen de bestaande buiten- en garagedeur (en enkele handdoekstang) zijn geborsteld brons.
 - **Ventilatie:** rechte `Ø 10 cm` afvoerbuis in de `10 cm` technische schacht (`x = 199..209 cm`) naar `VENT` in Blinde muur (ook geschikt voor toekomstige warmtepompdroger).
-- **Verlichting:** daglicht + 1 dimbare ronde plafonnière (`2700K–3000K`); **géén** verlichting in de open eiken nis boven wasmachine/droogkast.
+- **Verlichting:** daglicht + 1 dimbare ronde plafonnière (`2700K–3000K`); **géén** verlichting onder de hangende bovenkasten.
 
 ---
 
-## 5. Mogelijke vervolgstappen (om de `26 cm` opening op te lossen)
+## 5. Mogelijke vervolgstappen
 
-1. **Volledige plafondhoge hoekkast (`0–248 cm`):** de `70 × 76 cm` hoek meenemen in een diepe kast bereikbaar vanuit een brede draaideur (geen laag aanrecht meer).
-2. **Voorraadkast 2 versmallen (of terug naar Alternatief 4):** door `Voorraad 2` terug te brengen naar een lage onderkast (`H 92 cm`) blijft het open eiken hoekwerkblad bereikbaar zoals in [Alternatief 4](../alternatief-4/fiche.md).
-3. **Alsnog verder uitwerken zoals nu getekend:** foto-impressies zijn intussen gegenereerd en gepubliceerd in `index.html` en `docs/`.
+1. **Vergeleken met omkaderde nis:** door de `45 cm` hoge nis te vervangen door **open zandbeige muur + `40 cm` diepe hangende bovenkasten** voelt de smalle berging opvallend ruimer en lichter; het pegboard, de 2 zwevende planken en de enkele handdoekstang zijn boven `H 128 cm` volledig zichtbaar en bereikbaar.
+2. **Controlepunt vóór uitvoering:** meet de `3 cm` speling bij de openzwaaiende buitendeur exact na en voorzie een discrete vloerstopper bij `~88–90°`.
+3. **Publicatie:** gepubliceerd in `docs/` (`https://ivanbelis.github.io/berging2027/`).
 
 ---
 
 ## 6. Kant-en-klare prompts (`impressie-1.png` en `impressie-2.png`)
 
-*(Gegenereerd op 23 december 2026 als `1248 × 832` PNG, aspectratio `3:2`.)*
+*(Opnieuw gegenereerd op 23 december 2026 als `1248 × 832` PNG, aspectratio `3:2`, strikt op basis van maatvaste Z-buffer 3D-referentiemodellen.)*
 
 #### Prompt 1 — `impressie-1.png` (zicht vanuit de keukendeur)
 ```text
-Architectural interior photograph of a narrow, serene European utility and laundry room ("Salie 3-Kast + Hoek", 209 cm wide, 325 cm long, 248 cm ceiling height), shot straight-on with a 28mm full-frame lens from the kitchen doorway at eye level (145 cm). Keep realistic tight room proportions: matte greige 60x60 cm ceramic floor tiles (#CFC6B8) laid in a straight grid showing roughly 2.3 tiles of free aisle width along the laundry tower. Matte warm sand-beige walls (#E6DCCB), warm off-white ceiling (#F5F1E8) with one modest flat round sand-linen ceiling light (plafonnière). Left wall (exterior wall): in the foreground on the left stands an extra floor-to-ceiling soft muted sage-green matte cabinet (#B4BCA4, 75 cm wide, 50 cm deep, two narrow doors with vertical recessed finger-pull handles inlaid with warm oiled oak). After that is 40 cm of bare warm sand-beige wall with a light switch, followed by ONE SINGLE tall glass exterior patio door in a warm oiled oak frame (no sidelight, no double doors) letting in soft natural morning daylight across the tiles. Far back wall: THREE flush floor-to-ceiling soft muted sage-green matte tall cabinets extending all the way across the left 139 cm (52 cm broom cabinet + 40 cm pantry 1 + 40 cm pantry 2, all 50 cm deep, 248 cm ceiling height, vertical recessed finger-pull handles inlaid with warm oiled oak, pantry 1 and 2 paired symmetrically). Between the right side of the third tall cabinet and the front corner of the laundry tower remains ONLY a narrow 26 cm vertical gap giving a partial glimpse into the recessed 70 x 76 cm solid oiled oak corner worktop (#BC8F5F, 92 cm height) over a plain sage-green corner cabinet, with two slim floating oiled oak shelves and a single horizontal brushed-bronze towel bar (#9C7A4E) underneath. Right wall (garage wall): foreground right shows the light interior garage door (brushed bronze handle), separated by a clean 15 cm strip of bare warm sand-beige wall from the flush floor-to-ceiling soft sage-green laundry tower (134 cm wide, 248 cm high): 40 cm tall sage drawer plinth (2 wide drawers with horizontal recessed oak finger-pulls along the top edge, NO protruding metal handles) topped by a slim pull-out oiled oak tray; side-by-side white front-loading tumble dryer (left) and white washing machine (right); 3 cm solid oiled oak counter slab; 45 cm tall open solid oiled oak niche STRICTLY UNLIT — NO LED STRIP, NO UNDER-CABINET LIGHT, NO WARM GLOW INSIDE THE NICHE (ambient room daylight only, glass laundry jars with oak lids, folded terracotta #C47A5A and sand linen towels, small ceramic bottle); and flush handleless soft sage-green upper cabinets (4 narrow doors with a subtle continuous recessed underside shadow-gap groove at the bottom edge) extending tightly to the ceiling. Belgian/Scandinavian minimalist architectural editorial photo, soft morning daylight, crisp verticals, realistic wood grain and matte Fenix texture, no sink, no faucet, no built-in laundry baskets, no white cabinetry, no text, no watermarks.
+Architectural interior photograph of a narrow, serene European utility and laundry room ("Salie 3-Kast + Hoek — open tablet & hangkasten", 209 cm wide, 325 cm long, 248 cm ceiling height), shot straight-on from the kitchen doorway threshold (X=108, Y=342, Z=138, hFOV 82°), strictly following the exact 3D reference geometry: matte greige 60x60 cm ceramic floor tiles (#CFC6B8, ~2.3 tiles free); matte warm sand-beige walls (#E6DCCB); warm off-white ceiling (#F5F1E8). Left foreground: handleless floor-to-ceiling soft sage-green cabinet (#B4BCA4, 75x50 cm) with sunlit edge of the single tall oak-framed glass patio door behind it. Back wall: THREE equal 40 cm handleless soft sage-green tall cabinets (120 cm total): broom (40x60 cm) and pantry 1 (40x60 cm) protrude forward (3 cm from patio door frame), pantry 2 (40x40 cm) steps 20 cm BACK with crisp shadow step and stepped-back plinth! Below H 128 cm remains a narrow 16x36 cm (39.4 cm diag.) opening to the recessed 86x76 cm oiled oak L-countertop; above H 128 cm the entire corner opens seamlessly to two floating oak shelves (65 cm), single brushed-bronze towel bar (#9C7A4E), and oak pegboard. Right wall: COMPLETELY OPEN matte warm sand-beige wall (H 128–173 cm) above a clean 3 cm oiled oak countertop slab (70 cm deep) over white dryer (back) and washing machine (front) on handleless sage drawer plinth and pull-out oak trays — STRICTLY NO oak side panels, NO oak back panel, NO enclosed niche! Above (H 173–248 cm): 4 shallow 40 cm deep HANGING handleless matte sage upper cabinets mounted directly on the wall to the ceiling, matte sage underside, NO LED strip underneath. Accessories on oak tablet: two glass jars with oak lids, folded terracotta (#C47A5A) and sand linen towels, ceramic bottle. STRICTLY HANDLELESS cabinetry everywhere (no wooden/oak recessed pulls, no metal handles). Soft morning daylight from left patio door, crisp verticals, no sink, no faucet, no built-in hampers, no white cabinetry, no text, no watermarks.
 ```
 
-#### Prompt 2 — `impressie-2.png` (zicht vanuit de buitendeur)
+#### Prompt 2 — `impressie-2.png` (diagonaal zicht op dieptesprong & open wand)
 ```text
-Architectural interior photograph of the same narrow European utility and laundry room ("Salie 3-Kast + Hoek", 209 cm wide, 325 cm long, 248 cm ceiling height), shot with a 28mm full-frame lens from just inside the single tall glass exterior patio door (warm oiled oak door frame edge visible on far left) looking diagonally across the room toward the back wall and right garage wall. Matte greige 60x60 cm ceramic floor tiles (#CFC6B8) laid in a straight grid showing roughly 2.3 tiles of free aisle width. Matte warm sand-beige walls (#E6DCCB), warm off-white ceiling (#F5F1E8). Back wall (left): THREE flush floor-to-ceiling soft muted sage-green matte tall cabinets (#B4BCA4, 52 cm broom cabinet + 40 cm pantry 1 + 40 cm pantry 2, all 50 cm deep, 248 cm ceiling height) with vertical recessed oiled oak finger-pull handles. Notice how the right side panel of the third tall cabinet stops right in line with the 70 cm deep laundry tower, leaving ONLY a narrow 26 cm vertical opening between the two tall cabinet blocks; through this narrow 26 cm gap you see part of the recessed 70 x 76 cm solid oiled oak corner worktop (#BC8F5F, 92 cm height) over a plain sage-green corner cabinet, two narrow floating oiled oak shelves, a single horizontal brushed-bronze towel drying bar (#9C7A4E) with a draped linen towel underneath, and the edge of an oiled oak pegboard on the right corner wall. Center-right wall (garage wall, next to the garage door): the flush floor-to-ceiling soft sage-green matte laundry tower (134 cm wide, 248 cm high): 40 cm sage drawer plinth (2 wide drawers with horizontal recessed oak finger-pulls along the top edge, NO protruding metal handles) topped by a slim pull-out oiled oak loading shelf; side-by-side white tumble dryer (left) and white washing machine (right); 3 cm solid oiled oak counter slab; 45 cm tall open solid oiled oak niche COMPLETELY UNLIT — STRICTLY NO LED STRIP, NO LIGHTING, NO WARM GLOW INSIDE THE NICHE (ambient natural daylight only, glass jars with oak lids, folded terracotta #C47A5A and sand towels, small ceramic bottle); and flush handleless soft sage-green upper cabinets (4 narrow doors with a clean continuous recessed underside shadow-gap groove along the bottom edge) meeting the ceiling tightly. Far right: a clean 15 cm strip of bare warm sand-beige wall separating the laundry tower from the light interior garage door with brushed bronze handle. Soft directional morning daylight streaming from behind/left through the single glass patio door, Belgian/Scandinavian minimalist architectural photography, sharp verticals, no extra window in left wall, no sink, no faucet, no built-in hampers, no white cabinetry, no text, no watermarks.
+Architectural interior photograph of the same narrow European utility and laundry room ("Salie 3-Kast + Hoek — open tablet & hangkasten", 209 cm wide, 325 cm long, 248 cm ceiling height), shot diagonally from just inside the single glass patio door (X=92, Y=262, Z=138, hFOV 84°) strictly following the exact 3D reference geometry. Far left edge: oak frame of the single tall glass exterior patio door. Back wall: THREE equal 40 cm handleless soft sage-green tall cabinets (120 cm total): broom (40x60 cm) and pantry 1 (40x60 cm) protrude forward, pantry 2 (40x40 cm) steps 20 cm BACK with crisp vertical shadow step and stepped-back plinth! Below H 128 cm remains the narrow 39.4 cm diag. opening (16x36 cm) to the recessed oiled oak L-countertop and handleless sage corner base cabinet; above H 128 cm the entire corner opens seamlessly to the full oiled oak pegboard, two floating oak shelves (65 cm), and single horizontal brushed-bronze towel bar (#9C7A4E) with draped sand/terracotta striped linen towel. Right wall: COMPLETELY OPEN matte warm sand-beige plastered wall (H 128–173 cm) above the 3 cm oiled oak countertop (70 cm deep) over white dryer (left) and washing machine (right) on handleless sage drawer plinth and pull-out oak trays — STRICTLY NO oak side panels, NO oak back panel, NO enclosed niche! Above (H 173–248 cm): 4 shallow 40 cm deep HANGING handleless matte sage upper cabinets mounted to the wall up to the ceiling, matte sage underside, NO LED strip underneath. Accessories on oak tablet: glass jars with oak lids, folded terracotta (#C47A5A) and sand linen towels, ceramic bottle. STRICTLY HANDLELESS cabinetry everywhere (no wooden/oak recessed pulls, no metal handles). Soft morning daylight from left patio door, matte greige 60x60 cm tiles (#CFC6B8) visible bottom center, crisp verticals, no sink, no faucet, no built-in hampers, no white cabinetry, no text, no watermarks.
 ```
