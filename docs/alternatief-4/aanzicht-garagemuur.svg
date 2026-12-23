@@ -20,7 +20,7 @@
 
   <!-- Titel -->
   <text x="440" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#4A4036">Alternatief 4 — Vooraanzicht Garagemuur ("Salie Hoek Atelier")</text>
-  <text x="440" y="52" text-anchor="middle" font-size="11" fill="#7A6E60">Schaalgetrouw 2D vooraanzicht · 1 cm = 2 px · 325 cm breed × 248 cm hoog · open eiken nis zonder licht · ingefreesde grepen</text>
+  <text x="440" y="52" text-anchor="middle" font-size="11" fill="#7A6E60">Schaalgetrouw 2D vooraanzicht · 1 cm = 2 px · 325×248 cm · open wand boven eiken tablet · hangende bovenkasten (40d) · ingefreesde grepen</text>
 
   <!-- ===== PLAFOND, WAND & VLOER ===== -->
   <!-- Plafondstrook (warm off-white #F5F1E8) -->
@@ -82,12 +82,14 @@
   <!-- Massief geolied eiken werkblad 3 cm (H 89..92 cm -> y=400..406) -->
   <rect x="115" y="400" width="152" height="6" fill="url(#oakGrad)" stroke="#7A5532" stroke-width="1"/>
 
-  <!-- ===== 2. MIDDEN: 134 x 248 cm WASKOLOM (y = 76..210 cm -> x = 267..535) ===== -->
+  <!-- ===== 2. MIDDEN: 134 cm WASZONE (y = 76..210 cm -> x = 267..535): onderkast H 0..128 + open wand + hangende bovenkasten 40d H 173..248 ===== -->
   <g transform="translate(32,0)">
-  <!-- Romp achtergrond -->
-  <rect x="235" y="88" width="268" height="496" fill="#9DA68C" stroke="#56604A" stroke-width="1.5"/>
+  <!-- Romp enkel voor onderkast (H 0..128 cm -> y = 328..584) -->
+  <rect x="235" y="328" width="268" height="256" fill="#9DA68C" stroke="#56604A" stroke-width="1.5"/>
 
-  <!-- Bovenkasten (H 173..248 cm = 75 cm -> y=88..238), 4 smalle deuren à 33,5 cm -->
+  <!-- Hangende bovenkasten (H 173..248 cm = 75 cm -> y=88..238, 40 cm diep), 4 smalle deuren à 33,5 cm -->
+  <!-- Subtiele muurschaduw direct onder hangende kasten -->
+  <rect x="235" y="238" width="268" height="6" fill="#7A6E60" opacity="0.16"/>
   <g fill="#B4BCA4" stroke="#56604A" stroke-width="1.1">
     <rect x="235" y="88" width="67" height="150"/>
     <rect x="302" y="88" width="67" height="150"/>
@@ -98,17 +100,12 @@
   <line x1="235" y1="90" x2="503" y2="90" stroke="#56604A" stroke-width="1.2" opacity="0.45"/>
   <!-- Doorlopende ingefreesde onderlijst / terugliggende bodem op H 173 cm -->
   <rect x="235" y="234" width="268" height="4" fill="#56604A" opacity="0.65"/>
-  <text x="369" y="158" text-anchor="middle" font-size="8.6" font-weight="700" fill="#2F3627">BOVENKASTEN (4×33,5 cm)</text>
-  <text x="369" y="171" text-anchor="middle" font-size="7.4" fill="#3D4635">zachte salie · tot plafond 248 cm</text>
+  <text x="369" y="158" text-anchor="middle" font-size="8.2" font-weight="700" fill="#2F3627">HANGENDE BOVENKASTEN (4×33,5)</text>
+  <text x="369" y="171" text-anchor="middle" font-size="7.2" fill="#3D4635">zachte salie · 40 cm diep · tot 248 cm</text>
   <text x="369" y="226" text-anchor="middle" font-size="7" font-weight="700" fill="#2F3627">ingefreesde onderlijst / greeplijst H 173</text>
 
-  <!-- Open eiken nis (H 128..173 cm = 45 cm -> y=238..328) — ZONDER VERLICHTING -->
-  <rect x="235" y="238" width="268" height="90" fill="#A87C4F" stroke="#7A5532" stroke-width="1.2"/>
-  <rect x="239" y="242" width="260" height="86" fill="#BC8F5F"/>
-  <!-- Natuurlijke subtiele schaduw bovenaan (geen lichtstrip!) -->
-  <rect x="239" y="242" width="260" height="8" fill="#7A5532" opacity="0.16"/>
-
-  <!-- Inhoud nis: glazen potten, gevouwen linnen handdoeken, keramische pot -->
+  <!-- Volledig open zandbeige wand (H 128..173 cm = 45 cm -> y=238..328) — géén eiken zij-/achterwanden -->
+  <!-- Accessoires los op het eiken tablet voor de open muur: glazen potten, gevouwen linnen handdoeken, keramische pot -->
   <g>
     <rect x="257" y="286" width="22" height="42" rx="3" fill="#FBF8F3" fill-opacity="0.78" stroke="#9E7348" stroke-width="0.9"/>
     <rect x="257" y="281" width="22" height="6" rx="1" fill="#7A5532"/>
@@ -135,7 +132,7 @@
     <path d="M460,328 L456,304 Q469,296 482,304 L478,328 Z" fill="#C47A5A" stroke="#8C4A30" stroke-width="0.8"/>
     <path d="M469,300 Q464,282 456,278 Q466,284 469,296 Q472,280 484,278 Q474,284 469,300 Z" fill="#5D6F52" opacity="0.9"/>
   </g>
-  <text x="369" y="261" text-anchor="middle" font-size="7.2" font-weight="700" fill="#4A331C">open eiken nis (zonder licht)</text>
+  <text x="369" y="261" text-anchor="middle" font-size="7.1" font-weight="700" fill="#6B5C4C">open zandbeige wand (45 cm) · enkel eiken tablet</text>
 
   <!-- Massief geolied eiken blad 3 cm (H 125..128 cm -> y=328..334) -->
   <rect x="235" y="328" width="268" height="6" fill="url(#oakGrad)" stroke="#7A5532" stroke-width="1"/>
@@ -254,7 +251,7 @@
   </g>
   <g font-size="7.2" fill="#5E7A96" text-anchor="middle">
     <text x="48" y="164" transform="rotate(-90 48 164)">bovenkast 75</text>
-    <text x="48" y="283" transform="rotate(-90 48 283)">nis 45</text>
+    <text x="48" y="283" transform="rotate(-90 48 283)">open 45</text>
     <text x="48" y="419" transform="rotate(-90 48 419)">toestellen 85</text>
     <text x="48" y="544" transform="rotate(-90 48 544)">sokkel 40</text>
   </g>
