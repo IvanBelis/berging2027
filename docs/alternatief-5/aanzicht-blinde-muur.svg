@@ -1,0 +1,198 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 730" width="700" height="730" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <!-- Schaal: 1 cm = 2 px. Blinde muur 209 x 248 cm -> 418 x 496 px. Links = x=0 (Buitenmuur) op X=140, Rechts = x=209 (Garagemuur) op X=558. Plafond Y=88, Vloer Y=584. Doorsnede op y = 76 cm. -->
+  <defs>
+    <linearGradient id="oakGrad5" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C89D6D"/>
+      <stop offset="100%" stop-color="#A87C4F"/>
+    </linearGradient>
+    <marker id="arrowVent5" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3E7A44"/>
+    </marker>
+  </defs>
+
+  <rect width="700" height="730" fill="#FBF8F3"/>
+
+  <!-- Titel -->
+  <text x="350" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#4A4036">Alternatief 5 — Vooraanzicht Blinde muur</text>
+  <text x="350" y="52" text-anchor="middle" font-size="11" fill="#7A6E60">Doorsnede op y = 76 cm · schaal 1 cm = 2 px · 209 × 248 cm · 3 plafondhoge kasten + kleinere hoekkast</text>
+
+  <!-- Plafond, wand & vloer -->
+  <rect x="140" y="74" width="418" height="14" fill="#F5F1E8" stroke="#D8D0C4" stroke-width="0.8"/>
+  <rect x="140" y="88" width="418" height="496" fill="#E6DCCB" stroke="#BFB4A6" stroke-width="1"/>
+  <rect x="140" y="584" width="418" height="12" fill="#CFC6B8" stroke="#B3A593" stroke-width="0.9"/>
+  <g stroke="#B4AA9B" stroke-width="0.9">
+    <line x1="260" y1="584" x2="260" y2="596"/>
+    <line x1="380" y1="584" x2="380" y2="596"/>
+    <line x1="500" y1="584" x2="500" y2="596"/>
+  </g>
+
+  <!-- Bestaand ventilatiegat nabij Garagemuur (x ≈ 195-199 -> cx=534) -->
+  <circle cx="534" cy="112" r="10" fill="#DCEBD8" stroke="#3E7A44" stroke-width="1.4"/>
+  <text x="534" y="115" text-anchor="middle" font-size="6" font-weight="700" fill="#2E5E33">VENT</text>
+
+  <!-- Stippellijnroute Ø 10 buis achter hoekwerkblad omhoog naar VENT -->
+  <path d="M534,442 L534,124" fill="none" stroke="#3E7A44" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arrowVent5)" opacity="0.8"/>
+  <text x="526" y="348" text-anchor="end" font-size="6.2" font-weight="600" fill="#2E5E33">Ø 10 buis</text>
+
+  <!-- ===== 1. PASLAT LINKS (x = 0..3 -> X = 140..146) ===== -->
+  <rect x="140" y="88" width="6" height="496" fill="#9DA68C" stroke="#56604A" stroke-width="1"/>
+
+  <!-- ===== 2. PLAFONDHOGE BEZEMKAST (x = 3..55 = 52 cm -> X = 146..250) ===== -->
+  <rect x="146" y="88" width="104" height="480" fill="#B4BCA4" stroke="#56604A" stroke-width="1.4"/>
+  <rect x="146" y="568" width="104" height="16" fill="#8C957B" stroke="#56604A" stroke-width="1"/>
+  <line x1="146" y1="90" x2="250" y2="90" stroke="#56604A" stroke-width="1.2" opacity="0.45"/>
+  <!-- Verticale ingefreesde greep rechts met eiken inleg (H 95..125 cm -> Y = 334..394) -->
+  <rect x="238" y="334" width="7" height="60" rx="1.5" fill="#BC8F5F" stroke="#7A5532" stroke-width="0.9"/>
+  <line x1="241.5" y1="338" x2="241.5" y2="390" stroke="#7A5532" stroke-width="0.8" opacity="0.6"/>
+  <text x="198" y="218" text-anchor="middle" font-size="8.6" font-weight="700" fill="#2F3627">BEZEMKAST</text>
+  <text x="198" y="232" text-anchor="middle" font-size="7.3" fill="#3D4635">52×50 · H 248</text>
+  <text x="198" y="244" text-anchor="middle" font-size="6.6" fill="#3D4635">stofzuiger + bezem</text>
+  <text x="198" y="254" text-anchor="middle" font-size="6.6" fill="#3D4635">+ losse strijkplank</text>
+
+  <!-- Paslat (x = 55..57 = 2 cm -> X = 250..254) -->
+  <rect x="250" y="88" width="4" height="496" fill="#9DA68C" stroke="#56604A" stroke-width="0.9"/>
+
+  <!-- ===== 3. PLAFONDHOGE VOORRAADKAST 1 (x = 57..97 = 40 cm -> X = 254..334) ===== -->
+  <rect x="254" y="88" width="80" height="480" fill="#B4BCA4" stroke="#56604A" stroke-width="1.4"/>
+  <rect x="254" y="568" width="80" height="16" fill="#8C957B" stroke="#56604A" stroke-width="1"/>
+  <line x1="254" y1="90" x2="334" y2="90" stroke="#56604A" stroke-width="1.2" opacity="0.45"/>
+  <!-- Verticale ingefreesde greep rechts (symmetrisch gepaard met Voorraadkast 2) -->
+  <rect x="322" y="334" width="7" height="60" rx="1.5" fill="#BC8F5F" stroke="#7A5532" stroke-width="0.9"/>
+  <line x1="325.5" y1="338" x2="325.5" y2="390" stroke="#7A5532" stroke-width="0.8" opacity="0.6"/>
+  <text x="294" y="218" text-anchor="middle" font-size="8.2" font-weight="700" fill="#2F3627">VOORRAAD 1</text>
+  <text x="294" y="232" text-anchor="middle" font-size="7.3" fill="#3D4635">40×50 · H 248</text>
+  <text x="294" y="244" text-anchor="middle" font-size="6.6" fill="#3D4635">plafondhoog</text>
+
+  <!-- Paslat (x = 97..99 = 2 cm -> X = 334..338) -->
+  <rect x="334" y="88" width="4" height="496" fill="#9DA68C" stroke="#56604A" stroke-width="0.9"/>
+
+  <!-- ===== 4. PLAFONDHOGE VOORRAADKAST 2 (x = 99..139 = 40 cm -> X = 338..418) ===== -->
+  <rect x="338" y="88" width="80" height="480" fill="#B4BCA4" stroke="#56604A" stroke-width="1.4"/>
+  <rect x="338" y="568" width="80" height="16" fill="#8C957B" stroke="#56604A" stroke-width="1"/>
+  <line x1="338" y1="90" x2="418" y2="90" stroke="#56604A" stroke-width="1.2" opacity="0.45"/>
+  <!-- Verticale ingefreesde greep links (symmetrisch gepaard met Voorraadkast 1) -->
+  <rect x="343" y="334" width="7" height="60" rx="1.5" fill="#BC8F5F" stroke="#7A5532" stroke-width="0.9"/>
+  <line x1="346.5" y1="338" x2="346.5" y2="390" stroke="#7A5532" stroke-width="0.8" opacity="0.6"/>
+  <text x="378" y="218" text-anchor="middle" font-size="8.2" font-weight="700" fill="#2F3627">VOORRAAD 2</text>
+  <text x="378" y="232" text-anchor="middle" font-size="7.3" fill="#3D4635">40×50 · H 248</text>
+  <text x="378" y="244" text-anchor="middle" font-size="6.6" fill="#3D4635">plafondhoog</text>
+
+  <text x="294" y="410" text-anchor="middle" font-size="6.2" font-weight="600" fill="#5A452D">ingefreesde grepen (eiken inleg)</text>
+
+  <!-- ===== 5. KLEINERE HOEKKAST + KLEINER EIKEN AANRECHT (x = 139..209 = 70 cm -> X = 418..558, H 92) ===== -->
+  <!-- Bovenste zwevende eiken plank (55 cm = 110 px -> X = 428..538, H 185 -> Y = 214) -->
+  <rect x="428" y="206" width="110" height="8" rx="1" fill="url(#oakGrad5)" stroke="#7A5532" stroke-width="1"/>
+  <!-- Decoratie bovenste plank -->
+  <path d="M442,206 L438,186 Q449,179 460,186 L456,206 Z" fill="#C47A5A" stroke="#8C4A30" stroke-width="0.8"/>
+  <rect x="476" y="182" width="16" height="24" rx="2.5" fill="#FBF8F3" fill-opacity="0.85" stroke="#9E7348" stroke-width="0.8"/>
+  <rect x="476" y="178" width="16" height="5" rx="1" fill="#7A5532"/>
+  <rect x="504" y="189" width="22" height="17" rx="2" fill="#E6DCCB" stroke="#B6A898" stroke-width="0.8"/>
+  <text x="483" y="171" text-anchor="middle" font-size="6" fill="#5A452D">plank (55 cm, H 185)</text>
+
+  <!-- Onderste zwevende eiken plank (55 cm = 110 px -> X = 428..538, H 150 -> Y = 284) -->
+  <rect x="428" y="276" width="110" height="8" rx="1" fill="url(#oakGrad5)" stroke="#7A5532" stroke-width="1"/>
+  <!-- Decoratie onderste plank -->
+  <rect x="438" y="266" width="38" height="10" rx="2.5" fill="#E6DCCB" stroke="#B6A898" stroke-width="0.7"/>
+  <rect x="441" y="257" width="32" height="9" rx="2.5" fill="#C47A5A" stroke="#8C4A30" stroke-width="0.7"/>
+  <rect x="502" y="248" width="16" height="28" rx="3" fill="#FBF8F3" fill-opacity="0.82" stroke="#9E7348" stroke-width="0.8"/>
+  <rect x="505" y="241" width="10" height="7" rx="1" fill="#9C7A4E"/>
+  <text x="483" y="232" text-anchor="middle" font-size="6" fill="#5A452D">plank (55 cm, H 150)</text>
+
+  <!-- Enkele bronzen handdoekstang direct onder onderste plank (46 cm = 92 px -> X = 437..529, H 142 -> Y = 300) -->
+  <g>
+    <rect x="443" y="284" width="3.5" height="16" fill="#9C7A4E" stroke="#7A5532" stroke-width="0.5"/>
+    <rect x="519.5" y="284" width="3.5" height="16" fill="#9C7A4E" stroke="#7A5532" stroke-width="0.5"/>
+    <line x1="437" y1="300" x2="529" y2="300" stroke="#9C7A4E" stroke-width="3.6" stroke-linecap="round"/>
+    <!-- Gedrapeerde linnen handdoek -->
+    <rect x="461" y="298" width="44" height="44" rx="2.5" fill="#E6DCCB" stroke="#B6A898" stroke-width="0.9"/>
+    <rect x="461" y="330" width="44" height="4" fill="#C47A5A" opacity="0.8"/>
+    <line x1="461" y1="302" x2="505" y2="302" stroke="#9C7A4E" stroke-width="1" opacity="0.5"/>
+    <text x="483" y="357" text-anchor="middle" font-size="6.1" font-weight="700" fill="#7A5532">enkele stang (brons, H 142)</text>
+  </g>
+
+  <!-- Onderbouw hoekkast (X = 418..558, Y = 406..568) in zachte salie -->
+  <rect x="418" y="406" width="140" height="162" fill="#B4BCA4" stroke="#56604A" stroke-width="1.3"/>
+  <!-- Horizontale ingefreesde greep bovenaan (eiken inleg) -->
+  <rect x="448" y="406" width="80" height="6" rx="0.8" fill="#BC8F5F" stroke="#7A5532" stroke-width="0.7"/>
+  <!-- Doorlopende legplanken (stippellijnen) -->
+  <line x1="422" y1="462" x2="530" y2="462" stroke="#2F3627" stroke-width="0.9" stroke-dasharray="4,3" opacity="0.45"/>
+  <line x1="422" y1="516" x2="530" y2="516" stroke="#2F3627" stroke-width="0.9" stroke-dasharray="4,3" opacity="0.45"/>
+  <text x="488" y="480" text-anchor="middle" font-size="8.2" font-weight="700" fill="#2F3627">HOEKKAST</text>
+  <text x="488" y="492" text-anchor="middle" font-size="7.2" fill="#3D4635">70×76 · H 92</text>
+  <text x="488" y="504" text-anchor="middle" font-size="6.6" fill="#3D4635">kleiner aanrecht</text>
+  <text x="488" y="514" text-anchor="middle" font-size="6.5" fill="#3D4635">(L-planken + Ø 10)</text>
+
+  <!-- Plint onder hoekkast -->
+  <rect x="418" y="568" width="140" height="16" fill="#8C957B" stroke="#56604A" stroke-width="1"/>
+
+  <!-- Massief eiken werkblad 3 cm (H 89..92 -> Y = 400..406) -->
+  <rect x="418" y="400" width="140" height="6" fill="url(#oakGrad5)" stroke="#7A5532" stroke-width="1.1"/>
+
+  <!-- Subtiele stippellijn voorgrond: zijkant waskolom op y = 76..210 (X = 418..558) -->
+  <rect x="418" y="88" width="140" height="496" fill="none" stroke="#56604A" stroke-width="1.2" stroke-dasharray="6,4" opacity="0.65"/>
+  <rect x="424" y="138" width="128" height="22" rx="3" fill="#FBF8F3" opacity="0.82"/>
+  <text x="488" y="147" text-anchor="middle" font-size="6.5" font-weight="600" fill="#56604A">voorgrond (y = 76..210):</text>
+  <text x="488" y="156" text-anchor="middle" font-size="6.5" fill="#56604A">zijkant waskolom 70 cm</text>
+
+  <!-- ===== HOOGTEMAATLIJNEN LINKS (0, 92, 142, 150, 185, 248 cm) ===== -->
+  <g stroke="#3A5A7A" stroke-width="0.9">
+    <line x1="112" y1="88" x2="112" y2="584"/>
+    <line x1="106" y1="88" x2="136" y2="88"/>
+    <line x1="106" y1="214" x2="136" y2="214" stroke-dasharray="2,2"/>
+    <line x1="106" y1="284" x2="136" y2="284" stroke-dasharray="2,2"/>
+    <line x1="106" y1="300" x2="136" y2="300" stroke-dasharray="2,2"/>
+    <line x1="106" y1="400" x2="136" y2="400"/>
+    <line x1="106" y1="584" x2="136" y2="584"/>
+  </g>
+  <g font-size="8.8" font-weight="600" fill="#3A5A7A" text-anchor="end">
+    <text x="102" y="92">248</text>
+    <text x="102" y="218">185</text>
+    <text x="102" y="287">150</text>
+    <text x="102" y="303">142</text>
+    <text x="102" y="403">92</text>
+    <text x="102" y="587">0 cm</text>
+  </g>
+
+  <!-- ===== BREEDTEMAATLIJNEN ONDERAAN (3, 52, 2, 40, 2, 40, 70) ===== -->
+  <g stroke="#3A5A7A" stroke-width="0.9">
+    <line x1="140" y1="612" x2="558" y2="612"/>
+    <line x1="140" y1="600" x2="140" y2="618"/>
+    <line x1="146" y1="600" x2="146" y2="618"/>
+    <line x1="250" y1="600" x2="250" y2="618"/>
+    <line x1="254" y1="600" x2="254" y2="618"/>
+    <line x1="334" y1="600" x2="334" y2="618"/>
+    <line x1="338" y1="600" x2="338" y2="618"/>
+    <line x1="418" y1="600" x2="418" y2="618"/>
+    <line x1="558" y1="600" x2="558" y2="618"/>
+  </g>
+  <g font-size="8.2" font-weight="600" fill="#3A5A7A" text-anchor="middle">
+    <text x="136" y="626" text-anchor="end">3</text>
+    <text x="198" y="626">52 cm</text>
+    <text x="198" y="636" font-size="6.9" font-weight="400">bezemkast</text>
+    <text x="252" y="626" font-size="7">2</text>
+    <text x="294" y="626">40 cm</text>
+    <text x="294" y="636" font-size="6.9" font-weight="400">voorraad 1</text>
+    <text x="336" y="626" font-size="7">2</text>
+    <text x="378" y="626">40 cm</text>
+    <text x="378" y="636" font-size="6.9" font-weight="400">voorraad 2</text>
+    <text x="488" y="626">70 cm</text>
+    <text x="488" y="636" font-size="6.9" font-weight="400">hoekkast</text>
+  </g>
+
+  <text x="140" y="70" text-anchor="start" font-size="8.6" font-weight="700" fill="#7A6E60">← BUITENMUUR (x = 0)</text>
+  <text x="558" y="70" text-anchor="end" font-size="8.6" font-weight="700" fill="#7A6E60">GARAGEMUUR (x = 209) →</text>
+
+  <!-- ===== KLEURENPALET-LEGENDE ===== -->
+  <g transform="translate(55,652)" font-size="8.8" fill="#4A4036">
+    <rect x="0" y="0" width="590" height="62" rx="8" fill="#FFFFFF" stroke="#D6CCBC"/>
+    <rect x="14" y="13" width="14" height="12" rx="2" fill="#B4BCA4" stroke="#56604A"/><text x="34" y="23">Zachte salie (#B4BCA4)</text>
+    <rect x="176" y="13" width="14" height="12" rx="2" fill="#BC8F5F" stroke="#7A5532"/><text x="196" y="23">Geolied eik (#BC8F5F)</text>
+    <rect x="338" y="13" width="14" height="12" rx="2" fill="#E6DCCB" stroke="#C4B6A4"/><text x="358" y="23">Zandbeige (#E6DCCB)</text>
+    <rect x="478" y="13" width="14" height="12" rx="2" fill="#9C7A4E" stroke="#7A5532"/><text x="498" y="23">Brons (#9C7A4E)</text>
+
+    <rect x="14" y="36" width="14" height="12" rx="2" fill="#C47A5A" stroke="#8C4A30"/><text x="34" y="46">Terracotta (#C47A5A)</text>
+    <rect x="176" y="36" width="14" height="12" rx="2" fill="#CFC6B8" stroke="#A69887"/><text x="196" y="46">Vloer 60×60 (#CFC6B8)</text>
+    <line x1="338" y1="42" x2="354" y2="42" stroke="#56604A" stroke-width="1.4" stroke-dasharray="4,3"/><text x="360" y="46">Voorgrond: waskolom</text>
+    <text x="478" y="46" font-size="7.2" fill="#7A6E60">Som: 3+52+2+40+2+40+70=209</text>
+  </g>
+</svg>

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 730" width="700" height="730" font-family="Segoe UI, Helvetica, Arial, sans-serif">
-  <!-- Schaal: 1 cm = 2 px. Blinde muur 209 x 248 cm -> 418 x 496 px. Links = x=0 (Buitenmuur) op X=140, Rechts = x=209 (Garagemuur) op X=558. Plafond Y=88, Vloer Y=584. Doorsnede op y = 60 cm. -->
+  <!-- Schaal: 1 cm = 2 px. Blinde muur 209 x 248 cm -> 418 x 496 px. Links = x=0 (Buitenmuur) op X=140, Rechts = x=209 (Garagemuur) op X=558. Plafond Y=88, Vloer Y=584. Doorsnede op y = 76 cm. -->
   <defs>
     <linearGradient id="oakGradB" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#C89D6D"/>
@@ -14,7 +14,7 @@
 
   <!-- Titel -->
   <text x="350" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#4A4036">Alternatief 4 — Vooraanzicht Blinde muur</text>
-  <text x="350" y="52" text-anchor="middle" font-size="11" fill="#7A6E60">Doorsnede op y = 60 cm · schaal 1 cm = 2 px · 209 × 248 cm · bezemkast, plafondhoge voorraadkast &amp; open hoek</text>
+  <text x="350" y="52" text-anchor="middle" font-size="11" fill="#7A6E60">Doorsnede op y = 76 cm · schaal 1 cm = 2 px · 209 × 248 cm · bezemkast, plafondhoge voorraadkast &amp; open hoek</text>
 
   <!-- Plafond, wand & vloer -->
   <rect x="140" y="74" width="418" height="14" fill="#F5F1E8" stroke="#D8D0C4" stroke-width="0.8"/>
@@ -118,7 +118,7 @@
   <line x1="346" y1="462" x2="530" y2="462" stroke="#2F3627" stroke-width="0.9" stroke-dasharray="4,3" opacity="0.45"/>
   <line x1="346" y1="516" x2="530" y2="516" stroke="#2F3627" stroke-width="0.9" stroke-dasharray="4,3" opacity="0.45"/>
   <text x="488" y="480" text-anchor="middle" font-size="8.2" font-weight="700" fill="#2F3627">HOEKKAST</text>
-  <text x="488" y="492" text-anchor="middle" font-size="7.2" fill="#3D4635">70×60 · H 92</text>
+  <text x="488" y="492" text-anchor="middle" font-size="7.2" fill="#3D4635">70×76 · H 92</text>
   <text x="488" y="504" text-anchor="middle" font-size="6.8" fill="#3D4635">volle hoek benut</text>
   <text x="488" y="514" text-anchor="middle" font-size="6.6" fill="#3D4635">(L-planken + Ø 10)</text>
 
@@ -128,10 +128,10 @@
   <!-- Doorlopend massief eiken werkblad 3 cm (H 89..92 -> Y = 400..406) -->
   <rect x="342" y="400" width="216" height="6" fill="url(#oakGradB)" stroke="#7A5532" stroke-width="1.1"/>
 
-  <!-- Subtiele stippellijn voorgrond: zijkant waskolom op y = 60..194 (X = 418..558) -->
+  <!-- Subtiele stippellijn voorgrond: zijkant waskolom op y = 76..210 (X = 418..558) -->
   <rect x="418" y="88" width="140" height="496" fill="none" stroke="#56604A" stroke-width="1.2" stroke-dasharray="6,4" opacity="0.65"/>
   <rect x="424" y="138" width="128" height="22" rx="3" fill="#FBF8F3" opacity="0.82"/>
-  <text x="488" y="147" text-anchor="middle" font-size="6.5" font-weight="600" fill="#56604A">voorgrond (y = 60..194):</text>
+  <text x="488" y="147" text-anchor="middle" font-size="6.5" font-weight="600" fill="#56604A">voorgrond (y = 76..210):</text>
   <text x="488" y="156" text-anchor="middle" font-size="6.5" fill="#56604A">zijkant waskolom 70 cm</text>
 
   <!-- ===== HOOGTEMAATLIJNEN LINKS (0, 92, 142, 150, 185, 248 cm) ===== -->
