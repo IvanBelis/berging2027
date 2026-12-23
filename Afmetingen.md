@@ -4,9 +4,9 @@
 
 - **Oriëntatie (zoals op de plattegrond in `Berging 2D.drawio`):**
 - 
-  - **Boven op plan — Blinde muur** : `290 cm`, volledig gesloten muur.
+  - **Boven op plan — Blinde muur** : `209 cm`, volledig gesloten muur.
 
-  - **Onder op plan — Keukenmuur**: `290 cm`, met deur naar de keuken.
+  - **Onder op plan — Keukenmuur**: `209 cm`, met deur naar de keuken.
 
   - **Links op plan — Buitenmuur** : `325 cm`, met buitendeur (glazen deur).
 
@@ -16,7 +16,7 @@
 
 | Onderdeel | Afmeting | Opmerking |
 | --- | --- | --- |
-| Breedte berging (Blinde muur & Keukenmuur) | 290 |
+| Breedte berging (Blinde muur & Keukenmuur) | 209 |
 | Lengte / diepte berging (Buitenmuur & Garagemuur) | 325 |  |
 | Hoogte plafond | 248 |
 | Vloeropbouw / hoogteverschil drempel | 0.5 cm | Tegelvloer |
@@ -27,15 +27,15 @@ De berging heeft 3 deuren: **keuken**, **garage** en **buitendeur**.
 
 | Onderdeel | Afmeting | Opmerking |
 | --- | --- | --- |
-| **Deur 1 — Keuken** (breedte opening) | 82 | In Keukenmuur (onder); draait **naar binnen**, scharniert rechts (zijde Garagemuur) |
+| **Deur 1 — Keuken** (breedte opening) | 82 | In Keukenmuur (onder); draait **naar binnen**, scharniert links (zijde Buitenmuur, komt vlak tegen de open kast) |
 | Breedte incl. deurstijl / kozijn (keuken) | 97 |
 | Afstand tot Garagemuur (rechts) | 51 |
 | Afstand tot Buitenmuur (links) | 60 |  |
-| **Deur 2 — Garage** (breedte opening) | 82 | In Garagemuur (rechts); draait **naar binnen**, scharnier onder (zijde Keukenmuur) |
+| **Deur 2 — Garage** (breedte opening) | 82 | In Garagemuur (rechts); draait **naar binnen**, scharnier rechts (zijde Keukenmuur) |
 | Breedte incl. deurstijl / kozijn (garage) | 97 |
 | Afstand tot Keukenmuur (onder) | 6 |
 | Afstand tot Blinde muur (boven) | 225 | `225 + 97 + 6 = 328 cm` (vrije wandlengte voor opstelling) |
-| **Deur 3 — Buitendeur** (breedte) | 104 | In Buitenmuur (links); draait **naar buiten**, scharniert boven (zijde Blinde muur) |
+| **Deur 3 — Buitendeur** (breedte) | 104 | In Buitenmuur (links); draait **naar binnen**, scharniert rechts (zijde Blinde muur) |
 | Afstand tot Blinde muur (boven) | 63 |
 | Afstand tot Keukenmuur (onder) | 161 | `63 + 104 + 161 = 328 cm` |
 |  |  |  |
@@ -46,7 +46,7 @@ De berging heeft 3 deuren: **keuken**, **garage** en **buitendeur**.
 | --- | --- | --- |
 | Wasmachine (breedte × diepte × hoogte) | *60x60x85* | Richtmaat kastenplan: samen met droogkast + ventilatie `140–155` breed, `65–70` diep |
 | Droogkast (breedte × diepte × hoogte) | *60x60x85* | Beide opties openhouden: huidige met afvoerdarm (`~10 cm` speling) óf toekomstige warmtepompdroger zonder darm |
-|  |  |  |
+| Te behouden plafondhoge Open kast tegen buitenmuur in de hoek met keukenmuur | 40 breed × 60 diep | 40 cm langs de Buitenmuur, 60 cm diep (langs de Keukenmuur, tot aan de keukendeur) |
 | Uitgietbak / spoelbak | Niet nodig |
 | Verwarming / radiator | Niet aanwezig |
 | Huidige kasten (ter referentie) | Schuifdeurkast tegen Blinde muur + klein hangkastje boven toestellen |

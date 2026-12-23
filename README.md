@@ -6,7 +6,6 @@ Dit document bevat de specificaties, wensen en richtlijnen voor het ontwerp van 
 
 - [Afmetingen](Afmetingen.md)
 - [Plattegrond basis (Berging 2D.drawio)](Berging%202D.drawio)
-- [Grondplan met voorkeursindeling (Berging 2D grondplan.drawio)](Berging%202D%20grondplan.drawio)
 - [Oude schetsen, afmetingen & foto's (Berging-Onenoet-v2.pdf)](Berging-Onenoet-v2.pdf)
 
 ## Beschrijving huidige berging / wasplaats
@@ -22,8 +21,6 @@ Dit document bevat de specificaties, wensen en richtlijnen voor het ontwerp van 
 > *Let op om verwarring te voorkomen:* in de oude PDF-tabel werden de muren genummerd (Muur 1 = keuken, Muur 2 = garage, Muur 3 = buiten, Muur 4 = blind). Om vergissingen te vermijden gebruiken we in dit project bij voorkeur de **muurnamen** (*Blinde muur, Keukenmuur, Buitenmuur, Garagemuur*) en de vaste richtingen **boven/onder/links/rechts op het plan**.
 
 ## Wensen voor het ontwerp (ingebouwde kasten & wasplaats)
-
-Uit de oude specificaties (`Berging-Onenoet-v2.pdf`) en algemene uitgangspunten:
 
 - **Ingebouwde kasten op maat (L-opstelling of combinatie langs Blinde muur & Garagemuur):**
   - **Waszone (wasmachine & droogkast):** naast elkaar op ergonomische hoogte (op een onderkast van ca. `35–45 cm`), eventueel met verlaagde bovenkast (`30–45 cm`), langs de Garagemuur (totale lengte max. ca. `205 cm` vanaf de Blinde muur zodat er nog ca. `20 cm` ruimte blijft tot de garagedeur).
@@ -69,3 +66,39 @@ De resultaten van de ontwerpvoorstellen (HTML-overzichtspagina en foto-impressie
      gh api repos/IvanBelis/berging2027/pages -X POST -f source[branch]=main -f source[path]=/docs
      ```
 4. Na enkele ogenblikken is de pagina beschikbaar op `https://ivanbelis.github.io/berging2027/`.
+
+
+
+## Ontwerp opdracht 1
+
+Werk 2 ontwerpen uit voor de vernieuwing van de wasplaats.
+- voor elk ontwerp maak minstens 2 foto impressies vanuit verschillende hoeken
+- wees creatief zoals een designer
+- maak een mooie impressie zoals een foto, gebruik lichtinval vanuit de buitendeur van vanaf het lichtpunt op het plafond
+- wees creatief zet er wat accecoires bij alsof het een foto is van een echte wasplaats.
+- denk in meedenkende/innovatieve oplossingen
+- lees informatie van de Afmetingen.MD bestand voor de afmetingen
+- lees informatie van de README.MD bestand voor enkele richtlijnen, maar voel je vrij om creatief te zijn en af te wijken van de richtlijnen indien het een verbetering zou zijn.
+- voor elk alternatief start een agent die het design maakt en een image-generator subagent om de foto te maken
+
+- **Werkwijze & oplevering:**  Per alternatief een design-agent en een `image-generator` subagent. Opslag in `alternatieven/` (fiche + afbeelding per alternatief) met een HTML-galerij om alle voorstellen te vergelijken.
+
+
+## Ontwerp opdracht 2
+
+Maak een nieuw ontwerp (alternatief 4), op basis van de andere alternatieven.
+
+- Alternatief 1:
+   - dezelfde vaatwasser/droogkast kast maar plaats deze naast de garagedeur
+   - maak van de het eiken werkblad (met ladekolom) een hoekkast zoals uit alternatief 2 (maar kleiner)
+   - verwijder het licht in de open kast boven de droogkast
+   - plaats een extra kast links van de deur in dezelfde stijl
+   
+- Alternatief 2
+  - gebruik uit dit ontwerp de hoekkast maar kleiner 
+  - gebruik ingefreese handgrepen waar dit kan, evalueer zelf voor de bovenkasten of dit handig is of niet
+  - voorzie een handdoek droogrek,  een enkele stang, zoals op de tweede foto van alternatief 2 
+
+- **Werkwijze & oplevering:**  
+   - Eerste stap, maak een wandaanzicht en plattegrond ter validatie
+   - Tweede stap (na bevestiging) maak 2 foto impressies en update de html-gallerij
