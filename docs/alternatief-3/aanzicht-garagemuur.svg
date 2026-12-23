@@ -1,0 +1,328 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760" width="900" height="760" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <!-- Vooraanzicht Garagemuur: schaal 1 cm = 2 px. Breedte 325 cm -> 650 px (X 110..760). Hoogte 248 cm -> 496 px (Y 100..596). -->
+  <defs>
+    <!-- Zachte 2700K LED-gloed onder de zwevende plank op H 175 cm -->
+    <linearGradient id="ledGlow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE4A8" stop-opacity="0.72"/>
+      <stop offset="35%" stop-color="#FFE8B8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F0E9DF" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Zachte schaduw onder plank -->
+    <linearGradient id="shelfShadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#5A452D" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#5A452D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="760" fill="#F7F4EE"/>
+
+  <!-- Titel -->
+  <text x="450" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#3B332B">Alternatief 3 — Vooraanzicht Garagemuur (325 × 248 cm)</text>
+  <text x="450" y="49" text-anchor="middle" font-size="11" fill="#6F6559">Schaal 1 cm = 2 px (1:50 bij 100%) · halfhoge mistblauwe waskast H 128 cm + 120 cm volledig open kalkzand wand</text>
+
+  <!-- Plafondstrook (warm off-white #F7F4EE) -->
+  <rect x="110" y="84" width="650" height="16" fill="#F7F4EE" stroke="#D6CEC2" stroke-width="0.8"/>
+  <text x="435" y="95" text-anchor="middle" font-size="8" fill="#8A8074" letter-spacing="1.5">PLAFOND (H 248 cm · #F7F4EE)</text>
+
+  <!-- Achterwand Garagemuur: Warm kalkzand (#F0E9DF), 325 x 248 cm -->
+  <rect x="110" y="100" width="650" height="496" fill="#F0E9DF" stroke="#8C8072" stroke-width="1.4"/>
+
+  <!-- Subtiele 2700K LED-gloed onder zwevende plank (y = 3..137, H 175 -> Y 246) -->
+  <rect x="116" y="246" width="268" height="64" fill="url(#ledGlow)"/>
+
+  <!-- Highlight-kader voor de 120 cm open bovenzone (H 128..248 cm) -->
+  <rect x="118" y="108" width="264" height="114" rx="6" fill="none" stroke="#C88D55" stroke-width="1.1" stroke-dasharray="5,4" opacity="0.7"/>
+  <text x="250" y="152" text-anchor="middle" font-size="12" font-weight="700" fill="#7A654E" letter-spacing="0.6">OPEN KALKZAND MUUR (#F0E9DF)</text>
+  <text x="250" y="169" text-anchor="middle" font-size="10.2" font-weight="600" fill="#8C7355">120 cm hoogte (H 128 – 248 cm)</text>
+  <text x="250" y="185" text-anchor="middle" font-size="9.2" fill="#8C7355">Géén gesloten bovenkasten — maximaal licht &amp; luchtigheid</text>
+
+  <!-- Vloerstrip (60x60 tegels, #D6CEC2) -->
+  <rect x="110" y="596" width="650" height="22" fill="#D6CEC2" stroke="#9A8F80" stroke-width="1"/>
+  <g stroke="#B8AFA0" stroke-width="1">
+    <line x1="230" y1="596" x2="230" y2="618"/>
+    <line x1="350" y1="596" x2="350" y2="618"/>
+    <line x1="470" y1="596" x2="470" y2="618"/>
+    <line x1="590" y1="596" x2="590" y2="618"/>
+    <line x1="710" y1="596" x2="710" y2="618"/>
+  </g>
+  <text x="650" y="611" text-anchor="middle" font-size="7.5" fill="#6F6559">vloertegels 60×60 (#D6CEC2)</text>
+
+  <!-- ===== 1. HALFHOOGE WASKAST (y = 0..137 cm -> X 110..384, H = 0..128 cm -> Y 340..596) ===== -->
+  <!-- Paslat links y = 0..3 (X 110..116, enkel tot H 128 cm) -->
+  <rect x="110" y="340" width="6" height="256" fill="#A9B7C0" stroke="#5A6B78" stroke-width="1"/>
+
+  <!-- 15 cm licht-essen spatrand (H 128..143 cm -> Y 310..340, y = 0..137) -->
+  <rect x="110" y="310" width="274" height="30" fill="#D4B895" stroke="#8A6F4E" stroke-width="1"/>
+  <text x="247" y="323" text-anchor="middle" font-size="7.4" fill="#5A452D" opacity="0.9">15 cm licht-essen spatrand (H 128–143)</text>
+
+  <!-- Subtiel ventilatierooster achteraan op het bovenblad -->
+  <rect x="132" y="337" width="230" height="3" fill="#6E5233" opacity="0.65"/>
+  <text x="247" y="334" text-anchor="middle" font-size="6.4" font-weight="600" fill="#5A452D">uitneembaar ventilatierooster achteraan (boven 10 cm schacht)</text>
+
+  <!-- Mistblauwe omkasting (X 116..384, Y 346..596) -->
+  <rect x="116" y="346" width="268" height="250" fill="#B8C4CC" stroke="#5A6B78" stroke-width="1.4"/>
+
+  <!-- Doorlopend 3 cm massief licht-essen bovenblad (137x70, H 125..128 -> Y 340..346) -->
+  <rect x="110" y="340" width="274" height="6" fill="#D4B895" stroke="#8A6F4E" stroke-width="1.1"/>
+
+  <!-- Nis Droger (y = 3..70 -> X 116..250, H 40..125 -> Y 346..516) -->
+  <rect x="123" y="348" width="120" height="168" rx="3" fill="#F2F0EC" stroke="#5A6B78" stroke-width="1.1"/>
+  <!-- Bedieningspaneel droger -->
+  <rect x="123" y="348" width="120" height="24" rx="2" fill="#E3E0DA" stroke="#8C969E" stroke-width="0.8"/>
+  <circle cx="183" cy="360" r="6" fill="#FFFFFF" stroke="#5A6B78" stroke-width="1"/>
+  <rect x="131" y="355" width="22" height="10" rx="1.5" fill="#C9D0D4" stroke="#8C969E" stroke-width="0.6"/>
+  <rect x="205" y="355" width="30" height="10" rx="1.5" fill="#3B454E"/>
+  <!-- Trommeldeur droger -->
+  <circle cx="183" cy="437" r="42" fill="#D8DCE0" stroke="#5A6B78" stroke-width="1.5"/>
+  <circle cx="183" cy="437" r="32" fill="#5D6770" stroke="#3B454E" stroke-width="1.2"/>
+  <circle cx="183" cy="437" r="29" fill="#464E55" opacity="0.6"/>
+  <path d="M164,422 A24,24 0 0 1 196,416" fill="none" stroke="#FFFFFF" stroke-width="1.6" opacity="0.45"/>
+  <text x="183" y="497" text-anchor="middle" font-size="8.6" font-weight="700" fill="#28343D">DROGER (67 cm nis)</text>
+  <text x="183" y="508" text-anchor="middle" font-size="7" fill="#4E5B65">Ø10 naar schacht / WP-klaar</text>
+
+  <!-- Tussenwand mistblauw tussen toestellen -->
+  <rect x="247" y="346" width="6" height="170" fill="#B8C4CC" stroke="#5A6B78" stroke-width="0.9"/>
+
+  <!-- Nis Wasmachine (y = 70..137 -> X 250..384, H 40..125 -> Y 346..516) -->
+  <rect x="257" y="348" width="120" height="168" rx="3" fill="#F2F0EC" stroke="#5A6B78" stroke-width="1.1"/>
+  <!-- Bedieningspaneel wasmachine -->
+  <rect x="257" y="348" width="120" height="24" rx="2" fill="#E3E0DA" stroke="#8C969E" stroke-width="0.8"/>
+  <circle cx="317" cy="360" r="6" fill="#FFFFFF" stroke="#5A6B78" stroke-width="1"/>
+  <rect x="265" y="355" width="22" height="10" rx="1.5" fill="#C9D0D4" stroke="#8C969E" stroke-width="0.6"/>
+  <rect x="339" y="355" width="30" height="10" rx="1.5" fill="#3B454E"/>
+  <!-- Trommeldeur wasmachine -->
+  <circle cx="317" cy="437" r="42" fill="#D8DCE0" stroke="#5A6B78" stroke-width="1.5"/>
+  <circle cx="317" cy="437" r="32" fill="#5D6770" stroke="#3B454E" stroke-width="1.2"/>
+  <circle cx="317" cy="437" r="29" fill="#3E4B56" opacity="0.7"/>
+  <path d="M298,422 A24,24 0 0 1 330,416" fill="none" stroke="#FFFFFF" stroke-width="1.6" opacity="0.45"/>
+  <text x="317" y="497" text-anchor="middle" font-size="8.6" font-weight="700" fill="#28343D">WASMACHINE (67 cm nis)</text>
+  <text x="317" y="508" text-anchor="middle" font-size="7" fill="#4E5B65">water &amp; afvoer via schacht</text>
+
+  <!-- Uittrekbaar licht-essen legplankje onder beide toestellen (H 36..40 -> Y 516..524) -->
+  <rect x="118" y="516" width="264" height="8" fill="#D4B895" stroke="#8A6F4E" stroke-width="1"/>
+  <rect x="169" y="518.5" width="28" height="3" rx="1" fill="#8C7355"/>
+  <rect x="303" y="518.5" width="28" height="3" rx="1" fill="#8C7355"/>
+  <text x="250" y="522.5" text-anchor="middle" font-size="5.8" font-weight="700" fill="#3D2F1E">uittrekbaar essen legplankje</text>
+
+  <!-- Lade-sokkel mistblauw (H 6..36 -> Y 524..584) -->
+  <rect x="120" y="526" width="128" height="56" fill="#B8C4CC" stroke="#5A6B78" stroke-width="1.2"/>
+  <rect x="252" y="526" width="128" height="56" fill="#B8C4CC" stroke="#5A6B78" stroke-width="1.2"/>
+  <!-- Bronzen grepen -->
+  <rect x="168" y="534" width="32" height="3.5" rx="1.5" fill="#8C7355"/>
+  <rect x="300" y="534" width="32" height="3.5" rx="1.5" fill="#8C7355"/>
+  <text x="184" y="560" text-anchor="middle" font-size="7.6" font-weight="600" fill="#28343D">Sokkellade 1</text>
+  <text x="316" y="560" text-anchor="middle" font-size="7.6" font-weight="600" fill="#28343D">Sokkellade 2</text>
+
+  <!-- Terugliggende plint (H 0..6 -> Y 584..596) -->
+  <rect x="116" y="584" width="268" height="12" fill="#8C99A3" stroke="#5A6B78" stroke-width="0.9"/>
+
+  <!-- ===== ZWEVENDE LICHT-ESSEN PLANK (H 175 cm -> onderkant Y 246, dikte 4 cm -> Y 238..246) ===== -->
+  <!-- LED-strip strip onderaan plank -->
+  <rect x="126" y="246" width="248" height="2.6" fill="#FFE6A3"/>
+  <!-- Plank zelf -->
+  <rect x="116" y="238" width="268" height="8" rx="1" fill="#D4B895" stroke="#8A6F4E" stroke-width="1.2"/>
+
+  <!-- Decoratie op zwevende plank: keramische potjes, gevouwen linnen in kaneel-oker, plantje -->
+  <!-- Links: glazen/keramische voorraadpotten -->
+  <rect x="134" y="210" width="18" height="28" rx="2" fill="#F7F4EE" fill-opacity="0.85" stroke="#8C7355" stroke-width="1"/>
+  <rect x="134" y="210" width="18" height="5" fill="#D4B895" stroke="#8A6F4E" stroke-width="0.7"/>
+  <rect x="156" y="216" width="16" height="22" rx="2" fill="#F7F4EE" fill-opacity="0.85" stroke="#8C7355" stroke-width="1"/>
+  <rect x="156" y="216" width="16" height="4.5" fill="#D4B895" stroke="#8A6F4E" stroke-width="0.7"/>
+  <!-- Kaneel-oker keramische vaas/pot -->
+  <path d="M188,238 L184,224 Q184,218 190,218 L196,218 Q202,218 202,224 L198,238 Z" fill="#C88D55" stroke="#8C5623" stroke-width="0.9"/>
+  <!-- Midden: stapel gevouwen linnen handdoeken -->
+  <rect x="226" y="229" width="44" height="9" rx="3" fill="#C88D55" stroke="#8C5623" stroke-width="0.8"/>
+  <rect x="229" y="220" width="38" height="9" rx="3" fill="#D4B895" stroke="#8A6F4E" stroke-width="0.8"/>
+  <rect x="232" y="212" width="32" height="8" rx="3" fill="#F7F4EE" stroke="#A3998C" stroke-width="0.8"/>
+  <!-- Rechts: hangplant in kaneel-oker pot -->
+  <path d="M332,238 L328,220 L356,220 L352,238 Z" fill="#C88D55" stroke="#8C5623" stroke-width="0.9"/>
+  <path d="M342,220 C334,206 322,208 320,216 M342,220 C340,202 350,200 356,210 M342,220 C350,210 364,210 366,222" fill="none" stroke="#6E8264" stroke-width="2" stroke-linecap="round"/>
+  <path d="M354,220 C364,230 364,248 358,262 M332,222 C324,234 326,246 322,256" fill="none" stroke="#6E8264" stroke-width="1.6" stroke-linecap="round"/>
+  <circle cx="320" cy="216" r="2.2" fill="#6E8264"/>
+  <circle cx="356" cy="210" r="2.2" fill="#6E8264"/>
+  <circle cx="366" cy="222" r="2.2" fill="#6E8264"/>
+  <circle cx="358" cy="262" r="2" fill="#6E8264"/>
+  <circle cx="322" cy="256" r="2" fill="#6E8264"/>
+
+  <!-- Slanke geborsteld bronzen hangroede onder zwevende plank (H 165 -> Y 266) -->
+  <line x1="146" y1="246" x2="146" y2="266" stroke="#8C7355" stroke-width="1.8"/>
+  <line x1="296" y1="246" x2="296" y2="266" stroke="#8C7355" stroke-width="1.8"/>
+  <line x1="140" y1="266" x2="302" y2="266" stroke="#8C7355" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Gestileerde hemden op hangers (rustig & luchtig, eindigen boven/rond spatrand) -->
+  <!-- Hemd 1: warm off-white -->
+  <g transform="translate(166,266)">
+    <path d="M12,0 C12,-4 16,-4 16,0 M14,1 L0,10 L28,10 Z" fill="none" stroke="#8C7355" stroke-width="1"/>
+    <path d="M0,10 L-7,24 L-1,27 L2,19 L2,46 L26,46 L26,19 L29,27 L35,24 L28,10 Z" fill="#F7F4EE" stroke="#9A8F80" stroke-width="0.9"/>
+    <line x1="14" y1="10" x2="14" y2="46" stroke="#C9C0B4" stroke-width="0.8"/>
+  </g>
+  <!-- Hemd 2: zacht mistblauw -->
+  <g transform="translate(212,266)">
+    <path d="M12,0 C12,-4 16,-4 16,0 M14,1 L0,10 L28,10 Z" fill="none" stroke="#8C7355" stroke-width="1"/>
+    <path d="M0,10 L-7,24 L-1,27 L2,19 L2,46 L26,46 L26,19 L29,27 L35,24 L28,10 Z" fill="#B8C4CC" stroke="#5A6B78" stroke-width="0.9"/>
+    <line x1="14" y1="10" x2="14" y2="46" stroke="#6E7F8C" stroke-width="0.8"/>
+  </g>
+  <!-- Hemd 3: warm kaneel-oker linnen -->
+  <g transform="translate(258,266)">
+    <path d="M12,0 C12,-4 16,-4 16,0 M14,1 L0,10 L28,10 Z" fill="none" stroke="#8C7355" stroke-width="1"/>
+    <path d="M0,10 L-7,24 L-1,27 L2,19 L2,46 L26,46 L26,19 L29,27 L35,24 L28,10 Z" fill="#C88D55" stroke="#8C5623" stroke-width="0.9" opacity="0.85"/>
+    <line x1="14" y1="10" x2="14" y2="46" stroke="#8C5623" stroke-width="0.8" opacity="0.5"/>
+  </g>
+
+  <text x="339" y="274" text-anchor="middle" font-size="6.8" fill="#7A654E">2700K LED-strip</text>
+  <text x="339" y="283" text-anchor="middle" font-size="6.6" fill="#7A654E">+ bronzen roede</text>
+
+  <!-- ===== 2. COMPACT WERK- EN VOUWBLAD (y = 137..205 -> X 384..520, H = 0..92 cm -> Y 412..596) ===== -->
+  <!-- Romp / zijwand -->
+  <rect x="384" y="418" width="136" height="178" fill="#B8C4CC" stroke="#5A6B78" stroke-width="1.3"/>
+  <!-- 3 cm massief licht-essen werkblad (H 89..92 -> Y 412..418) -->
+  <rect x="384" y="412" width="138" height="6" rx="1.5" fill="#D4B895" stroke="#8A6F4E" stroke-width="1.2"/>
+  <!-- Korte spatrand op werkblad -->
+  <rect x="384" y="396" width="136" height="16" fill="#D4B895" stroke="#8A6F4E" stroke-width="0.9"/>
+
+  <!-- 1 kolom van 2 mistblauwe lades -->
+  <!-- Bovenste lade (uittrekbare strijkplank) H 50..89 -> Y 420..496 -->
+  <rect x="388" y="421" width="128" height="74" fill="#B8C4CC" stroke="#5A6B78" stroke-width="1.2"/>
+  <rect x="436" y="431" width="32" height="3.5" rx="1.5" fill="#8C7355"/>
+  <text x="452" y="458" text-anchor="middle" font-size="7.8" font-weight="700" fill="#28343D">Lade 1</text>
+  <text x="452" y="469" text-anchor="middle" font-size="6.8" fill="#3B4954">(uittrekb. strijkplank)</text>
+  <!-- Onderste diepe lade H 6..48 -> Y 499..582 -->
+  <rect x="388" y="499" width="128" height="83" fill="#B8C4CC" stroke="#5A6B78" stroke-width="1.2"/>
+  <rect x="436" y="510" width="32" height="3.5" rx="1.5" fill="#8C7355"/>
+  <text x="452" y="544" text-anchor="middle" font-size="7.8" font-weight="700" fill="#28343D">Lade 2 (diep)</text>
+  <text x="452" y="555" text-anchor="middle" font-size="6.8" fill="#3B4954">wasmiddel / doeken</text>
+  <!-- Plint H 0..6 -->
+  <rect x="384" y="584" width="136" height="12" fill="#8C99A3" stroke="#5A6B78" stroke-width="0.9"/>
+
+  <!-- Boven werkblad: 1 kort licht-essen plankje uitgelijnd op H 175 cm! -->
+  <rect x="396" y="238" width="112" height="8" rx="1" fill="#D4B895" stroke="#8A6F4E" stroke-width="1.2"/>
+  <rect x="412" y="220" width="16" height="18" rx="1.5" fill="#C88D55" stroke="#8C5623" stroke-width="0.8"/>
+  <rect x="456" y="222" width="36" height="16" rx="2" fill="#F7F4EE" stroke="#9A8F80" stroke-width="0.8"/>
+  <text x="452" y="258" text-anchor="middle" font-size="6.8" fill="#7A654E">kort plankje (H 175)</text>
+
+  <!-- Licht-essen pegboard (H 130..164 -> Y 268..336) -->
+  <rect x="396" y="268" width="112" height="68" rx="2" fill="#D4B895" stroke="#8A6F4E" stroke-width="1.2"/>
+  <!-- Subtiel gaatjesraster -->
+  <g fill="#8A6F4E" opacity="0.5">
+    <circle cx="408" cy="280" r="1.4"/><circle cx="422" cy="280" r="1.4"/><circle cx="436" cy="280" r="1.4"/><circle cx="450" cy="280" r="1.4"/><circle cx="464" cy="280" r="1.4"/><circle cx="478" cy="280" r="1.4"/><circle cx="492" cy="280" r="1.4"/>
+    <circle cx="408" cy="294" r="1.4"/><circle cx="422" cy="294" r="1.4"/><circle cx="436" cy="294" r="1.4"/><circle cx="450" cy="294" r="1.4"/><circle cx="464" cy="294" r="1.4"/><circle cx="478" cy="294" r="1.4"/><circle cx="492" cy="294" r="1.4"/>
+    <circle cx="408" cy="308" r="1.4"/><circle cx="422" cy="308" r="1.4"/><circle cx="436" cy="308" r="1.4"/><circle cx="450" cy="308" r="1.4"/><circle cx="464" cy="308" r="1.4"/><circle cx="478" cy="308" r="1.4"/><circle cx="492" cy="308" r="1.4"/>
+    <circle cx="408" cy="322" r="1.4"/><circle cx="422" cy="322" r="1.4"/><circle cx="436" cy="322" r="1.4"/><circle cx="450" cy="322" r="1.4"/><circle cx="464" cy="322" r="1.4"/><circle cx="478" cy="322" r="1.4"/><circle cx="492" cy="322" r="1.4"/>
+  </g>
+  <!-- Kleine hangende accessoires op pegboard -->
+  <rect x="414" y="286" width="18" height="24" rx="2" fill="#C88D55" stroke="#8C5623" stroke-width="0.7"/>
+  <rect x="444" y="284" width="38" height="10" rx="1.5" fill="#F7F4EE" stroke="#8A6F4E" stroke-width="0.7"/>
+  <line x1="486" y1="296" x2="486" y2="322" stroke="#8C7355" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="452" y="346" text-anchor="middle" font-size="6.8" fill="#5A452D">essen pegboard</text>
+
+  <!-- Opklapbaar wanddroogrek (H 102..122 -> Y 352..392) -->
+  <rect x="398" y="352" width="108" height="36" rx="2" fill="#E9D8C0" fill-opacity="0.75" stroke="#8C7355" stroke-width="1"/>
+  <g stroke="#8C7355" stroke-width="1.4">
+    <line x1="406" y1="358" x2="498" y2="358"/>
+    <line x1="406" y1="365" x2="498" y2="365"/>
+    <line x1="406" y1="372" x2="498" y2="372"/>
+    <line x1="406" y1="379" x2="498" y2="379"/>
+  </g>
+  <text x="452" y="388" text-anchor="middle" font-size="6.1" font-weight="600" fill="#5A452D">opklapbaar wanddroogrek</text>
+
+  <!-- ===== 3. VRIJE WAND (y = 205..225 -> X 520..560) ===== -->
+  <text x="540" y="355" text-anchor="middle" font-size="7.5" fill="#8A7B6A">20 vrij</text>
+
+  <!-- ===== 4. GARAGEDEUR (y = 225..322 -> X 560..754, 82 cm deurblad) ===== -->
+  <!-- Kozijn (7,5 cm = 15 px links/rechts, H 208,5 cm boven -> Y 179) -->
+  <rect x="560" y="179" width="194" height="417" fill="#CFC6B8" stroke="#7A7064" stroke-width="1.3"/>
+  <!-- Deurblad 82 cm (X 575..739, H 201 cm -> Y 194..596) -->
+  <rect x="575" y="194" width="164" height="402" fill="#E3DBD0" stroke="#7A7064" stroke-width="1.2"/>
+  <!-- Subtiel paneellijntje -->
+  <rect x="593" y="218" width="128" height="156" fill="none" stroke="#C2B8AA" stroke-width="1"/>
+  <rect x="593" y="400" width="128" height="168" fill="none" stroke="#C2B8AA" stroke-width="1"/>
+  <!-- Geborsteld bronzen klink (links, H 105 -> Y 386) -->
+  <circle cx="589" cy="386" r="4" fill="#8C7355"/>
+  <rect x="589" y="384" width="20" height="4" rx="2" fill="#8C7355"/>
+  <circle cx="589" cy="399" r="3" fill="#8C7355"/>
+  <!-- Scharnieren rechts (Keukenmuur-zijde) -->
+  <rect x="737" y="232" width="4" height="16" fill="#8C7355"/>
+  <rect x="737" y="388" width="4" height="16" fill="#8C7355"/>
+  <rect x="737" y="544" width="4" height="16" fill="#8C7355"/>
+  <text x="657" y="300" text-anchor="middle" font-size="11" font-weight="700" fill="#5A5046">GARAGEDEUR</text>
+  <text x="657" y="316" text-anchor="middle" font-size="8.8" fill="#6F6559">82 cm opening (97 incl. kozijn)</text>
+  <text x="657" y="330" text-anchor="middle" font-size="7.6" fill="#8C7355">bronzen klink</text>
+
+  <!-- Eindstrook y = 322..325 (3 cm = 6 px, *6 cm in deursom 328 cm) -->
+  <line x1="754" y1="100" x2="754" y2="596" stroke="#BEB5A6" stroke-width="0.6" stroke-dasharray="2,2"/>
+
+  <!-- ===== HOOGTEMAATLIJNEN (LINKS: 0, 40, 92, 128, 143, 175, 248 cm) ===== -->
+  <g stroke="#3A5A7A" stroke-width="0.8">
+    <line x1="72" y1="100" x2="72" y2="596"/>
+    <!-- ticks + stippellijnen naar element -->
+    <line x1="66" y1="100" x2="108" y2="100"/>
+    <line x1="66" y1="246" x2="114" y2="246" stroke-dasharray="2,2"/>
+    <line x1="66" y1="310" x2="108" y2="310" stroke-dasharray="2,2"/>
+    <line x1="66" y1="340" x2="108" y2="340" stroke-dasharray="2,2"/>
+    <line x1="66" y1="412" x2="108" y2="412" stroke-dasharray="2,2"/>
+    <line x1="66" y1="516" x2="108" y2="516" stroke-dasharray="2,2"/>
+    <line x1="66" y1="596" x2="108" y2="596"/>
+  </g>
+  <g font-size="9" font-weight="600" fill="#3A5A7A" text-anchor="end">
+    <text x="62" y="103">248</text>
+    <text x="62" y="249">175</text>
+    <text x="62" y="313">143</text>
+    <text x="62" y="343">128</text>
+    <text x="62" y="415">92</text>
+    <text x="62" y="519">40</text>
+    <text x="62" y="599">0 cm</text>
+  </g>
+  <text x="24" y="348" text-anchor="middle" font-size="8.5" font-weight="700" fill="#3A5A7A" transform="rotate(-90 24 348)" letter-spacing="1">HOOGTE (cm)</text>
+
+  <!-- Hoogte-accenten op de rechterzijmarge -->
+  <g stroke="#8C7355" stroke-width="1">
+    <line x1="780" y1="100" x2="780" y2="340"/>
+    <line x1="774" y1="100" x2="786" y2="100"/>
+    <line x1="774" y1="340" x2="786" y2="340"/>
+    <line x1="780" y1="340" x2="780" y2="596" stroke="#5A6B78"/>
+    <line x1="774" y1="596" x2="786" y2="596" stroke="#5A6B78"/>
+  </g>
+  <text x="794" y="216" font-size="9" font-weight="700" fill="#8C7355">120 cm</text>
+  <text x="794" y="229" font-size="8" fill="#8C7355">open wand</text>
+  <text x="794" y="241" font-size="7.4" fill="#8C7355">(geen kasten)</text>
+  <text x="794" y="466" font-size="9" font-weight="700" fill="#5A6B78">128 cm</text>
+  <text x="794" y="479" font-size="8" fill="#5A6B78">halfhoge</text>
+  <text x="794" y="491" font-size="8" fill="#5A6B78">waskast</text>
+
+  <!-- ===== BREEDTEMAATLIJNEN (ONDER: 3, 67, 67, 68, 20, 97, 3 cm) ===== -->
+  <g stroke="#3A5A7A" stroke-width="0.8">
+    <line x1="110" y1="636" x2="760" y2="636"/>
+    <line x1="110" y1="628" x2="110" y2="644"/>
+    <line x1="116" y1="628" x2="116" y2="644"/>
+    <line x1="250" y1="628" x2="250" y2="644"/>
+    <line x1="384" y1="628" x2="384" y2="644"/>
+    <line x1="520" y1="628" x2="520" y2="644"/>
+    <line x1="560" y1="628" x2="560" y2="644"/>
+    <line x1="754" y1="628" x2="754" y2="644"/>
+    <line x1="760" y1="628" x2="760" y2="644"/>
+  </g>
+  <g font-size="8.6" font-weight="600" fill="#3A5A7A" text-anchor="middle">
+    <text x="108" y="655" font-size="7.6">3</text>
+    <text x="183" y="653">67 (droger)</text>
+    <text x="317" y="653">67 (wasm.)</text>
+    <text x="452" y="653">68 (werkblad)</text>
+    <text x="540" y="653">20</text>
+    <text x="657" y="653">97 (garagedeur)</text>
+    <text x="762" y="655" font-size="7.6">3*</text>
+  </g>
+  <text x="435" y="667" text-anchor="middle" font-size="8" fill="#6F6559">Som: 3 + 67 + 67 + 68 + 20 + 97 + 3 = 325 cm (*6 cm in deursom 328 cm)</text>
+
+  <!-- ===== COMPACTE KLEURENPALET-LEGENDE ===== -->
+  <g transform="translate(65,682)" font-size="9" fill="#3B332B">
+    <rect x="0" y="0" width="770" height="62" rx="8" fill="#FFFFFF" stroke="#D6CEC2"/>
+    <rect x="14" y="13" width="16" height="12" fill="#B8C4CC" stroke="#5A6B78"/><text x="36" y="23">Mistblauw-pastel (#B8C4CC)</text>
+    <rect x="195" y="13" width="16" height="12" fill="#D4B895" stroke="#8A6F4E"/><text x="217" y="23">Licht naturel essen (#D4B895)</text>
+    <rect x="382" y="13" width="16" height="12" fill="#F0E9DF" stroke="#B8ADA0"/><text x="404" y="23">Warm kalkzand (#F0E9DF)</text>
+    <rect x="556" y="13" width="16" height="12" fill="#8C7355" stroke="#5A452D"/><text x="578" y="23">Geborsteld brons (#8C7355)</text>
+
+    <rect x="14" y="36" width="16" height="12" fill="#C88D55" stroke="#8C5623"/><text x="36" y="46">Kaneel-oker accent (#C88D55)</text>
+    <rect x="195" y="36" width="16" height="12" fill="#D6CEC2" stroke="#9A8F80"/><text x="217" y="46">Vloer 60×60 greige (#D6CEC2)</text>
+    <rect x="382" y="36" width="16" height="12" fill="#F7F4EE" stroke="#BEB5A6"/><text x="404" y="46">Plafond off-white (#F7F4EE)</text>
+    <rect x="556" y="36" width="16" height="12" fill="#FFE6A3" stroke="#C49A3A"/><text x="578" y="46">2700K LED-strip (onder plank)</text>
+  </g>
+</svg>

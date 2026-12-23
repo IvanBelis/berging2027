@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 910" width="760" height="910" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <!-- Schaal: 1 cm = 2 px. Binnenmaat ruimte 209 x 325 cm -> 418 x 650 px, oorsprong binnenhoek Buitenmuur/Blinde muur op (120,100) -->
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#7A5438" stroke-width="1.2"/>
+    </pattern>
+    <marker id="arrowVent" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3E7A44"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="910" fill="#FBF8F3"/>
+  <text x="329" y="30" text-anchor="middle" font-size="18" font-weight="700" fill="#4A3F35">Alternatief 2 — "Kasjmier &amp; Noten Atelier" (Compacte L-opstelling)</text>
+  <text x="329" y="50" text-anchor="middle" font-size="11" fill="#7A6D60">Bovenaanzicht · schaal 1 cm = 2 px (1:50 bij 100%) · maten in cm · waskolom naast garagedeur</text>
+
+  <!-- Vloer (warm zandbeige #D4C7B6) -->
+  <rect x="120" y="100" width="418" height="650" fill="#EAE2D6"/>
+
+  <!-- Tegelraster 60x60 cm (120x120 px) recht raster als schaalreferentie -->
+  <g stroke="#D4C7B6" stroke-width="0.9" opacity="0.9">
+    <line x1="240" y1="100" x2="240" y2="750"/>
+    <line x1="360" y1="100" x2="360" y2="750"/>
+    <line x1="480" y1="100" x2="480" y2="750"/>
+    <line x1="120" y1="220" x2="538" y2="220"/>
+    <line x1="120" y1="340" x2="538" y2="340"/>
+    <line x1="120" y1="460" x2="538" y2="460"/>
+    <line x1="120" y1="580" x2="538" y2="580"/>
+    <line x1="120" y1="700" x2="538" y2="700"/>
+  </g>
+
+  <!-- ===== KASTEN BLINDE MUUR (x = 0..209 cm) ===== -->
+  <!-- Paslat links x 0-3 (3 cm, diep 50) -->
+  <rect x="120" y="100" width="6" height="100" fill="#CBB8A6" stroke="#8F7966" stroke-width="1"/>
+
+  <!-- Kasjmier bezem- & voorraadkast x 3-88 (85 cm, 2 deuren à 42,5 cm, diep 50, H 248) -->
+  <rect x="126" y="100" width="85" height="100" fill="#D8C8B8" stroke="#8F7966" stroke-width="1.5"/>
+  <rect x="211" y="100" width="85" height="100" fill="#D8C8B8" stroke="#8F7966" stroke-width="1.5"/>
+  <text x="168.5" y="136" text-anchor="middle" font-size="9" font-weight="700" fill="#4A3B2E">BEZEM</text>
+  <text x="168.5" y="149" text-anchor="middle" font-size="8" fill="#4A3B2E">42,5×50</text>
+  <text x="168.5" y="161" text-anchor="middle" font-size="7.3" fill="#4A3B2E">laadpunt +</text>
+  <text x="168.5" y="171" text-anchor="middle" font-size="7.3" fill="#4A3B2E">bezem/dweil</text>
+  <text x="253.5" y="136" text-anchor="middle" font-size="8.8" font-weight="700" fill="#4A3B2E">VOORRAAD</text>
+  <text x="253.5" y="149" text-anchor="middle" font-size="8" fill="#4A3B2E">42,5×50</text>
+  <text x="253.5" y="161" text-anchor="middle" font-size="7.3" fill="#4A3B2E">planken +</text>
+  <text x="253.5" y="171" text-anchor="middle" font-size="7.3" fill="#4A3B2E">strijkplank</text>
+  <!-- Greepjes champagne messing -->
+  <rect x="206" y="191" width="3" height="6" rx="1" fill="#B8965A"/>
+  <rect x="213" y="191" width="3" height="6" rx="1" fill="#B8965A"/>
+
+  <!-- Paslat midden x 88-91 (3 cm, diep 50) -->
+  <rect x="296" y="100" width="6" height="100" fill="#CBB8A6" stroke="#8F7966" stroke-width="1"/>
+
+  <!-- ===== HOEKKAST + MASSIEF WALNOOT WERKBLAD (x 91..209 / y 0..71, H 92 cm) ===== -->
+  <path d="M302,100 H538 V242 H398 V216 H302 Z" fill="#7A5438" stroke="#4E3422" stroke-width="1.5"/>
+  <!-- Technische schacht 10 cm achter de hoekkast (x 199..209, y 0..71) -->
+  <rect x="518" y="100" width="20" height="142" fill="url(#hatch)" stroke="#4E3422" stroke-width="1" opacity="0.9"/>
+  <!-- Stippellijn scheiding ladekolom (48 cm) vs hoekgedeelte (70 cm) -->
+  <line x1="398" y1="100" x2="398" y2="216" stroke="#EFE7DC" stroke-width="1" stroke-dasharray="4,3" opacity="0.7"/>
+  <!-- Stippellijn wandzone pegboard / plankjes erboven (subtiel) -->
+  <rect x="306" y="104" width="206" height="12" fill="none" stroke="#D8C8B8" stroke-width="0.9" stroke-dasharray="3,2" opacity="0.8"/>
+
+  <!-- Labels ladekolom (x = 91..139, 48 cm) -->
+  <text x="350" y="140" text-anchor="middle" font-size="8.6" font-weight="700" fill="#FBF8F3">2 LADES</text>
+  <text x="350" y="152" text-anchor="middle" font-size="7.8" fill="#EFE7DC">48×58 · H 92</text>
+  <text x="350" y="164" text-anchor="middle" font-size="7.2" fill="#EFE7DC">uittrekb.</text>
+  <text x="350" y="174" text-anchor="middle" font-size="7.2" fill="#EFE7DC">strijkplank</text>
+  <text x="350" y="188" text-anchor="middle" font-size="7" fill="#D8C8B8">pegboard +</text>
+  <text x="350" y="198" text-anchor="middle" font-size="7" fill="#D8C8B8">2 planken</text>
+  <!-- Champagne messing ladegreep indicatie -->
+  <rect x="336" y="211" width="28" height="2.8" rx="1" fill="#B8965A"/>
+
+  <!-- Labels hoekkast / walnoot werkblad (x = 139..209, y = 0..71) -->
+  <text x="458" y="144" text-anchor="middle" font-size="9.2" font-weight="700" fill="#FBF8F3">WALNOOT</text>
+  <text x="458" y="156" text-anchor="middle" font-size="9.2" font-weight="700" fill="#FBF8F3">WERKBLAD</text>
+  <text x="458" y="169" text-anchor="middle" font-size="8" fill="#EFE7DC">hoek 70×71 · H 92</text>
+  <text x="458" y="182" text-anchor="middle" font-size="7.2" fill="#EFE7DC">korte roede +</text>
+  <text x="458" y="192" text-anchor="middle" font-size="7.2" fill="#EFE7DC">hoekopberging</text>
+  <text x="458" y="205" text-anchor="middle" font-size="6.9" fill="#D8C8B8">achterlangs: Ø 10 buis</text>
+
+  <!-- Inklapbaar walnoot droogrek op zijwand waskolom (y = 71) -->
+  <line x1="406" y1="238" x2="478" y2="238" stroke="#EFE7DC" stroke-width="2" stroke-dasharray="4,2"/>
+  <text x="442" y="232" text-anchor="middle" font-size="6.8" fill="#F7F3EC">inklapb. droogrek</text>
+
+  <!-- ===== WASKOLOM GARAGEMUUR (x 139..209 = 70 cm diep, y 71..205 = 134 cm breed) ===== -->
+  <rect x="398" y="242" width="140" height="268" fill="#D8C8B8" stroke="#8F7966" stroke-width="1.5"/>
+  <!-- Technische schacht 10 cm (x 199..209, y 71..205) -->
+  <rect x="518" y="242" width="20" height="268" fill="url(#hatch)" stroke="#7A5438" stroke-width="1"/>
+
+  <!-- Droogkast y 71..138 (67 cm nis) -->
+  <rect x="404" y="248" width="110" height="122" fill="#F6F4F0" stroke="#8F7966" stroke-width="1.2"/>
+  <circle cx="459" cy="309" r="30" fill="#FFFFFF" stroke="#6E665E" stroke-width="1.3"/>
+  <circle cx="459" cy="309" r="24" fill="none" stroke="#B8ADA1" stroke-width="0.8" stroke-dasharray="2,2"/>
+  <text x="459" y="304" text-anchor="middle" font-size="9.5" font-weight="700" fill="#4A3B2E">DROOG-</text>
+  <text x="459" y="315" text-anchor="middle" font-size="9.5" font-weight="700" fill="#4A3B2E">KAST</text>
+  <text x="459" y="326" text-anchor="middle" font-size="7.6" fill="#6E5F51">60×60 (nis 67)</text>
+
+  <!-- Wasmachine y 138..205 (67 cm nis) -->
+  <rect x="404" y="382" width="110" height="122" fill="#F6F4F0" stroke="#8F7966" stroke-width="1.2"/>
+  <circle cx="459" cy="443" r="30" fill="#FFFFFF" stroke="#6E665E" stroke-width="1.3"/>
+  <circle cx="459" cy="443" r="24" fill="none" stroke="#B8ADA1" stroke-width="0.8" stroke-dasharray="2,2"/>
+  <text x="459" y="438" text-anchor="middle" font-size="9.2" font-weight="700" fill="#4A3B2E">WAS-</text>
+  <text x="459" y="449" text-anchor="middle" font-size="9.2" font-weight="700" fill="#4A3B2E">MACHINE</text>
+  <text x="459" y="460" text-anchor="middle" font-size="7.6" fill="#6E5F51">60×60 (nis 67)</text>
+
+  <!-- Scheidingslijn tussen droogkast & wasmachine (y = 138) -->
+  <line x1="398" y1="376" x2="518" y2="376" stroke="#8F7966" stroke-width="1.4"/>
+  <!-- Voetregel waskolom -->
+  <text x="459" y="502" text-anchor="middle" font-size="7.2" fill="#5A4B3D">sokkel 40 · nis 45 · bovenkast tot 248</text>
+
+  <!-- Route Ø 10 cm luchtafvoerbuis door schacht + achter hoekkast naar ventilatiegat -->
+  <path d="M514,309 L527,309 L527,108 L516,96" fill="none" stroke="#3E7A44" stroke-width="2.4" stroke-dasharray="5,3" marker-end="url(#arrowVent)"/>
+  <text x="529" y="218" text-anchor="middle" font-size="7.4" font-weight="700" fill="#2E5E33" transform="rotate(90 529 218)">Ø 10 AFVOER</text>
+  <text x="528" y="430" text-anchor="middle" font-size="7.4" font-weight="700" fill="#5E402B" transform="rotate(90 528 430)">SCHACHT 10 cm</text>
+
+  <!-- Vrije wand y 205..225 (20 cm = 40 px) -->
+  <rect x="498" y="510" width="40" height="40" fill="none" stroke="#9A8E80" stroke-width="0.9" stroke-dasharray="2,2"/>
+  <text x="518" y="533" text-anchor="middle" font-size="7.5" fill="#6E6256">20 vrij</text>
+
+  <!-- Open kast te behouden: 40 langs Buitenmuur (y 285-325) x 60 diep (x 0-60) -->
+  <rect x="120" y="670" width="120" height="80" fill="#EFE0CC" stroke="#9C7A52" stroke-width="1.5"/>
+  <text x="180" y="705" text-anchor="middle" font-size="9.5" font-weight="700" fill="#6B4A26">OPEN KAST</text>
+  <text x="180" y="718" text-anchor="middle" font-size="8.3" fill="#6B4A26">(behouden) 40×60</text>
+
+  <!-- Optionele koelkastzone: x 0-60, y 215-275 (60x60 recht tegenover garagedeur) -->
+  <rect x="120" y="530" width="120" height="120" fill="none" stroke="#7A6E60" stroke-width="1.3" stroke-dasharray="6,4"/>
+  <text x="180" y="583" text-anchor="middle" font-size="9.5" font-weight="700" fill="#5A5046">OPTIE</text>
+  <text x="180" y="596" text-anchor="middle" font-size="8.3" fill="#5A5046">koelkast 60×60</text>
+  <text x="180" y="608" text-anchor="middle" font-size="7.6" fill="#5A5046">(t.o. garagedeur)</text>
+
+  <!-- ===== MUREN ===== -->
+  <g fill="#5A5046">
+    <rect x="105" y="85" width="448" height="15"/>              <!-- Blinde muur -->
+    <rect x="105" y="85" width="15" height="141"/>              <!-- Buitenmuur boven deur -->
+    <rect x="105" y="434" width="15" height="331"/>             <!-- Buitenmuur onder deur -->
+    <rect x="105" y="750" width="135" height="15"/>             <!-- Keukenmuur links -->
+    <rect x="434" y="750" width="119" height="15"/>             <!-- Keukenmuur rechts -->
+    <rect x="538" y="85" width="15" height="465"/>              <!-- Garagemuur boven -->
+    <rect x="538" y="744" width="15" height="21"/>              <!-- Garagemuur onder -->
+  </g>
+  <!-- Deurstijlen / kozijnen -->
+  <g fill="#9A8F80">
+    <rect x="240" y="750" width="15" height="15"/><rect x="419" y="750" width="15" height="15"/>
+    <rect x="538" y="550" width="15" height="15"/><rect x="538" y="729" width="15" height="15"/>
+  </g>
+
+  <!-- ===== DEUREN ===== -->
+  <!-- Buitendeur 104, enkele glazen deur, scharnier zijde Blinde muur (y=63), draait naar binnen -->
+  <line x1="120" y1="226" x2="120" y2="434" stroke="#C9B79C" stroke-width="2"/>
+  <path d="M120,434 A208,208 0 0 0 328,226" fill="none" stroke="#B96B4B" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <line x1="120" y1="226" x2="328" y2="226" stroke="#B96B4B" stroke-width="4" stroke-linecap="round"/>
+  <text x="235" y="294" text-anchor="middle" font-size="9.5" font-weight="700" fill="#8C482E">BUITENDEUR 104</text>
+  <text x="235" y="306" text-anchor="middle" font-size="8.2" fill="#8C482E">enkel glas, warm houten kader</text>
+  <text x="235" y="317" text-anchor="middle" font-size="7.8" fill="#8C482E">13 vrij (kast) · 5 vrij (hoekkast)</text>
+
+  <!-- Keukendeur 82, scharnier zijde Buitenmuur -->
+  <path d="M419,750 A164,164 0 0 0 255,586" fill="none" stroke="#B96B4B" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <line x1="255" y1="750" x2="255" y2="586" stroke="#B96B4B" stroke-width="4" stroke-linecap="round"/>
+  <text x="332" y="706" text-anchor="middle" font-size="9.2" font-weight="700" fill="#8C482E">KEUKENDEUR 82</text>
+
+  <!-- Garagedeur 82, scharnier zijde Keukenmuur -->
+  <path d="M538,565 A164,164 0 0 0 374,729" fill="none" stroke="#B96B4B" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <line x1="538" y1="729" x2="374" y2="729" stroke="#B96B4B" stroke-width="4" stroke-linecap="round"/>
+  <text x="468" y="660" text-anchor="middle" font-size="9.2" font-weight="700" fill="#8C482E">GARAGEDEUR 82</text>
+
+  <!-- ===== TECHNIEK ===== -->
+  <!-- Ventilatiegat (x ≈ 195-199, y = 0) -->
+  <circle cx="514" cy="92" r="8" fill="#DCEBD8" stroke="#3E7A44" stroke-width="1.5"/>
+  <text x="514" y="95" text-anchor="middle" font-size="6.2" font-weight="700" fill="#2E5E33">VENT</text>
+  <!-- Water & afvoer y ≈ 126-135 cm -->
+  <rect x="532" y="352" width="6" height="18" fill="#3A7CA5"/>
+  <text x="548" y="366" font-size="7.8" fill="#3A7CA5" transform="rotate(90 548 366)">water</text>
+  <!-- Elektra y ≈ 150 cm -->
+  <rect x="532" y="393" width="6" height="14" fill="#B8965A"/>
+  <text x="548" y="405" font-size="7.8" fill="#8A6C35" transform="rotate(90 548 405)">elektra</text>
+  <!-- Lichtschakelaar y ≈ 171 cm -->
+  <circle cx="114" cy="442" r="5" fill="#F7E7A1" stroke="#B08A1E" stroke-width="1.2"/>
+  <text x="128" y="446" font-size="8" fill="#7A5E10">schakelaar</text>
+  <!-- Plafondlichtpunt (centraal) -->
+  <circle cx="329" cy="425" r="9" fill="#FFF3D1" stroke="#C49A3A" stroke-width="1.4"/>
+  <line x1="322" y1="418" x2="336" y2="432" stroke="#C49A3A" stroke-width="1.2"/>
+  <line x1="336" y1="418" x2="322" y2="432" stroke="#C49A3A" stroke-width="1.2"/>
+  <text x="329" y="447" text-anchor="middle" font-size="8" fill="#8C6A20">plafondlicht</text>
+
+  <!-- Vrije breedte 139 cm (~2,3 tegels 60x60) -->
+  <line x1="120" y1="490" x2="398" y2="490" stroke="#6E6256" stroke-width="1" stroke-dasharray="2,3"/>
+  <text x="259" y="485" text-anchor="middle" font-size="8.8" fill="#4A3F35">vrije breedte 139 cm (~2,3 tegels 60×60)</text>
+
+  <!-- Speling buitendeur: 13 cm bij bezemkast, 5 cm bij hoekkast -->
+  <line x1="130" y1="200" x2="130" y2="226" stroke="#3A5A7A" stroke-width="1"/>
+  <text x="135" y="216" font-size="7.2" font-weight="600" fill="#3A5A7A">13 vrij</text>
+  <line x1="318" y1="216" x2="318" y2="226" stroke="#3A5A7A" stroke-width="1.1"/>
+  <text x="333" y="224" font-size="7.2" font-weight="700" fill="#3A5A7A">5 vrij!</text>
+
+  <!-- ===== MUURNAMEN ===== -->
+  <g font-size="13" font-weight="700" fill="#7A6D60" letter-spacing="2" text-anchor="middle">
+    <text x="329" y="76">BLINDE MUUR 209</text>
+    <text x="329" y="788">KEUKENMUUR 209</text>
+    <text x="88" y="425" transform="rotate(-90 88 425)">BUITENMUUR 325</text>
+    <text x="574" y="425" transform="rotate(90 574 425)">GARAGEMUUR 325</text>
+  </g>
+
+  <!-- ===== MATEN ===== -->
+  <g font-size="8.6" fill="#3A5A7A" text-anchor="middle">
+    <line x1="120" y1="64" x2="538" y2="64" stroke="#3A5A7A" stroke-width="0.8"/>
+    <text x="208" y="61">3 + 85 (2×42,5) + 3</text>
+    <text x="350" y="61">48 (lades)</text>
+    <text x="468" y="61">70 (hoek)</text>
+
+    <line x1="604" y1="100" x2="604" y2="750" stroke="#3A5A7A" stroke-width="0.8"/>
+    <text x="616" y="105" text-anchor="start">0</text>
+    <text x="616" y="175" text-anchor="start">werkblad 0–71 (71)</text>
+    <text x="616" y="312" text-anchor="start">droogk. 71–138 (67)</text>
+    <text x="616" y="446" text-anchor="start">wasm. 138–205 (67)</text>
+    <text x="616" y="534" text-anchor="start">vrij 205–225 (20)</text>
+    <text x="616" y="650" text-anchor="start">garagedeur 225–322</text>
+    <text x="616" y="748" text-anchor="start">325 (3 eind*)</text>
+  </g>
+
+  <!-- ===== LEGENDE ===== -->
+  <g transform="translate(55,812)" font-size="9.6" fill="#4A3F35">
+    <rect x="0" y="0" width="650" height="86" rx="8" fill="#FFFFFF" stroke="#D6CCBC"/>
+    <rect x="14" y="12" width="16" height="12" fill="#D8C8B8" stroke="#8F7966"/><text x="36" y="22">Kasjmier-taupe (#D8C8B8)</text>
+    <rect x="218" y="12" width="16" height="12" fill="#7A5438" stroke="#4E3422"/><text x="240" y="22">Geolied walnoot (#7A5438)</text>
+    <rect x="424" y="12" width="16" height="12" fill="url(#hatch)" stroke="#7A5438"/><text x="446" y="22">Technische schacht (10 cm)</text>
+
+    <rect x="14" y="34" width="16" height="12" fill="#B8965A" stroke="#8A6C35"/><text x="36" y="44">Champagne messing (#B8965A)</text>
+    <rect x="218" y="34" width="16" height="12" fill="#EFE0CC" stroke="#9C7A52"/><text x="240" y="44">Te behouden open kast</text>
+    <line x1="424" y1="40" x2="440" y2="40" stroke="#3E7A44" stroke-width="2.2" stroke-dasharray="4,2"/><text x="446" y="44">Route Ø 10 cm luchtafvoer</text>
+
+    <rect x="14" y="54" width="16" height="12" fill="none" stroke="#7A6E60" stroke-dasharray="4,3"/><text x="36" y="64">Optionele koelkastzone (60×60)</text>
+    <line x1="218" y1="60" x2="234" y2="60" stroke="#B96B4B" stroke-width="1.8" stroke-dasharray="4,3"/><text x="240" y="64">Deurzwaai / roestterracotta (#B96B4B)</text>
+    <text x="14" y="79" font-size="8.4" fill="#7A6D60">Maten volgens Afmetingen.md (209 × 325 × 248 cm). *6 cm in deursom 328 cm. Vloer: 60×60 tegels (#D4C7B6), muren (#EFE7DC).</text>
+  </g>
+</svg>
