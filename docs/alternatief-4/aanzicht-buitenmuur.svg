@@ -26,11 +26,11 @@
     <line x1="715" y1="584" x2="715" y2="596"/>
   </g>
 
-  <!-- ===== 1. BESTAANDE OPEN KAST (y = 285..325 = 40 cm -> X = 115..195, diep 60, H 248) ===== -->
+  <!-- ===== 1. BESTAANDE OPEN KAST (WIT, y = 285..325 = 40 cm -> X = 115..195, diep 60, H 248) ===== -->
   <g>
-    <rect x="115" y="88" width="80" height="496" fill="#F3E6C9" stroke="#A9773E" stroke-width="1.4"/>
+    <rect x="115" y="88" width="80" height="496" fill="#FFFFFF" stroke="#9A958D" stroke-width="1.4"/>
     <!-- Planken -->
-    <g stroke="#A9773E" stroke-width="2">
+    <g stroke="#B8B2A8" stroke-width="2">
       <line x1="117" y1="168" x2="193" y2="168"/>
       <line x1="117" y1="248" x2="193" y2="248"/>
       <line x1="117" y1="328" x2="193" y2="328"/>
@@ -45,8 +45,8 @@
     <rect x="126" y="376" width="46" height="31" rx="2" fill="#CFC6B8" stroke="#9C8F7E" stroke-width="0.7"/>
     <rect x="126" y="454" width="54" height="33" rx="2" fill="#D9C4A0" stroke="#A9773E" stroke-width="0.7"/>
     <rect x="124" y="534" width="58" height="48" rx="2" fill="#E3D2B2" stroke="#A9773E" stroke-width="0.7"/>
-    <text x="155" y="122" text-anchor="middle" font-size="7.6" font-weight="700" fill="#6B4A26">OPEN KAST</text>
-    <text x="155" y="132" text-anchor="middle" font-size="6.4" fill="#6B4A26">(behouden)</text>
+    <text x="155" y="122" text-anchor="middle" font-size="7.6" font-weight="700" fill="#4A4640">OPEN KAST</text>
+    <text x="155" y="132" text-anchor="middle" font-size="6.4" fill="#4A4640">(wit, behouden)</text>
   </g>
 
   <!-- ===== 2. PASLAT (y = 282..285 = 3 cm -> X = 195..201) ===== -->
@@ -171,7 +171,7 @@
     <rect x="366" y="13" width="15" height="12" rx="2" fill="#E6DCCB" stroke="#C4B6A4"/><text x="386" y="23">Warm zandbeige (#E6DCCB)</text>
     <rect x="546" y="13" width="15" height="12" rx="2" fill="#9C7A4E" stroke="#7A5532"/><text x="566" y="23">Geborsteld brons (#9C7A4E)</text>
 
-    <rect x="14" y="36" width="15" height="12" rx="2" fill="#F3E6C9" stroke="#A9773E"/><text x="34" y="46">Te behouden open kast</text>
+    <rect x="14" y="36" width="15" height="12" rx="2" fill="#FFFFFF" stroke="#9A958D"/><text x="34" y="46">Te behouden open kast (wit)</text>
     <rect x="192" y="36" width="15" height="12" rx="2" fill="#CFC6B8" stroke="#A69887"/><text x="212" y="46">Vloer 60×60 (#CFC6B8)</text>
     <rect x="366" y="36" width="15" height="12" rx="2" fill="#F5F1E8" stroke="#CFC6BA"/><text x="386" y="46">Plafond (#F5F1E8)</text>
     <text x="546" y="46" font-size="8" fill="#7A6E60">Som: 40+3+75+40+104+13+50 = 325 cm</text>
