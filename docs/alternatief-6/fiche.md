@@ -2,17 +2,25 @@
 
 > **Variant op Alternatief 5 (plafondhoge `70 cm` diepe waskast & bredere, goed bruikbare hoek):** in plaats van een halfhoge waskast met hangende bovenkasten staat langs de **Garagemuur** een **volledig plafondhoge, gesloten `70 cm` diepe waskast (`H 248 cm`)** in zacht mat pastelblauw `#B8CDD9`, volledig greeploos. Langs de **Blinde muur** staan **2 gelijke hoge kasten (`2 × 45 = 90 cm`)** in plaats van 3, zodat een **ruime `116 × 76 cm` L-hoekkast** overblijft (`46 cm` vrije frontopening t.o.v. de `70 cm` diepe waskast).
 >
-> *Status:* **Variant op Alternatief 5 ter besluitvorming (hoog vs. laag vs. tussenin)** — voorlopig **1 foto-impressie (Google Flow)**, **nog geen SVG-plannen**.
+> *Status:* **Variant op Alternatief 5 ter besluitvorming (hoog vs. laag vs. tussenin)** — **2 foto-impressies** (`impressie-1.png` via beeldgenerator op basis van Alt 5 + Google Flow JPG), **nog geen SVG-plannen**.
 
 ---
 
-## 1. Foto-impressie (Google Flow)
+## 1. Foto-impressies
 
-![Impressie Alternatief 6 — Pastelblauw Hoog + Ruime Hoek](Utility_and_laundry_room_interior_30338c1e.jpg)
+### 1.1 Impressie 1 (`impressie-1.png` — 1-op-1 op basis van Alt 5)
 
-*Impressie 1 (Google Flow): zicht vanuit de keukendeur op de **plafondhoge gesloten pastelblauwe waskast (`70 cm` diep, `H 248 cm`)**, de **2 brede hoge kasten (`2 × 45 cm`)** aan de blinde muur en de **merkbaar bredere, goed bruikbare hoek** met eiken werkblad, 2 planken en enkele bronzen handdoekstang.*
+![Impressie 1 Alternatief 6 — Pastelblauw Hoog + Ruime Hoek](impressie-1.png)
 
-> *Opmerking bij de impressie:* in deze eerste Google Flow-versie zijn de twee hoge kasten op de blinde muur vlak getekend (zonder de `20 cm` dieptesprong uit Alt 5) en kleurt de bestaande open hoekkast links mee pastelblauw. Voor de uiteindelijke uitvoering blijft het uitgangspunt een witte/bestaande open kast links en een optionele `20 cm` dieptesprong aan de rechterkant van de blinde muur voor extra bewegingsruimte.
+*Impressie 1 (`impressie-1.png`): exact zelfde standpunt, lichtinval en indeling als Alternatief 5, maar in mat pastelblauw `#B8CDD9` met een **plafondhoge gesloten waskast (`70 cm` diep, `H 248 cm`)**, **`2 × 45 cm` hoge kasten** op de blinde muur en een **merkbaar bredere, goed bruikbare hoek** (2 planken, bronzen handdoekstang & eiken pegboard).*
+
+### 1.2 Impressie 2 (Google Flow)
+
+![Impressie 2 Alternatief 6 — Google Flow](Utility_and_laundry_room_interior_30338c1e.jpg)
+
+*Impressie 2 (Google Flow): alternatieve visualisatie van dezelfde plafondhoge pastelblauwe waskast (`70 cm` diep, `H 248 cm`) met 2 hoge kasten en ruime hoek.*
+
+> *Opmerking bij de impressies:* in de gegenereerde `impressie-1.png` is de dieptesprong op de rechter `45 cm` hoge kast zeer subtiel en hangt het pegboard op de achterwand (omdat de zijwand in de hoek grotendeels achter de `70 cm` diepe waskast verdwijnt); in de Google Flow-versie kleurt de bestaande open hoekkast links mee pastelblauw. Voor de uiteindelijke uitvoering blijft het uitgangspunt een witte/bestaande open kast links en een optionele `20 cm` dieptesprong aan de rechterkant van de blinde muur.
 
 ---
 

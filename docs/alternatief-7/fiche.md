@@ -2,23 +2,29 @@
 
 > **Variant op Alternatief 5 (lage waskast op vloerniveau + doorlopend eiken plateau & compacte hoek):** in plaats van verhoogde toestellen op een `40 cm` sokkel staan wasmachine en droger **op vloerniveau (`H 0–85 cm`)** onder één **doorlopend `210 × 70 cm` eiken plateau (`H 92 cm`)** dat naadloos de hoek in loopt. Daarboven is er **`81 cm` volledig open zandbeige muur (`H 92–173 cm`)**, met keuze uit **`40 cm` diepe hangende bovenkasten** óf een **enkele zwevende eiken plank**. Langs de **Blinde muur** ontstaat zo ruimte voor **`3 × 45 = 135 cm` hoge kasten** (`+15 cm` meer dan Alt 5) in een warmer mat olijfgroen `#7D8A68`.
 >
-> *Status:* **Variant op Alternatief 5 ter besluitvorming (hoog vs. laag vs. tussenin)** — voorlopig **2 foto-impressies (Google Flow)**, **nog geen SVG-plannen**.
+> *Status:* **Variant op Alternatief 5 ter besluitvorming (hoog vs. laag vs. tussenin)** — **3 foto-impressies** (`impressie-1.png` op basis van Alt 5 + 2 Google Flow JPG's: met `40d` hangkasten én met open zwevende plank), **nog geen SVG-plannen**.
 
 ---
 
-## 1. Foto-impressies (Google Flow)
+## 1. Foto-impressies
 
-### 1.1 Met `40 cm` hangende bovenkasten (`H 173–248 cm`)
+### 1.1 Impressie 1 (`impressie-1.png` — 1-op-1 op basis van Alt 5, met `40 cm` hangkasten)
 
-![Impressie 1 Alternatief 7 — Olijfgroen Laag met 40d hangkasten](Utility_and_laundry_room_interior_9ebc9a37.jpg)
+![Impressie 1 Alternatief 7 — Olijfgroen Laag + Plateau (1-op-1 op basis van Alt 5)](impressie-1.png)
 
-*Impressie 1 (Google Flow): lage olijfgroene waskast op vloerniveau onder één **doorlopend eiken plateau (`H 92 cm`)**, **`81 cm` open zandbeige muur** met **`40 cm` hangende bovenkasten** (zonder licht), **3 brede hoge kasten (`3 × 45 cm`)** aan de blinde muur en compacte hoek.*
+*Impressie 1 (`impressie-1.png`): exact zelfde standpunt, lichtinval en `20 cm` dieptesprong op de blinde muur als Alternatief 5, maar in warmer mat olijfgroen `#7D8A68` met wasmachine & droger **op vloerniveau** onder één **doorlopend eiken plateau (`H 92 cm`)**, **`81 cm` open zandbeige muur**, **`40 cm` hangkasten** (zonder licht), **`3 × 45 cm` hoge kasten** en compacte hoek.*
 
-### 1.2 Met open wand & zwevende eiken plank (zonder bovenkasten)
+### 1.2 Google Flow — met `40 cm` hangende bovenkasten (`H 173–248 cm`)
 
-![Impressie 2 Alternatief 7 — Olijfgroen Laag met zwevende eiken plank](Utility_and_laundry_room_interior_6aaca063.jpg)
+![Impressie 2 Alternatief 7 — Google Flow met 40d hangkasten](Utility_and_laundry_room_interior_9ebc9a37.jpg)
 
-*Impressie 2 (Google Flow): dezelfde lage olijfgroene waskast met doorlopend eiken plateau (`H 92 cm`) en `3 × 45 cm` hoge kasten, maar **zonder gesloten bovenkasten** — enkel een **zwevende eiken wandplank** voor een maximaal licht en ruimtelijk gevoel.*
+*Google Flow-versie A: lage olijfgroene waskast op vloerniveau onder één **doorlopend eiken plateau (`H 92 cm`)**, **`81 cm` open zandbeige muur** met **`40 cm` hangende bovenkasten** (zonder licht), **3 brede hoge kasten (`3 × 45 cm`)** aan de blinde muur en compacte hoek.*
+
+### 1.3 Google Flow — met open wand & zwevende eiken plank (zonder bovenkasten)
+
+![Impressie 3 Alternatief 7 — Google Flow met zwevende eiken plank](Utility_and_laundry_room_interior_6aaca063.jpg)
+
+*Google Flow-versie B: dezelfde lage olijfgroene waskast met doorlopend eiken plateau (`H 92 cm`) en `3 × 45 cm` hoge kasten, maar **zonder gesloten bovenkasten** — enkel een **zwevende eiken wandplank** voor een maximaal licht en ruimtelijk gevoel.*
 
 ---
 
