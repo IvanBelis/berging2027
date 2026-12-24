@@ -834,13 +834,13 @@
         <div class="brand-group">
           <a class="back-link" href="index.html">&larr; Overzicht</a>
           <h1 class="album-title">Foto- &amp; Planalbum</h1>
-          <span class="album-counter" id="global-counter">1 / 29</span>
+          <span class="album-counter" id="global-counter">1 / 30</span>
         </div>
 
         <div class="controls-right">
           <div class="seg-group" role="tablist" aria-label="Type filter">
             <button type="button" class="seg-btn active" data-type="all">Alles</button>
-            <button type="button" class="seg-btn" data-type="foto">Foto's (16)</button>
+            <button type="button" class="seg-btn" data-type="foto">Foto's (17)</button>
             <button type="button" class="seg-btn" data-type="plan">Plannen (13)</button>
           </div>
 
@@ -853,7 +853,7 @@
       </div>
 
       <nav class="filter-strip" aria-label="Filter op alternatief">
-        <button type="button" class="pill-btn active" data-alt="all">Alle <span class="pill-count">(29)</span></button>
+        <button type="button" class="pill-btn active" data-alt="all">Alle <span class="pill-count">(30)</span></button>
         <span class="filter-sep" aria-hidden="true"></span>
         <button type="button" class="pill-btn" data-alt="1"><span class="dot" style="background:#B4BCA4;"></span> Alt 1 <span class="pill-count">(3)</span></button>
         <button type="button" class="pill-btn" data-alt="2"><span class="dot" style="background:#D8C8B8;"></span> Alt 2 <span class="pill-count">(4)</span></button>
@@ -862,6 +862,7 @@
         <button type="button" class="pill-btn" data-alt="5"><span class="dot" style="background:#8C4A30;"></span> Alt 5 <span class="pill-count">(6)</span></button>
         <button type="button" class="pill-btn" data-alt="6"><span class="dot" style="background:#B8CDD9;"></span> Alt 6 <span class="pill-count">(2)</span></button>
         <button type="button" class="pill-btn" data-alt="7"><span class="dot" style="background:#7D8A68;"></span> Alt 7 <span class="pill-count">(3)</span></button>
+        <button type="button" class="pill-btn" data-alt="8"><span class="dot" style="background:#5E6D4B;"></span> Alt 8 <span class="pill-count">(1)</span></button>
       </nav>
     </div>
   </header>
@@ -876,7 +877,7 @@
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Grootbeeld met zoom">
     <div class="lb-topbar">
       <div class="lb-meta">
-        <span class="lb-counter" id="lb-counter">1 / 29</span>
+        <span class="lb-counter" id="lb-counter">1 / 30</span>
         <span class="badge badge-foto" id="lb-badge">Foto</span>
       </div>
       <div class="lb-controls">
@@ -1231,11 +1232,24 @@
         caption: "Zelfde lage olijfgroene waskast en 3×45 cm hoge kasten, maar met enkel een zwevende eiken wandplank zonder bovenkasten.",
         src: "alternatief-7/Utility_and_laundry_room_interior_6aaca063.jpg",
         fiche: "alternatief-7/fiche.md"
+      },
+
+      // Alternatief 8 — Olijfgroen Laag + Slanke Hangkast (1)
+      {
+        alt: "8",
+        altName: "Alt 8 — Olijfgroen Laag + Slanke Hangkast",
+        altSub: "Variant op Alt 7 · slanke hangkast 25d×45h (H 203–248) · 2 klepdeuren · nog geen plannen",
+        altColor: "#5E6D4B",
+        type: "foto",
+        title: "Impressie 1 — Slanke hangkast 25d×45h & 111 cm open wand",
+        caption: "Zelfde lage olijfgroene waskast en doorlopend eiken plateau H 92 als Alt 7, maar met een slanke 25×45 cm hangkast (2 brede greeploze klepdeuren) strak tegen het plafond.",
+        src: "alternatief-8/impressie-1.png",
+        fiche: "alternatief-8/fiche.md"
       }
     ];
 
     const params = new URLSearchParams(window.location.search);
-    const initialAlt = ["1", "2", "3", "4", "5", "6", "7"].includes(params.get("alt")) ? params.get("alt") : "all";
+    const initialAlt = ["1", "2", "3", "4", "5", "6", "7", "8"].includes(params.get("alt")) ? params.get("alt") : "all";
     const initialType = ["foto", "plan"].includes(params.get("type")) ? params.get("type") : "all";
     const initialMode = ["scroll", "slide", "grid"].includes(params.get("mode")) ? params.get("mode") : "scroll";
 
