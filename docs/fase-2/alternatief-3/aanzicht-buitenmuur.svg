@@ -9,8 +9,8 @@
   </defs>
 
   <rect width="880" height="730" fill="#FBF8F3"/>
-  <text x="440" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#4A4036">Fase 2 — Alt 3: Vooraanzicht Buitenmuur</text>
-  <text x="440" y="52" text-anchor="middle" font-size="11" fill="#7A6E60">Gezien vanuit de berging · schaal 1 cm = 2 px · 325 × 248 cm · extra olijfgroene kast links (75×50, greeploos)</text>
+  <text x="440" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#4A4036">Alternatief 3: Vooraanzicht Buitenmuur</text>
+  <text x="440" y="52" text-anchor="middle" font-size="11" fill="#7A6E60">Gezien vanuit de berging · schaal 1 cm = 2 px · 325 × 248 cm · extra licht saliegroene kast links (75×50, greeploos)</text>
 
   <!-- Plafond, wand & vloer -->
   <rect x="115" y="74" width="650" height="14" fill="#F5F1E8" stroke="#D8D0C4" stroke-width="0.8"/>
@@ -46,21 +46,21 @@
   </g>
 
   <!-- ===== 2. PASLAT (y = 282..285 = 3 cm -> X = 195..201) ===== -->
-  <rect x="195" y="88" width="6" height="496" fill="#6D7A59" stroke="#455038" stroke-width="0.9"/>
+  <rect x="195" y="88" width="6" height="496" fill="#8B9979" stroke="#5E6B4E" stroke-width="0.9"/>
 
-  <!-- ===== 3. EXTRA PLAFONDHOGE OLIJFGROENE KAST LINKS VAN BUITENDEUR (y = 207..282 = 75 cm -> X = 201..351, diep 50) ===== -->
+  <!-- ===== 3. EXTRA PLAFONDHOGE LICHT SALIEGROENE KAST LINKS VAN BUITENDEUR (y = 207..282 = 75 cm -> X = 201..351, diep 50) ===== -->
   <g>
-    <rect x="201" y="88" width="75" height="480" fill="#7D8A68" stroke="#455038" stroke-width="1.4"/>
-    <rect x="276" y="88" width="75" height="480" fill="#7D8A68" stroke="#455038" stroke-width="1.4"/>
-    <rect x="201" y="568" width="150" height="16" fill="#626E4F" stroke="#455038" stroke-width="1"/>
-    <line x1="201" y1="90" x2="351" y2="90" stroke="#455038" stroke-width="1.2" opacity="0.45"/>
-    <rect x="275" y="88" width="2" height="480" fill="#455038" opacity="0.5"/>
+    <rect x="201" y="88" width="75" height="480" fill="#9BA889" stroke="#5E6B4E" stroke-width="1.4"/>
+    <rect x="276" y="88" width="75" height="480" fill="#9BA889" stroke="#5E6B4E" stroke-width="1.4"/>
+    <rect x="201" y="568" width="150" height="16" fill="#7E8B6C" stroke="#5E6B4E" stroke-width="1"/>
+    <line x1="201" y1="90" x2="351" y2="90" stroke="#5E6B4E" stroke-width="1.2" opacity="0.45"/>
+    <rect x="275" y="88" width="2" height="480" fill="#5E6B4E" opacity="0.5"/>
 
-    <text x="276" y="218" text-anchor="middle" font-size="9" font-weight="700" fill="#FBF8F3">EXTRA KAST</text>
-    <text x="276" y="232" text-anchor="middle" font-size="7.6" fill="#F5F1E8">75×50 cm · H 248</text>
-    <text x="276" y="244" text-anchor="middle" font-size="7.1" fill="#EBF0E4">voorraad + medicijnvak</text>
-    <text x="276" y="256" text-anchor="middle" font-size="6.8" fill="#EBF0E4">2 deuren à 37,5 cm</text>
-    <text x="276" y="410" text-anchor="middle" font-size="6" font-weight="600" fill="#F5F1E8">verdekte greeploze opening (olijfgroen)</text>
+    <text x="276" y="218" text-anchor="middle" font-size="9" font-weight="700" fill="#26301E">EXTRA KAST</text>
+    <text x="276" y="232" text-anchor="middle" font-size="7.6" fill="#36422C">75×50 cm · H 248</text>
+    <text x="276" y="244" text-anchor="middle" font-size="7.1" fill="#45523A">voorraad &amp; huishoud</text>
+    <text x="276" y="256" text-anchor="middle" font-size="6.8" fill="#45523A">2 deuren à 37,5 cm</text>
+    <text x="276" y="410" text-anchor="middle" font-size="6" font-weight="600" fill="#36422C">verdekte greeploze opening (licht saliegroen)</text>
   </g>
 
   <!-- ===== 4. VRIJE WAND (y = 167..207 = 40 cm -> X = 351..431) + SCHAKELAAR ===== -->
@@ -91,11 +91,11 @@
 
   <!-- ===== 7. ZIJPANEEL BEZEMKAST BLINDE MUUR (y = 0..60 = 60 cm -> X = 645..765) ===== -->
   <g>
-    <rect x="645" y="88" width="120" height="480" fill="#707D5C" stroke="#455038" stroke-width="1.4"/>
-    <rect x="645" y="568" width="120" height="16" fill="#626E4F" stroke="#455038" stroke-width="1"/>
-    <text x="705" y="318" text-anchor="middle" font-size="8.2" font-weight="700" fill="#FBF8F3">ZIJPANEEL</text>
-    <text x="705" y="331" text-anchor="middle" font-size="7.4" fill="#F5F1E8">bezemkast</text>
-    <text x="705" y="342" text-anchor="middle" font-size="7.2" fill="#EBF0E4">60 cm diep</text>
+    <rect x="645" y="88" width="120" height="480" fill="#8B9979" stroke="#5E6B4E" stroke-width="1.4"/>
+    <rect x="645" y="568" width="120" height="16" fill="#7E8B6C" stroke="#5E6B4E" stroke-width="1"/>
+    <text x="705" y="318" text-anchor="middle" font-size="8.2" font-weight="700" fill="#26301E">ZIJPANEEL</text>
+    <text x="705" y="331" text-anchor="middle" font-size="7.4" fill="#36422C">bezemkast</text>
+    <text x="705" y="342" text-anchor="middle" font-size="7.2" fill="#45523A">60 cm diep</text>
   </g>
 
   <!-- ===== HOOGTEMAATLIJNEN LINKS ===== -->
@@ -146,14 +146,14 @@
   <!-- ===== KLEURENPALET-LEGENDE ===== -->
   <g transform="translate(80,652)" font-size="9" fill="#4A4036">
     <rect x="0" y="0" width="720" height="62" rx="8" fill="#FFFFFF" stroke="#D6CCBC"/>
-    <rect x="14" y="13" width="15" height="12" rx="2" fill="#7D8A68" stroke="#455038"/><text x="34" y="23">Warm mat olijfgroen (#7D8A68)</text>
-    <rect x="206" y="13" width="15" height="12" rx="2" fill="#BC8F5F" stroke="#7A5532"/><text x="226" y="23">Geolied eik (#BC8F5F)</text>
-    <rect x="374" y="13" width="15" height="12" rx="2" fill="#E6DCCB" stroke="#C4B6A4"/><text x="394" y="23">Warm zandbeige (#E6DCCB)</text>
-    <rect x="554" y="13" width="15" height="12" rx="2" fill="#9C7A4E" stroke="#7A5532"/><text x="574" y="23">Brons (#9C7A4E)</text>
+    <rect x="14" y="13" width="15" height="12" rx="2" fill="#9BA889" stroke="#5E6B4E"/><text x="34" y="23">Zacht licht saliegroen (#9BA889)</text>
+    <rect x="218" y="13" width="15" height="12" rx="2" fill="#BC8F5F" stroke="#7A5532"/><text x="238" y="23">Geolied eik (#BC8F5F)</text>
+    <rect x="382" y="13" width="15" height="12" rx="2" fill="#E6DCCB" stroke="#C4B6A4"/><text x="402" y="23">Warm zandbeige (#E6DCCB)</text>
+    <rect x="558" y="13" width="15" height="12" rx="2" fill="#9C7A4E" stroke="#7A5532"/><text x="578" y="23">Brons (#9C7A4E)</text>
 
     <rect x="14" y="36" width="15" height="12" rx="2" fill="#F3E6C9" stroke="#A9773E"/><text x="34" y="46">Te behouden open kast</text>
-    <rect x="206" y="36" width="15" height="12" rx="2" fill="#CFC6B8" stroke="#A69887"/><text x="226" y="46">Vloer 60×60 (#CFC6B8)</text>
-    <rect x="374" y="36" width="15" height="12" rx="2" fill="#F5F1E8" stroke="#CFC6BA"/><text x="394" y="46">Plafond (#F5F1E8)</text>
-    <text x="554" y="46" font-size="8" fill="#7A6E60">Som: 40+3+75+40+104+3+60=325</text>
+    <rect x="218" y="36" width="15" height="12" rx="2" fill="#CFC6B8" stroke="#A69887"/><text x="238" y="46">Vloer 60×60 (#CFC6B8)</text>
+    <rect x="382" y="36" width="15" height="12" rx="2" fill="#F5F1E8" stroke="#CFC6BA"/><text x="402" y="46">Plafond (#F5F1E8)</text>
+    <text x="558" y="46" font-size="8" fill="#7A6E60">Som: 40+3+75+40+104+3+60=325</text>
   </g>
 </svg>

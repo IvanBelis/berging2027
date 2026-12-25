@@ -16,8 +16,8 @@
   </defs>
 
   <rect width="880" height="730" fill="#FBF8F3"/>
-  <text x="440" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#4A4036">Fase 2 — Alt 3: Vooraanzicht Garagemuur ("Olijfgroen Laag + Slanke Bovenkast")</text>
-  <text x="440" y="52" text-anchor="middle" font-size="11" fill="#7A6E60">Schaalgetrouw 2D vooraanzicht · 1 cm = 2 px · 325×248 cm · vloerniveau H 92 · 111 cm open wand · slanke hangkast 25d×45h (2 klepdeuren)</text>
+  <text x="440" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#4A4036">Alternatief 3: Vooraanzicht Garagemuur ("Licht Saliegroen Laag + Medicijnkast")</text>
+  <text x="440" y="52" text-anchor="middle" font-size="11" fill="#7A6E60">Schaalgetrouw 2D vooraanzicht · 1 cm = 2 px · 325×248 cm · vloerniveau H 92 · medicijnkast 18d×40h (H 160–200) · 68 cm onder / 48 cm boven</text>
 
   <!-- Plafond, achterwand & vloer -->
   <rect x="115" y="74" width="650" height="14" fill="#F5F1E8" stroke="#D8D0C4" stroke-width="0.8"/>
@@ -38,8 +38,6 @@
     <rect x="115" y="276" width="24" height="8" fill="#BC8F5F" stroke="#7A5532" stroke-width="0.8"/>
     <line x1="122" y1="284" x2="122" y2="300" stroke="#9C7A4E" stroke-width="1.2"/>
     <circle cx="122" cy="300" r="3" fill="#9C7A4E" stroke="#7A5532" stroke-width="0.6"/>
-    <text x="120" y="196" text-anchor="start" font-size="5.5" fill="#5A452D">zijprofiel</text>
-    <text x="120" y="202" text-anchor="start" font-size="5.3" fill="#5A452D">planken</text>
   </g>
 
   <!-- Compact eiken pegboard (y = 24..68 = 44 cm -> x = 163..251, H 106..162 = 56 cm -> y = 260..372) -->
@@ -55,50 +53,54 @@
   <rect x="180" y="317" width="14" height="13" rx="2" fill="#F5F1E8" stroke="#B6A898" stroke-width="0.7"/>
   <text x="207" y="384" text-anchor="middle" font-size="6.3" fill="#5A452D">eiken pegboard (44×56)</text>
 
-  <!-- Onderkast hoek (olijfgroen #7D8A68, H 0..89 -> y=406..584) -->
-  <rect x="115" y="406" width="152" height="162" fill="#7D8A68" stroke="#455038" stroke-width="1.4"/>
-  <rect x="115" y="568" width="152" height="16" fill="#626E4F" stroke="#455038" stroke-width="1"/>
-  <text x="191" y="482" text-anchor="middle" font-size="8.4" font-weight="700" fill="#FBF8F3">HOEKKAST</text>
-  <text x="191" y="495" text-anchor="middle" font-size="7.2" fill="#F5F1E8">71×76 · H 92</text>
-  <text x="191" y="507" text-anchor="middle" font-size="6.6" fill="#EBF0E4">zijdeur 36 cm (y=40..76)</text>
+  <!-- Onderkast hoek (licht saliegroen #9BA889, H 0..89 -> y=406..584) -->
+  <rect x="115" y="406" width="152" height="162" fill="#9BA889" stroke="#5E6B4E" stroke-width="1.4"/>
+  <rect x="115" y="568" width="152" height="16" fill="#7E8B6C" stroke="#5E6B4E" stroke-width="1"/>
+  <text x="191" y="482" text-anchor="middle" font-size="8.4" font-weight="700" fill="#26301E">HOEKKAST</text>
+  <text x="191" y="495" text-anchor="middle" font-size="7.2" fill="#36422C">71×76 · H 92</text>
+  <text x="191" y="507" text-anchor="middle" font-size="6.6" fill="#45523A">16 cm hoekpaneel</text>
 
-  <!-- Voorgrond-overlay: zijwand Voorraadkast 2 (y = 0..40 cm -> x = 115..195, H 248 cm) -->
+  <!-- Voorgrond-overlay: zijwand Voorraadkast 2 (y = 0..60 cm -> x = 115..235, H 248 cm, gelijk met kasten 1 & 2) -->
   <g>
-    <rect x="115" y="88" width="80" height="496" fill="#6D7A59" fill-opacity="0.32" stroke="#455038" stroke-width="1.4" stroke-dasharray="6,4"/>
-    <rect x="117" y="114" width="76" height="42" rx="4" fill="#FBF8F3" fill-opacity="0.92" stroke="#455038" stroke-width="0.9" stroke-dasharray="3,2"/>
-    <text x="155" y="126" text-anchor="middle" font-size="5.7" font-weight="700" fill="#2F3627">VOORGROND (y=0..40)</text>
-    <text x="155" y="137" text-anchor="middle" font-size="5.9" fill="#455038">Voorraad 2 (40d)</text>
-    <text x="155" y="148" text-anchor="middle" font-size="5.5" fill="#455038">20 cm terugliggend</text>
+    <rect x="115" y="88" width="120" height="496" fill="#8B9979" fill-opacity="0.28" stroke="#5E6B4E" stroke-width="1.4" stroke-dasharray="6,4"/>
+    <rect x="124" y="114" width="102" height="42" rx="4" fill="#FBF8F3" fill-opacity="0.93" stroke="#5E6B4E" stroke-width="0.9" stroke-dasharray="3,2"/>
+    <text x="175" y="126" text-anchor="middle" font-size="5.9" font-weight="700" fill="#26301E">VOORGROND (y=0..60)</text>
+    <text x="175" y="137" text-anchor="middle" font-size="6.1" fill="#36422C">Voorraad 2 (60d)</text>
+    <text x="175" y="148" text-anchor="middle" font-size="5.7" fill="#45523A">gelijk met kasten 1 &amp; 2</text>
   </g>
-  <!-- Open doorgang / zijdeur hoek 36 cm (y = 40..76 -> x = 195..267) -->
+  <!-- Overige hoekstrook 16 cm (y = 60..76 -> x = 235..267) -->
   <g>
-    <line x1="195" y1="216" x2="267" y2="216" stroke="#3A5A7A" stroke-width="1.2"/>
-    <line x1="195" y1="210" x2="195" y2="222" stroke="#3A5A7A" stroke-width="1.2"/>
+    <line x1="235" y1="216" x2="267" y2="216" stroke="#3A5A7A" stroke-width="1.2"/>
+    <line x1="235" y1="210" x2="235" y2="222" stroke="#3A5A7A" stroke-width="1.2"/>
     <line x1="267" y1="210" x2="267" y2="222" stroke="#3A5A7A" stroke-width="1.2"/>
-    <rect x="202" y="191" width="58" height="20" rx="3" fill="#EEF3F6" stroke="#6E8BA0" stroke-width="0.8"/>
-    <text x="231" y="204" text-anchor="middle" font-size="6.4" font-weight="700" fill="#2C3E4A">36 cm vrij</text>
+    <rect x="235" y="191" width="32" height="19" rx="3" fill="#EEF3F6" stroke="#6E8BA0" stroke-width="0.8"/>
+    <text x="251" y="203.5" text-anchor="middle" font-size="6" font-weight="700" fill="#2C3E4A">16 cm</text>
   </g>
 
   <!-- ===== 2. MIDDEN: 134 cm LAGE WASZONE (y = 76..210 cm -> x = 267..535) ===== -->
   <!-- Romp waskast op vloerniveau (H 0..89 -> y = 406..584) -->
-  <rect x="267" y="406" width="268" height="178" fill="#6D7A59" stroke="#455038" stroke-width="1.5"/>
+  <rect x="267" y="406" width="268" height="178" fill="#8B9979" stroke="#5E6B4E" stroke-width="1.5"/>
 
-  <!-- SLANKE HANGKAST (134×25×45 cm, H 203..248 cm -> y = 88..178), 2 brede klepdeuren (2×67 cm) -->
-  <!-- Subtiele muurschaduw direct onder slanke hangkast -->
-  <rect x="267" y="178" width="268" height="6" fill="#7A6E60" opacity="0.16"/>
-  <rect x="267" y="88" width="134" height="90" fill="#7D8A68" stroke="#455038" stroke-width="1.3"/>
-  <rect x="401" y="88" width="134" height="90" fill="#7D8A68" stroke="#455038" stroke-width="1.3"/>
-  <line x1="267" y1="90" x2="535" y2="90" stroke="#455038" stroke-width="1.2" opacity="0.45"/>
-  <!-- Doorlopende terugliggende onderlijst op H 203 cm (géén LED!) -->
-  <rect x="267" y="174" width="268" height="4" fill="#455038" opacity="0.7"/>
-  <text x="334" y="128" text-anchor="middle" font-size="8" font-weight="700" fill="#FBF8F3">KLEPDEUR 67×45</text>
-  <text x="334" y="140" text-anchor="middle" font-size="6.8" fill="#EBF0E4">25 cm diep · greeploos</text>
-  <text x="468" y="128" text-anchor="middle" font-size="8" font-weight="700" fill="#FBF8F3">KLEPDEUR 67×45</text>
-  <text x="468" y="140" text-anchor="middle" font-size="6.8" fill="#EBF0E4">25 cm diep · greeploos</text>
-  <text x="401" y="167" text-anchor="middle" font-size="6.6" font-weight="700" fill="#F5F1E8">slanke hangkast 134×25×45 cm · zonder LED</text>
+  <!-- 48 cm VRIJE ZANDBEIGE MUUR BOVEN DE MEDICIJNKAST (H 200..248 -> y = 88..184) -->
+  <text x="401" y="140" text-anchor="middle" font-size="7.5" font-weight="700" fill="#6B5C4C">48 cm vrije zandbeige muur (H 200–248 cm)</text>
 
-  <!-- 111 cm VOLLEDIG OPEN ZANDBEIGE MUUR (H 92..203 -> y = 178..400) -->
-  <text x="401" y="218" text-anchor="middle" font-size="7.6" font-weight="700" fill="#6B5C4C">111 cm volledig open zandbeige muur (H 92–203 cm)</text>
+  <!-- SLANKE MEDICIJNKAST (134×18×40 cm, H 160..200 cm -> y = 184..264), 2 brede klepdeuren (2×67 cm) -->
+  <!-- Subtiele muurschaduw direct onder medicijnkast -->
+  <rect x="267" y="264" width="268" height="6" fill="#7A6E60" opacity="0.16"/>
+  <rect x="267" y="184" width="134" height="80" fill="#9BA889" stroke="#5E6B4E" stroke-width="1.3"/>
+  <rect x="401" y="184" width="134" height="80" fill="#9BA889" stroke="#5E6B4E" stroke-width="1.3"/>
+  <line x1="267" y1="186" x2="535" y2="186" stroke="#5E6B4E" stroke-width="1.2" opacity="0.45"/>
+  <!-- Doorlopende terugliggende onderlijst op H 160 cm (géén LED!) -->
+  <rect x="267" y="260" width="268" height="4" fill="#5E6B4E" opacity="0.65"/>
+  <text x="334" y="218" text-anchor="middle" font-size="7.8" font-weight="700" fill="#26301E">MEDICIJNKAST 67×40</text>
+  <text x="334" y="230" text-anchor="middle" font-size="6.7" fill="#36422C">18 cm diep · greeploos</text>
+  <text x="468" y="218" text-anchor="middle" font-size="7.8" font-weight="700" fill="#26301E">MEDICIJNKAST 67×40</text>
+  <text x="468" y="230" text-anchor="middle" font-size="6.7" fill="#36422C">18 cm diep · greeploos</text>
+  <text x="401" y="253" text-anchor="middle" font-size="6.4" font-weight="700" fill="#26301E">slanke medicijnkast 134×18×40 cm · H 160–200 · zonder LED</text>
+
+  <!-- 68 cm OPEN ZANDBEIGE MUUR ONDER DE MEDICIJNKAST (H 92..160 -> y = 264..400) -->
+  <text x="401" y="310" text-anchor="middle" font-size="7.5" font-weight="700" fill="#6B5C4C">68 cm open zandbeige muur (H 92–160 cm)</text>
+
   <!-- Rustige styling los op het doorlopende eiken plateau (y = 400) -->
   <g>
     <!-- Glazen voorraadpotten -->
@@ -124,12 +126,12 @@
   <rect x="115" y="400" width="420" height="6" fill="url(#oakGrad)" stroke="#7A5532" stroke-width="1.1"/>
 
   <!-- Inbouwruimte / schaduwrand 4 cm boven toestellen (H 85..89 -> y = 406..414) -->
-  <rect x="271" y="406" width="128" height="178" fill="#455038"/>
-  <rect x="403" y="406" width="128" height="178" fill="#455038"/>
-  <!-- Verticale olijfgroene stijlen -->
-  <rect x="267" y="406" width="4" height="178" fill="#7D8A68" stroke="#455038" stroke-width="0.8"/>
-  <rect x="399" y="406" width="4" height="178" fill="#7D8A68" stroke="#455038" stroke-width="0.8"/>
-  <rect x="531" y="406" width="4" height="178" fill="#7D8A68" stroke="#455038" stroke-width="0.8"/>
+  <rect x="271" y="406" width="128" height="178" fill="#5E6B4E"/>
+  <rect x="403" y="406" width="128" height="178" fill="#5E6B4E"/>
+  <!-- Verticale licht saliegroene stijlen -->
+  <rect x="267" y="406" width="4" height="178" fill="#9BA889" stroke="#5E6B4E" stroke-width="0.8"/>
+  <rect x="399" y="406" width="4" height="178" fill="#9BA889" stroke="#5E6B4E" stroke-width="0.8"/>
+  <rect x="531" y="406" width="4" height="178" fill="#9BA889" stroke="#5E6B4E" stroke-width="0.8"/>
 
   <!-- DROOGKAST OP VLOERNIVEAU (H 0..85 cm -> y = 414..584) -->
   <g>
@@ -147,7 +149,7 @@
     <path d="M308,487 A36,36 0 0 1 344,471" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" opacity="0.22"/>
     <rect x="374" y="497" width="4" height="16" rx="1.5" fill="#8C857D"/>
     <rect x="286" y="562" width="36" height="12" rx="1" fill="#EAE5DD" stroke="#BEB4A8" stroke-width="0.8"/>
-    <text x="335" y="573" text-anchor="middle" font-size="6.4" font-weight="700" fill="#455038">DROOGKAST</text>
+    <text x="335" y="573" text-anchor="middle" font-size="6.4" font-weight="700" fill="#45523A">DROOGKAST</text>
   </g>
 
   <!-- WASMACHINE OP VLOERNIVEAU (H 0..85 cm -> y = 414..584) -->
@@ -170,7 +172,7 @@
     <path d="M440,487 A36,36 0 0 1 476,471" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" opacity="0.22"/>
     <rect x="506" y="497" width="4" height="16" rx="1.5" fill="#8C857D"/>
     <rect x="501" y="562" width="16" height="12" rx="1" fill="#EAE5DD" stroke="#BEB4A8" stroke-width="0.8"/>
-    <text x="467" y="573" text-anchor="middle" font-size="6.4" font-weight="700" fill="#455038">WASMACHINE</text>
+    <text x="467" y="573" text-anchor="middle" font-size="6.4" font-weight="700" fill="#45523A">WASMACHINE</text>
   </g>
 
   <!-- ===== 3. RECHTS VAN WASKAST: 15 cm VRIJE MUUR ===== -->
@@ -198,21 +200,24 @@
   <g stroke="#3A5A7A" stroke-width="0.9">
     <line x1="88" y1="88" x2="88" y2="584"/>
     <line x1="82" y1="88" x2="112" y2="88"/>
-    <line x1="82" y1="178" x2="112" y2="178"/>
+    <line x1="82" y1="184" x2="112" y2="184"/>
+    <line x1="82" y1="264" x2="112" y2="264"/>
     <line x1="82" y1="400" x2="112" y2="400"/>
     <line x1="82" y1="414" x2="112" y2="414" stroke-dasharray="2,2"/>
     <line x1="82" y1="584" x2="112" y2="584"/>
   </g>
   <g font-size="8.8" font-weight="600" fill="#3A5A7A" text-anchor="end">
     <text x="77" y="92">248</text>
-    <text x="77" y="182">203</text>
+    <text x="77" y="188">200</text>
+    <text x="77" y="268">160</text>
     <text x="77" y="402">92</text>
     <text x="77" y="418" font-size="7.2" fill="#5E7A96">85</text>
     <text x="77" y="587">0 cm</text>
   </g>
   <g font-size="7.2" fill="#5E7A96" text-anchor="middle">
-    <text x="48" y="133" transform="rotate(-90 48 133)">hangkast 45</text>
-    <text x="48" y="289" transform="rotate(-90 48 289)">open wand 111</text>
+    <text x="48" y="136" transform="rotate(-90 48 136)">vrij 48</text>
+    <text x="48" y="224" transform="rotate(-90 48 224)">medicijn 40</text>
+    <text x="48" y="332" transform="rotate(-90 48 332)">open 68</text>
     <text x="48" y="499" transform="rotate(-90 48 499)">toestellen 85</text>
   </g>
 
@@ -220,7 +225,7 @@
   <g stroke="#3A5A7A" stroke-width="0.9">
     <line x1="115" y1="612" x2="765" y2="612"/>
     <line x1="115" y1="600" x2="115" y2="618"/>
-    <line x1="195" y1="600" x2="195" y2="618"/>
+    <line x1="235" y1="600" x2="235" y2="618"/>
     <line x1="267" y1="600" x2="267" y2="618"/>
     <line x1="401" y1="600" x2="401" y2="618"/>
     <line x1="535" y1="600" x2="535" y2="618"/>
@@ -229,11 +234,11 @@
     <line x1="765" y1="600" x2="765" y2="618"/>
   </g>
   <g font-size="8.6" font-weight="600" fill="#3A5A7A" text-anchor="middle">
-    <text x="155" y="626">40 cm</text>
-    <text x="155" y="636" font-size="7.2" font-weight="400">zijwand V2</text>
+    <text x="175" y="626">60 cm</text>
+    <text x="175" y="636" font-size="7.2" font-weight="400">zijwand V2</text>
 
-    <text x="231" y="626">36 cm</text>
-    <text x="231" y="636" font-size="7" font-weight="400">zijdeur hoek</text>
+    <text x="251" y="626">16</text>
+    <text x="251" y="636" font-size="7" font-weight="400">hoek</text>
 
     <text x="334" y="626">67 cm</text>
     <text x="334" y="636" font-size="7.2" font-weight="400">droogkast</text>
@@ -256,14 +261,14 @@
   <!-- ===== COMPACTE KLEURENPALET-LEGENDE ===== -->
   <g transform="translate(80,652)" font-size="9" fill="#4A4036">
     <rect x="0" y="0" width="720" height="62" rx="8" fill="#FFFFFF" stroke="#D6CCBC"/>
-    <rect x="14" y="13" width="15" height="12" rx="2" fill="#7D8A68" stroke="#455038"/><text x="34" y="23">Warm mat olijfgroen (#7D8A68)</text>
-    <rect x="206" y="13" width="15" height="12" rx="2" fill="#BC8F5F" stroke="#7A5532"/><text x="226" y="23">Geolied eik (#BC8F5F)</text>
-    <rect x="374" y="13" width="15" height="12" rx="2" fill="#E6DCCB" stroke="#C4B6A4"/><text x="394" y="23">Warm zandbeige (#E6DCCB)</text>
-    <rect x="554" y="13" width="15" height="12" rx="2" fill="#9C7A4E" stroke="#7A5532"/><text x="574" y="23">Brons (#9C7A4E)</text>
+    <rect x="14" y="13" width="15" height="12" rx="2" fill="#9BA889" stroke="#5E6B4E"/><text x="34" y="23">Zacht licht saliegroen (#9BA889)</text>
+    <rect x="218" y="13" width="15" height="12" rx="2" fill="#BC8F5F" stroke="#7A5532"/><text x="238" y="23">Geolied eik (#BC8F5F)</text>
+    <rect x="382" y="13" width="15" height="12" rx="2" fill="#E6DCCB" stroke="#C4B6A4"/><text x="402" y="23">Warm zandbeige (#E6DCCB)</text>
+    <rect x="558" y="13" width="15" height="12" rx="2" fill="#9C7A4E" stroke="#7A5532"/><text x="578" y="23">Brons (#9C7A4E)</text>
 
     <rect x="14" y="36" width="15" height="12" rx="2" fill="#C47A5A" stroke="#8C4A30"/><text x="34" y="46">Terracotta (#C47A5A)</text>
-    <rect x="206" y="36" width="15" height="12" rx="2" fill="#CFC6B8" stroke="#A69887"/><text x="226" y="46">Vloer 60×60 (#CFC6B8)</text>
-    <rect x="374" y="36" width="15" height="12" rx="2" fill="#6D7A59" fill-opacity="0.32" stroke="#455038" stroke-dasharray="3,2"/><text x="394" y="46">Voorgrond Voorraad 2 (40d)</text>
-    <text x="554" y="46" font-size="8" fill="#7A6E60">*6 cm in deursom 328 cm</text>
+    <rect x="218" y="36" width="15" height="12" rx="2" fill="#CFC6B8" stroke="#A69887"/><text x="238" y="46">Vloer 60×60 (#CFC6B8)</text>
+    <rect x="382" y="36" width="15" height="12" rx="2" fill="#8B9979" fill-opacity="0.28" stroke="#5E6B4E" stroke-dasharray="3,2"/><text x="402" y="46">Voorgrond Voorraad 2 (60d)</text>
+    <text x="558" y="46" font-size="8" fill="#7A6E60">*6 cm in deursom 328 cm</text>
   </g>
 </svg>

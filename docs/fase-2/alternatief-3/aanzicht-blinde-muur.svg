@@ -8,8 +8,8 @@
   </defs>
 
   <rect width="700" height="730" fill="#FBF8F3"/>
-  <text x="350" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#4A4036">Fase 2 — Alt 3: Vooraanzicht Blinde muur</text>
-  <text x="350" y="52" text-anchor="middle" font-size="11" fill="#7A6E60">Doorsnede op y = 76 cm · schaal 1 cm = 2 px · 209 × 248 cm · 3×45 cm (60/60/40d) · greeploos olijfgroen</text>
+  <text x="350" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#4A4036">Alternatief 3: Vooraanzicht Blinde muur</text>
+  <text x="350" y="52" text-anchor="middle" font-size="11" fill="#7A6E60">Doorsnede op y = 76 cm · schaal 1 cm = 2 px · 209 × 248 cm · 3×45 cm (alle 60d, één vlak) · greeploos licht saliegroen</text>
 
   <!-- Plafond, wand & vloer -->
   <rect x="140" y="74" width="418" height="14" fill="#F5F1E8" stroke="#D8D0C4" stroke-width="0.8"/>
@@ -22,39 +22,37 @@
   </g>
 
   <!-- ===== 1. PASLAT LINKS (x = 0..3 -> X = 140..146) ===== -->
-  <rect x="140" y="88" width="6" height="496" fill="#6D7A59" stroke="#455038" stroke-width="1"/>
+  <rect x="140" y="88" width="6" height="496" fill="#8B9979" stroke="#5E6B4E" stroke-width="1"/>
 
   <!-- ===== 2. PLAFONDHOGE BEZEMKAST (x = 3..48 = 45 cm, 60 cm diep -> X = 146..236) ===== -->
-  <rect x="146" y="88" width="90" height="480" fill="#7D8A68" stroke="#455038" stroke-width="1.4"/>
-  <rect x="146" y="568" width="90" height="16" fill="#626E4F" stroke="#455038" stroke-width="1"/>
-  <line x1="146" y1="90" x2="236" y2="90" stroke="#455038" stroke-width="1.2" opacity="0.45"/>
-  <rect x="233.5" y="88" width="2.5" height="480" fill="#455038" opacity="0.5"/>
-  <text x="191" y="218" text-anchor="middle" font-size="8.2" font-weight="700" fill="#FBF8F3">BEZEMKAST</text>
-  <text x="191" y="232" text-anchor="middle" font-size="7.2" fill="#F5F1E8">45×60 · H 248</text>
-  <text x="191" y="244" text-anchor="middle" font-size="6.4" fill="#EBF0E4">stofzuiger + bezem</text>
-  <text x="191" y="254" text-anchor="middle" font-size="6.4" fill="#EBF0E4">+ losse strijkplank</text>
+  <rect x="146" y="88" width="90" height="480" fill="#9BA889" stroke="#5E6B4E" stroke-width="1.4"/>
+  <rect x="146" y="568" width="90" height="16" fill="#7E8B6C" stroke="#5E6B4E" stroke-width="1"/>
+  <line x1="146" y1="90" x2="236" y2="90" stroke="#5E6B4E" stroke-width="1.2" opacity="0.45"/>
+  <rect x="233.5" y="88" width="2.5" height="480" fill="#5E6B4E" opacity="0.5"/>
+  <text x="191" y="218" text-anchor="middle" font-size="8.2" font-weight="700" fill="#26301E">BEZEMKAST</text>
+  <text x="191" y="232" text-anchor="middle" font-size="7.2" fill="#36422C">45×60 · H 248</text>
+  <text x="191" y="244" text-anchor="middle" font-size="6.4" fill="#45523A">stofzuiger + bezem</text>
+  <text x="191" y="254" text-anchor="middle" font-size="6.4" fill="#45523A">+ losse strijkplank</text>
 
   <!-- ===== 3. PLAFONDHOGE VOORRAADKAST 1 (x = 48..93 = 45 cm, 60 cm diep -> X = 236..326) ===== -->
-  <rect x="236" y="88" width="90" height="480" fill="#7D8A68" stroke="#455038" stroke-width="1.4"/>
-  <rect x="236" y="568" width="90" height="16" fill="#626E4F" stroke="#455038" stroke-width="1"/>
-  <line x1="236" y1="90" x2="326" y2="90" stroke="#455038" stroke-width="1.2" opacity="0.45"/>
-  <rect x="323.5" y="88" width="2.5" height="480" fill="#455038" opacity="0.5"/>
-  <text x="281" y="218" text-anchor="middle" font-size="8.2" font-weight="700" fill="#FBF8F3">VOORRAAD 1</text>
-  <text x="281" y="232" text-anchor="middle" font-size="7.2" fill="#F5F1E8">45×60 · H 248</text>
-  <text x="281" y="244" text-anchor="middle" font-size="6.4" fill="#EBF0E4">plafondhoog</text>
+  <rect x="236" y="88" width="90" height="480" fill="#9BA889" stroke="#5E6B4E" stroke-width="1.4"/>
+  <rect x="236" y="568" width="90" height="16" fill="#7E8B6C" stroke="#5E6B4E" stroke-width="1"/>
+  <line x1="236" y1="90" x2="326" y2="90" stroke="#5E6B4E" stroke-width="1.2" opacity="0.45"/>
+  <rect x="323.5" y="88" width="2.5" height="480" fill="#5E6B4E" opacity="0.5"/>
+  <text x="281" y="218" text-anchor="middle" font-size="8.2" font-weight="700" fill="#26301E">VOORRAAD 1</text>
+  <text x="281" y="232" text-anchor="middle" font-size="7.2" fill="#36422C">45×60 · H 248</text>
+  <text x="281" y="244" text-anchor="middle" font-size="6.4" fill="#45523A">plafondhoog</text>
 
-  <!-- ===== 4. PLAFONDHOGE VOORRAADKAST 2 (x = 93..138 = 45 cm, 40 cm diep -> X = 326..416, 20 cm terugliggend) ===== -->
-  <rect x="326" y="88" width="90" height="480" fill="#7D8A68" stroke="#455038" stroke-width="1.4"/>
-  <rect x="326" y="568" width="90" height="16" fill="#626E4F" stroke="#455038" stroke-width="1"/>
-  <!-- Diepteschaduw voor 20 cm sprong -->
-  <rect x="326" y="88" width="10" height="480" fill="#2F3627" opacity="0.16"/>
-  <rect x="326" y="88" width="90" height="5" fill="#2F3627" opacity="0.10"/>
-  <rect x="326" y="88" width="2.5" height="480" fill="#455038" opacity="0.5"/>
-  <text x="371" y="218" text-anchor="middle" font-size="8.2" font-weight="700" fill="#FBF8F3">VOORRAAD 2</text>
-  <text x="371" y="232" text-anchor="middle" font-size="7.2" fill="#F5F1E8">45×40 · H 248</text>
-  <text x="371" y="244" text-anchor="middle" font-size="6.2" fill="#EBF0E4">(20 cm terug)</text>
+  <!-- ===== 4. PLAFONDHOGE VOORRAADKAST 2 (x = 93..138 = 45 cm, 60 cm diep -> X = 326..416, één vlak) ===== -->
+  <rect x="326" y="88" width="90" height="480" fill="#9BA889" stroke="#5E6B4E" stroke-width="1.4"/>
+  <rect x="326" y="568" width="90" height="16" fill="#7E8B6C" stroke="#5E6B4E" stroke-width="1"/>
+  <line x1="326" y1="90" x2="416" y2="90" stroke="#5E6B4E" stroke-width="1.2" opacity="0.45"/>
+  <rect x="413.5" y="88" width="2.5" height="480" fill="#5E6B4E" opacity="0.5"/>
+  <text x="371" y="218" text-anchor="middle" font-size="8.2" font-weight="700" fill="#26301E">VOORRAAD 2</text>
+  <text x="371" y="232" text-anchor="middle" font-size="7.2" fill="#36422C">45×60 · H 248</text>
+  <text x="371" y="244" text-anchor="middle" font-size="6.4" fill="#45523A">plafondhoog</text>
 
-  <text x="281" y="410" text-anchor="middle" font-size="6.2" font-weight="600" fill="#F5F1E8">3×45 = 135 cm (60/60/40d) · verdekte schaduwvoeg</text>
+  <text x="281" y="410" text-anchor="middle" font-size="6.2" font-weight="600" fill="#36422C">3×45 = 135 cm (alle 60 cm diep) · verdekte schaduwvoeg</text>
 
   <!-- ===== 5. COMPACTE HOEK (x = 138..209 = 71 cm -> X = 416..558, H 92) ===== -->
   <!-- Bovenste zwevende eiken plank (58 cm = 116 px, gecentreerd -> X = 429..545, H 185 -> Y = 214) -->
@@ -71,7 +69,7 @@
   <rect x="445" y="257" width="32" height="9" rx="2.5" fill="#C47A5A" stroke="#8C4A30" stroke-width="0.7"/>
   <rect x="508" y="248" width="16" height="28" rx="3" fill="#FBF8F3" fill-opacity="0.82" stroke="#9E7348" stroke-width="0.8"/>
   <rect x="511" y="241" width="10" height="7" rx="1" fill="#9C7A4E"/>
-  <text x="487" y="232" text-anchor="middle" font-size="6" fill="#5A452D">plank (58 cm, H 150)</text>
+  <text x="472" y="232" text-anchor="middle" font-size="6" fill="#5A452D">plank (58 cm, H 150)</text>
 
   <!-- Enkele bronzen handdoekstang onder onderste plank (48 cm = 96 px -> X = 439..535, H 142 -> Y = 300) -->
   <g>
@@ -85,44 +83,47 @@
   </g>
 
   <!-- Onderkast compacte hoek (H 0..89 -> Y = 406..568) -->
-  <rect x="416" y="406" width="142" height="162" fill="#707D5C" stroke="#455038" stroke-width="1.3"/>
-  <rect x="416" y="568" width="142" height="16" fill="#626E4F" stroke="#455038" stroke-width="1"/>
-  <text x="487" y="482" text-anchor="middle" font-size="8.2" font-weight="700" fill="#FBF8F3">HOEKKAST</text>
-  <text x="487" y="495" text-anchor="middle" font-size="7.2" fill="#F5F1E8">71×76 · H 92</text>
-  <text x="487" y="507" text-anchor="middle" font-size="6.5" fill="#EBF0E4">zijdeur 36 cm</text>
+  <rect x="416" y="406" width="142" height="162" fill="#8B9979" stroke="#5E6B4E" stroke-width="1.3"/>
+  <rect x="416" y="568" width="142" height="16" fill="#7E8B6C" stroke="#5E6B4E" stroke-width="1"/>
+  <text x="487" y="482" text-anchor="middle" font-size="8.2" font-weight="700" fill="#26301E">HOEKKAST</text>
+  <text x="487" y="495" text-anchor="middle" font-size="7.2" fill="#36422C">71×76 · H 92</text>
+  <text x="487" y="507" text-anchor="middle" font-size="6.5" fill="#45523A">16 cm hoekpaneel</text>
 
   <!-- Massief eiken plateau 3 cm (H 89..92 -> Y = 400..406) -->
   <rect x="416" y="400" width="142" height="6" fill="url(#oakGrad3)" stroke="#7A5532" stroke-width="1.1"/>
 
-  <!-- ===== VOORGROND-AANDUIDINGEN RECHTS: LAGE WASKAST 70d (H 0..92) & SLANKE HANGKAST 25d×45h (H 203..248) ===== -->
-  <rect x="418" y="400" width="140" height="184" fill="none" stroke="#2F3627" stroke-width="1.4" stroke-dasharray="6,4" opacity="0.78"/>
-  <rect x="424" y="416" width="128" height="20" rx="3" fill="#FBF8F3" opacity="0.88"/>
-  <text x="488" y="428.5" text-anchor="middle" font-size="6.2" font-weight="700" fill="#455038">voorgrond: waskast 70d (H 92)</text>
+  <!-- ===== VOORGROND-AANDUIDINGEN RECHTS: LAGE WASKAST 70d (H 0..92) & MEDICIJNKAST 18d×40h (H 160..200) ===== -->
+  <rect x="418" y="400" width="140" height="184" fill="none" stroke="#3F4B34" stroke-width="1.4" stroke-dasharray="6,4" opacity="0.78"/>
+  <rect x="424" y="416" width="128" height="20" rx="3" fill="#FBF8F3" opacity="0.90"/>
+  <text x="488" y="428.5" text-anchor="middle" font-size="6.2" font-weight="700" fill="#36422C">voorgrond: waskast 70d (H 92)</text>
 
-  <rect x="508" y="88" width="50" height="90" fill="#7D8A68" fill-opacity="0.22" stroke="#2F3627" stroke-width="1.5" stroke-dasharray="6,4"/>
-  <rect x="510" y="118" width="46" height="30" rx="3" fill="#FBF8F3" opacity="0.92"/>
-  <text x="533" y="130" text-anchor="middle" font-size="5.8" font-weight="700" fill="#2F3627">hangkast</text>
-  <text x="533" y="139" text-anchor="middle" font-size="5.8" font-weight="700" fill="#2F3627">25d×45h</text>
+  <!-- Medicijnkast voorgrond (18 cm = 36 px -> X = 522..558, H 160..200 -> Y = 184..264) -->
+  <rect x="522" y="184" width="36" height="80" fill="#9BA889" fill-opacity="0.28" stroke="#3F4B34" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <rect x="518" y="210" width="44" height="26" rx="3" fill="#FBF8F3" opacity="0.93" stroke="#5E6B4E" stroke-width="0.6"/>
+  <text x="540" y="221" text-anchor="middle" font-size="5.3" font-weight="700" fill="#26301E">medicijnkast</text>
+  <text x="540" y="230" text-anchor="middle" font-size="5.5" font-weight="700" fill="#26301E">18d×40h</text>
 
-  <!-- Dieptevergelijking pijl 25 vs 70 -->
-  <line x1="508" y1="81" x2="558" y2="81" stroke="#3A5A7A" stroke-width="0.9"/>
-  <text x="533" y="78" text-anchor="middle" font-size="6.2" font-weight="700" fill="#3A5A7A">25 cm</text>
+  <!-- Dieptevergelijking pijl 18 cm -->
+  <line x1="522" y1="177" x2="558" y2="177" stroke="#3A5A7A" stroke-width="0.9"/>
+  <text x="540" y="174" text-anchor="middle" font-size="6" font-weight="700" fill="#3A5A7A">18 cm</text>
 
-  <!-- ===== HOOGTEMAATLIJNEN LINKS (0, 92, 142, 150, 185, 203, 248 cm) ===== -->
+  <!-- ===== HOOGTEMAATLIJNEN LINKS (0, 92, 142, 150, 160, 185, 200, 248 cm) ===== -->
   <g stroke="#3A5A7A" stroke-width="0.9">
     <line x1="112" y1="88" x2="112" y2="584"/>
     <line x1="106" y1="88" x2="136" y2="88"/>
-    <line x1="106" y1="178" x2="136" y2="178" stroke-dasharray="2,2"/>
+    <line x1="106" y1="184" x2="136" y2="184" stroke-dasharray="2,2"/>
     <line x1="106" y1="214" x2="136" y2="214" stroke-dasharray="2,2"/>
+    <line x1="106" y1="264" x2="136" y2="264" stroke-dasharray="2,2"/>
     <line x1="106" y1="284" x2="136" y2="284" stroke-dasharray="2,2"/>
     <line x1="106" y1="300" x2="136" y2="300" stroke-dasharray="2,2"/>
     <line x1="106" y1="400" x2="136" y2="400"/>
     <line x1="106" y1="584" x2="136" y2="584"/>
   </g>
-  <g font-size="8.8" font-weight="600" fill="#3A5A7A" text-anchor="end">
+  <g font-size="8.6" font-weight="600" fill="#3A5A7A" text-anchor="end">
     <text x="102" y="92">248</text>
-    <text x="102" y="182">203</text>
+    <text x="102" y="187">200</text>
     <text x="102" y="218">185</text>
+    <text x="102" y="267">160</text>
     <text x="102" y="287">150</text>
     <text x="102" y="303">142</text>
     <text x="102" y="403">92</text>
@@ -157,14 +158,14 @@
   <!-- ===== KLEURENPALET-LEGENDE ===== -->
   <g transform="translate(55,652)" font-size="8.8" fill="#4A4036">
     <rect x="0" y="0" width="590" height="62" rx="8" fill="#FFFFFF" stroke="#D6CCBC"/>
-    <rect x="14" y="13" width="14" height="12" rx="2" fill="#7D8A68" stroke="#455038"/><text x="34" y="23">Olijfgroen (#7D8A68)</text>
-    <rect x="176" y="13" width="14" height="12" rx="2" fill="#BC8F5F" stroke="#7A5532"/><text x="196" y="23">Geolied eik (#BC8F5F)</text>
-    <rect x="338" y="13" width="14" height="12" rx="2" fill="#E6DCCB" stroke="#C4B6A4"/><text x="358" y="23">Zandbeige (#E6DCCB)</text>
+    <rect x="14" y="13" width="14" height="12" rx="2" fill="#9BA889" stroke="#5E6B4E"/><text x="34" y="23">Licht saliegroen (#9BA889)</text>
+    <rect x="184" y="13" width="14" height="12" rx="2" fill="#BC8F5F" stroke="#7A5532"/><text x="204" y="23">Geolied eik (#BC8F5F)</text>
+    <rect x="342" y="13" width="14" height="12" rx="2" fill="#E6DCCB" stroke="#C4B6A4"/><text x="362" y="23">Zandbeige (#E6DCCB)</text>
     <rect x="478" y="13" width="14" height="12" rx="2" fill="#9C7A4E" stroke="#7A5532"/><text x="498" y="23">Brons (#9C7A4E)</text>
 
     <rect x="14" y="36" width="14" height="12" rx="2" fill="#C47A5A" stroke="#8C4A30"/><text x="34" y="46">Terracotta (#C47A5A)</text>
-    <rect x="176" y="36" width="14" height="12" rx="2" fill="#CFC6B8" stroke="#A69887"/><text x="196" y="46">Vloer 60×60 (#CFC6B8)</text>
-    <line x1="338" y1="42" x2="354" y2="42" stroke="#2F3627" stroke-width="1.4" stroke-dasharray="4,3"/><text x="360" y="46">Voorgrond: 70d / 25d</text>
+    <rect x="184" y="36" width="14" height="12" rx="2" fill="#CFC6B8" stroke="#A69887"/><text x="204" y="46">Vloer 60×60 (#CFC6B8)</text>
+    <line x1="342" y1="42" x2="358" y2="42" stroke="#3F4B34" stroke-width="1.4" stroke-dasharray="4,3"/><text x="364" y="46">Voorgrond: 70d / 18d</text>
     <text x="478" y="46" font-size="7.2" fill="#7A6E60">Som: 3+45+45+45+71=209</text>
   </g>
 </svg>
