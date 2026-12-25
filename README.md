@@ -15,7 +15,7 @@ Dit document bevat de specificaties, wensen en richtlijnen voor het ontwerp van 
 - **Boven op plan (Blinde muur — `210 cm`):** Volledig gesloten muur. Momenteel staat hier een grote witte schuifdeurkast.
 - **Onder op plan (Keukenmuur — `210 cm`):** Bevat de **keukendeur** (`83 cm` opening / `97 cm` incl. stijl), op `60 cm` van de Garagemuur en `53 cm` van de Buitenmuur. Draait naar binnen, scharnier aan de kant van de Garagemuur.
 - **Links op plan (Buitenmuur — `328 cm`):** Bevat de **buitendeur** (`104 cm` breed, glazen deur met houten kader), op `63 cm` van de Blinde muur en `161 cm` van de Keukenmuur. Draait naar buiten, scharnier aan de kant van de Blinde muur.
-- **Rechts op plan (Garagemuur — `328 cm`):** Bevat de **garagedeur** (`83 cm` opening / `97 cm` incl. stijl), op `6 cm` van de Keukenmuur en `225 cm` van de Blinde muur. Draait naar binnen, scharnier aan de kant van de Keukenmuur. Langs deze wand bevinden zich de wateraansluiting/afvoer, elektra en (rechtsboven in de hoek) de luchtafvoer (`lucht`). Momenteel staan hier de droogkast (links) en wasmachine (rechts) op de vloer, met een klein hangkastje erboven.
+- **Rechts op plan (Garagemuur — `328 cm`):** Bevat de **garagedeur** (`83 cm` opening / `97 cm` incl. stijl), op `6 cm` van de Keukenmuur en `225 cm` van de Blinde muur. Draait naar binnen, scharnier aan de kant van de Keukenmuur. Langs deze wand bevinden zich de wateraansluiting/afvoer en elektra. Momenteel staan hier de droogkast (links) en wasmachine (rechts) op de vloer, met een klein hangkastje erboven.
 - **Vloer & muren:** Betegelde vloer, geschilderde muren. Daglicht komt binnen via de glazen buitendeur.
 
 > *Let op om verwarring te voorkomen:* in de oude PDF-tabel werden de muren genummerd (Muur 1 = keuken, Muur 2 = garage, Muur 3 = buiten, Muur 4 = blind). Om vergissingen te vermijden gebruiken we in dit project bij voorkeur de **muurnamen** (*Blinde muur, Keukenmuur, Buitenmuur, Garagemuur*) en de vaste richtingen **boven/onder/links/rechts op het plan**.
@@ -30,7 +30,7 @@ Dit document bevat de specificaties, wensen en richtlijnen voor het ontwerp van 
   - **Niet nodig:** geen uitgietbak/spoelbak en geen ingebouwde wasmanden vereist.
 - **Ventilatie & leidingen:**
   - Rekening houden met leidingen die langs de muur naar buiten en de garage lopen (geen aparte zekeringkast, waterteller of collectoren in deze ruimte).
-  - **Droogkast-ventilatie (beide opties openhouden):** ontwerp geschikt maken voor zowel een droogkast met luchtafvoerdarm (Ø `10 cm` door hoekkast/muur) als een eventuele toekomstige warmtepompdroger zonder afvoerdarm.
+  - **Droogkast (condensatiedroogkast):** we schakelen over op een condensatiedroogkast, dus er is geen luchtafvoer (`Ø 10 cm` darm of muurdoorvoer) nodig. Condenswater gaat via het interne reservoir of optioneel via een Y-stuk op de wasmachine-afvoer in de technische schacht.
 - **Stijl & kleuren:**
   - **Modern, maar niet te wit:** voorkeur voor **beige** of een **lichte pastelkleur**, gecombineerd met **warmere accentkleuren** (bijv. warm hout, zandtinten of warme grepen/werkblad).
 

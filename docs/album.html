@@ -12,7 +12,7 @@
       --ink: #2F2923;
       --ink-muted: #6A5F53;
       --border: #E2D8C8;
-      --accent-sage: #B4BCA4;
+      --accent-sage: #7D8A68;
       --accent-oak: #BC8F5F;
       --accent-walnut: #7A5438;
       --accent-bronze: #9C7A4E;
@@ -23,7 +23,6 @@
     }
 
     * { box-sizing: border-box; }
-
     html { scroll-behavior: smooth; }
 
     body {
@@ -37,11 +36,7 @@
 
     a { color: var(--accent-walnut); text-decoration: none; }
     a:hover { text-decoration: underline; }
-
-    button {
-      font: inherit;
-      color: inherit;
-    }
+    button { font: inherit; color: inherit; }
 
     /* Sticky Top Toolbar */
     .topbar {
@@ -73,8 +68,9 @@
 
     .brand-group {
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
-      gap: 12px;
+      gap: 8px;
       min-width: 0;
     }
 
@@ -82,12 +78,12 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 6px 12px;
+      padding: 5px 12px;
       border-radius: 999px;
       background: #FFFFFF;
       border: 1px solid var(--border);
       color: var(--ink);
-      font-size: 12.5px;
+      font-size: 12px;
       font-weight: 600;
       white-space: nowrap;
       transition: background 0.15s ease, transform 0.15s ease;
@@ -100,13 +96,11 @@
     }
 
     .album-title {
-      margin: 0;
+      margin: 0 4px 0 2px;
       font-size: 16px;
       font-weight: 700;
       letter-spacing: -0.015em;
       white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
     }
 
     .album-counter {
@@ -224,7 +218,6 @@
       margin: 0 2px;
     }
 
-    /* Main container */
     main {
       max-width: 1340px;
       margin: 0 auto;
@@ -259,15 +252,11 @@
       color: var(--ink-muted);
     }
 
-    /* === MODE 1: ALBUM SCROLL === */
-    .album-feed {
-      display: flex;
-      flex-direction: column;
-      gap: 28px;
-    }
+    /* MODE 1: ALBUM SCROLL */
+    .album-feed { display: flex; flex-direction: column; gap: 28px; }
 
     .chapter-header {
-      scroll-margin-top: 118px;
+      scroll-margin-top: 124px;
       display: flex;
       flex-wrap: wrap;
       align-items: baseline;
@@ -298,17 +287,8 @@
       flex-shrink: 0;
     }
 
-    .chapter-title {
-      margin: 0;
-      font-size: 20px;
-      letter-spacing: -0.015em;
-    }
-
-    .chapter-sub {
-      font-size: 12.5px;
-      color: var(--ink-muted);
-      font-weight: 600;
-    }
+    .chapter-title { margin: 0; font-size: 20px; letter-spacing: -0.015em; }
+    .chapter-sub { font-size: 12.5px; color: var(--ink-muted); font-weight: 600; }
 
     .chapter-fiche {
       font-size: 12.5px;
@@ -324,13 +304,12 @@
     .chapter-fiche:hover { background: #E4DAC8; text-decoration: none; }
 
     .plate {
-      scroll-margin-top: 112px;
+      scroll-margin-top: 118px;
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: var(--radius);
       box-shadow: var(--shadow-lg);
       overflow: hidden;
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
     }
 
     .plate-media-btn {
@@ -396,87 +375,48 @@
       background: #FCF9F5;
     }
 
-    .plate-info {
-      min-width: 0;
-      flex: 1 1 320px;
-    }
-
-    .plate-badges {
-      display: flex;
-      align-items: center;
-      gap: 7px;
-      margin-bottom: 4px;
-      flex-wrap: wrap;
-    }
+    .plate-info { min-width: 0; flex: 1; }
+    .plate-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 5px; }
 
     .badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      padding: 2px 8px;
-      border-radius: 999px;
       font-size: 10.5px;
       font-weight: 700;
       text-transform: uppercase;
       letter-spacing: 0.06em;
+      padding: 2px 8px;
+      border-radius: 999px;
     }
 
-    .badge-foto { background: #E7ECE0; color: #344429; }
-    .badge-plan { background: #E4ECF1; color: #2F495A; }
-    .badge-alt { background: var(--bg-soft); color: #54493E; }
+    .badge-foto { background: #E7ECE0; color: #344428; }
+    .badge-plan { background: #E4ECF1; color: #2B4559; }
+    .badge-alt { background: #EFE6DA; color: #5E432D; }
+    .badge-fase { background: #2F2923; color: #FBF8F3; }
 
-    .plate-num {
-      font-size: 11.5px;
-      color: var(--ink-muted);
-      font-weight: 600;
-      font-variant-numeric: tabular-nums;
-    }
+    .plate-num { font-size: 11.5px; font-weight: 600; color: var(--ink-muted); font-variant-numeric: tabular-nums; }
+    .plate-title { margin: 0 0 2px; font-size: 15.5px; letter-spacing: -0.01em; }
+    .plate-caption { margin: 0; font-size: 13px; color: var(--ink-muted); }
 
-    .plate-title {
-      margin: 0 0 2px;
-      font-size: 15.5px;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-    }
-
-    .plate-caption {
-      margin: 0;
-      font-size: 13px;
-      color: var(--ink-muted);
-    }
-
-    .plate-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-shrink: 0;
-    }
+    .plate-actions { display: flex; gap: 8px; align-items: center; }
 
     .btn-subtle {
       display: inline-flex;
       align-items: center;
-      gap: 5px;
       padding: 6px 12px;
       border-radius: 9px;
       border: 1px solid var(--border);
       background: #FFFFFF;
       color: var(--ink);
-      font-size: 12px;
+      font-size: 12.2px;
       font-weight: 600;
       cursor: pointer;
     }
 
     .btn-subtle:hover { background: var(--bg-soft); text-decoration: none; }
 
-    /* === MODE 2: DIA-VIEWER (FILMSTRIP) === */
-    .slide-viewer {
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
+    /* MODE 2: SLIDE VIEWER */
+    .slide-viewer { display: flex; flex-direction: column; gap: 16px; }
 
     .slide-stage {
-      position: relative;
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: var(--radius);
@@ -489,25 +429,23 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      height: clamp(320px, 64vh, 720px);
+      min-height: min(62vh, 640px);
+      max-height: 76vh;
       background: var(--photo-bg);
       cursor: zoom-in;
-      touch-action: pan-y;
     }
 
     .slide-stage.is-plan .slide-media-wrap {
       background: #FFFFFF;
-      padding: 18px;
+      padding: 16px;
       border-bottom: 1px solid #EFE8DC;
     }
 
     .slide-media-wrap img {
       max-width: 100%;
-      max-height: 100%;
+      max-height: min(72vh, 760px);
       object-fit: contain;
       display: block;
-      user-select: none;
-      -webkit-user-drag: none;
     }
 
     .stage-nav {
@@ -517,40 +455,33 @@
       width: 44px;
       height: 44px;
       border-radius: 50%;
-      border: 1px solid rgba(255, 255, 255, 0.35);
-      background: rgba(28, 24, 20, 0.65);
-      color: #FFFFFF;
+      border: 1px solid rgba(0, 0, 0, 0.14);
+      background: rgba(255, 255, 255, 0.88);
+      color: var(--ink);
       font-size: 24px;
       line-height: 1;
       display: flex;
       align-items: center;
       justify-content: center;
       cursor: pointer;
-      z-index: 4;
-      transition: background 0.15s ease, transform 0.15s ease;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.18);
     }
 
-    .stage-nav:hover {
-      background: rgba(28, 24, 20, 0.88);
-      transform: translateY(-50%) scale(1.04);
-    }
-
+    .stage-nav:hover { background: #FFFFFF; }
     .stage-prev { left: 14px; }
     .stage-next { right: 14px; }
 
     .filmstrip {
       display: flex;
-      gap: 9px;
+      gap: 10px;
       overflow-x: auto;
-      padding: 8px 4px 12px;
-      scroll-behavior: smooth;
+      padding: 4px 2px 10px;
     }
 
     .strip-thumb {
-      flex: 0 0 118px;
+      flex: 0 0 128px;
       padding: 0;
-      margin: 0;
-      border: 2px solid var(--border);
+      border: 2px solid transparent;
       border-radius: 10px;
       overflow: hidden;
       background: #FFFFFF;
@@ -558,95 +489,63 @@
       display: flex;
       flex-direction: column;
       text-align: left;
-      transition: border-color 0.15s ease, transform 0.15s ease, opacity 0.15s ease;
-      opacity: 0.78;
+      box-shadow: var(--shadow);
     }
 
-    .strip-thumb:hover {
-      opacity: 1;
-      transform: translateY(-2px);
-    }
-
-    .strip-thumb.active {
-      opacity: 1;
-      border-color: var(--accent-walnut);
-      box-shadow: 0 4px 14px rgba(122, 84, 56, 0.28);
-    }
+    .strip-thumb.active { border-color: var(--accent-walnut); }
 
     .strip-thumb img {
       width: 100%;
-      aspect-ratio: 3 / 2;
+      aspect-ratio: 4 / 3;
       object-fit: cover;
       display: block;
-      background: #FFFFFF;
+      background: #EFE8DC;
     }
 
-    .strip-thumb.is-plan img {
-      object-fit: contain;
-      padding: 4px;
-    }
+    .strip-thumb.is-plan img { object-fit: contain; padding: 3px; background: #FFFFFF; }
 
     .strip-label {
       padding: 4px 6px;
-      font-size: 10px;
+      font-size: 10.5px;
       font-weight: 600;
-      line-height: 1.2;
       color: var(--ink);
       white-space: nowrap;
       overflow: hidden;
       text-overflow: ellipsis;
-      border-top: 1px solid #EFE8DC;
+      border-top: 1px solid var(--border);
     }
 
-    /* === MODE 3: RASTER === */
+    /* MODE 3: GRID */
     .raster-grid {
       display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
       gap: 18px;
     }
 
-    @media (max-width: 1060px) {
-      .raster-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    }
-
-    @media (max-width: 640px) {
-      .raster-grid { grid-template-columns: 1fr; }
-    }
-
     .grid-card {
-      background: var(--card);
+      padding: 0;
       border: 1px solid var(--border);
-      border-radius: 14px;
+      border-radius: 16px;
+      background: var(--card);
       overflow: hidden;
       box-shadow: var(--shadow);
+      cursor: zoom-in;
+      text-align: left;
       display: flex;
       flex-direction: column;
-      cursor: zoom-in;
-      padding: 0;
-      text-align: left;
-      transition: transform 0.16s ease, box-shadow 0.16s ease;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
     }
 
-    .grid-card:hover {
-      transform: translateY(-2px);
-      box-shadow: var(--shadow-lg);
-    }
+    .grid-card:hover { transform: translateY(-2px); box-shadow: var(--shadow-lg); }
 
     .grid-media {
-      width: 100%;
-      aspect-ratio: 3 / 2;
-      background: #EFE8DC;
+      aspect-ratio: 4 / 3;
+      background: var(--photo-bg);
       overflow: hidden;
-      display: flex;
-      align-items: center;
-      justify-content: center;
       border-bottom: 1px solid var(--border);
     }
 
-    .grid-card.is-plan .grid-media {
-      background: #FFFFFF;
-      padding: 8px;
-    }
+    .grid-card.is-plan .grid-media { background: #FFFFFF; padding: 8px; }
 
     .grid-media img {
       width: 100%;
@@ -655,39 +554,17 @@
       display: block;
     }
 
-    .grid-card.is-plan .grid-media img {
-      object-fit: contain;
-    }
+    .grid-card.is-plan .grid-media img { object-fit: contain; }
 
-    .grid-body {
-      padding: 11px 13px 13px;
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
+    .grid-body { padding: 12px 14px 14px; }
+    .grid-title { margin: 0 0 3px; font-size: 14px; font-weight: 700; }
+    .grid-cap { margin: 0; font-size: 12px; color: var(--ink-muted); }
 
-    .grid-title {
-      margin: 0;
-      font-size: 13.5px;
-      font-weight: 700;
-      line-height: 1.3;
-    }
-
-    .grid-cap {
-      margin: 0;
-      font-size: 11.8px;
-      color: var(--ink-muted);
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
-    }
-
-    /* Fullscreen Lightbox with Zoom */
+    /* LIGHTBOX */
     .lightbox {
       position: fixed;
       inset: 0;
-      background: rgba(20, 17, 14, 0.95);
+      background: rgba(20, 17, 14, 0.94);
       display: none;
       flex-direction: column;
       z-index: 1000;
@@ -699,52 +576,30 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
       padding: 12px 18px;
       color: #F3ECE2;
       flex-shrink: 0;
     }
 
-    .lb-meta {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      min-width: 0;
-    }
-
-    .lb-counter {
-      font-size: 12.5px;
-      font-weight: 700;
-      color: #D9CBB7;
-      font-variant-numeric: tabular-nums;
-      white-space: nowrap;
-    }
-
-    .lb-controls {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-shrink: 0;
-    }
+    .lb-meta { display: flex; align-items: center; gap: 10px; }
+    .lb-counter { font-weight: 700; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+    .lb-controls { display: flex; gap: 8px; }
 
     .lb-action {
-      height: 36px;
-      padding: 0 13px;
-      border-radius: 999px;
       border: 1px solid rgba(255, 255, 255, 0.28);
-      background: rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.14);
       color: #FFFFFF;
+      padding: 6px 12px;
+      border-radius: 999px;
       font-size: 12.5px;
       font-weight: 600;
       cursor: pointer;
-      white-space: nowrap;
     }
 
-    .lb-action:hover { background: rgba(255, 255, 255, 0.24); }
+    .lb-action:hover { background: rgba(255, 255, 255, 0.26); }
 
     .lb-stage {
       flex: 1;
-      position: relative;
       overflow: auto;
       display: flex;
       align-items: center;
@@ -766,7 +621,6 @@
       background: #FFFFFF;
       box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
       cursor: zoom-in;
-      transition: transform 0.18s ease;
       display: block;
     }
 
@@ -832,16 +686,24 @@
     <div class="topbar-inner">
       <div class="topbar-row">
         <div class="brand-group">
-          <a class="back-link" href="index.html">&larr; Overzicht</a>
+          <a class="back-link" href="index.html">&larr; Fase 2</a>
+          <a class="back-link" href="fase-1.html">Fase 1</a>
+          <a class="back-link" href="kleuren.html">Kleurenkeuze</a>
           <h1 class="album-title">Foto- &amp; Planalbum</h1>
-          <span class="album-counter" id="global-counter">1 / 30</span>
+          <span class="album-counter" id="global-counter">1 / 7</span>
         </div>
 
         <div class="controls-right">
+          <div class="seg-group" role="tablist" aria-label="Fase filter">
+            <button type="button" class="seg-btn active" data-fase="2">Fase 2 (7)</button>
+            <button type="button" class="seg-btn" data-fase="1">Fase 1 (17)</button>
+            <button type="button" class="seg-btn" data-fase="all">Alles (24)</button>
+          </div>
+
           <div class="seg-group" role="tablist" aria-label="Type filter">
             <button type="button" class="seg-btn active" data-type="all">Alles</button>
-            <button type="button" class="seg-btn" data-type="foto">Foto's (17)</button>
-            <button type="button" class="seg-btn" data-type="plan">Plannen (13)</button>
+            <button type="button" class="seg-btn" data-type="foto">Foto's</button>
+            <button type="button" class="seg-btn" data-type="plan">Plannen</button>
           </div>
 
           <div class="seg-group" role="tablist" aria-label="Weergavemodus">
@@ -852,18 +714,7 @@
         </div>
       </div>
 
-      <nav class="filter-strip" aria-label="Filter op alternatief">
-        <button type="button" class="pill-btn active" data-alt="all">Alle <span class="pill-count">(30)</span></button>
-        <span class="filter-sep" aria-hidden="true"></span>
-        <button type="button" class="pill-btn" data-alt="1"><span class="dot" style="background:#B4BCA4;"></span> Alt 1 <span class="pill-count">(3)</span></button>
-        <button type="button" class="pill-btn" data-alt="2"><span class="dot" style="background:#D8C8B8;"></span> Alt 2 <span class="pill-count">(4)</span></button>
-        <button type="button" class="pill-btn" data-alt="3"><span class="dot" style="background:#B8C4CC;"></span> Alt 3 <span class="pill-count">(4)</span></button>
-        <button type="button" class="pill-btn" data-alt="4"><span class="dot" style="background:#56604A;"></span> Alt 4 <span class="pill-count">(7)</span></button>
-        <button type="button" class="pill-btn" data-alt="5"><span class="dot" style="background:#8C4A30;"></span> Alt 5 <span class="pill-count">(6)</span></button>
-        <button type="button" class="pill-btn" data-alt="6"><span class="dot" style="background:#B8CDD9;"></span> Alt 6 <span class="pill-count">(2)</span></button>
-        <button type="button" class="pill-btn" data-alt="7"><span class="dot" style="background:#7D8A68;"></span> Alt 7 <span class="pill-count">(3)</span></button>
-        <button type="button" class="pill-btn" data-alt="8"><span class="dot" style="background:#5E6D4B;"></span> Alt 8 <span class="pill-count">(1)</span></button>
-      </nav>
+      <nav class="filter-strip" id="alt-filter-strip" aria-label="Filter op alternatief"></nav>
     </div>
   </header>
 
@@ -877,7 +728,7 @@
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Grootbeeld met zoom">
     <div class="lb-topbar">
       <div class="lb-meta">
-        <span class="lb-counter" id="lb-counter">1 / 30</span>
+        <span class="lb-counter" id="lb-counter">1 / 7</span>
         <span class="badge badge-foto" id="lb-badge">Foto</span>
       </div>
       <div class="lb-controls">
@@ -901,359 +752,208 @@
 
   <script>
     const ITEMS = [
-      // Alternatief 1 — Salie Atelier (3)
+      // ===== FASE 2 (7 items: 3 foto's + 4 SVG-plannen) =====
       {
-        alt: "1",
-        altName: "Alt 1 — Salie Atelier",
-        altSub: "Waskolom in hoek · zachte salie & geolied eik · H 248 cm",
-        altColor: "#B4BCA4",
-        type: "foto",
+        fase: "2", alt: "1",
+        altName: "Fase 2 · Alt 1 — Mistblauw & Essen",
+        altSub: "Uit Fase 1 Alt 3 (impressie 1) · behouden voor combinatie houtkleur & kastkleur",
+        altColor: "#B8C4CC", type: "foto",
+        title: "Impressie 1 — Mistblauw-pastel & licht naturel essen",
+        caption: "Kleur- en materiaalreferentie voor Fase 2 (Silver Blue / Industrial Green + Atlas Oak).",
+        src: "fase-2/alternatief-1/impressie-1.png",
+        fiche: "fase-2/alternatief-1/fiche.md"
+      },
+      {
+        fase: "2", alt: "2",
+        altName: "Fase 2 · Alt 2 — Olijfgroen Laag + Zwevende Plank",
+        altSub: "Uit Fase 1 Alt 7 (Flow: plank) · behouden als beste opstelling tot nu toe",
+        altColor: "#7D8A68", type: "foto",
+        title: "Impressie 1 — Doorlopend eiken plateau H 92 & zwevende plank",
+        caption: "Wasmachine & droger op vloerniveau, 3×45 cm hoge kasten en open wand zonder bovenkasten.",
+        src: "fase-2/alternatief-2/impressie-1.jpg",
+        fiche: "fase-2/alternatief-2/fiche.md"
+      },
+      {
+        fase: "2", alt: "3",
+        altName: "Fase 2 · Alt 3 — Olijfgroen Laag + Slanke Bovenkast",
+        altSub: "Uit Fase 1 Alt 8 (impressie 1) · slanke bovenkast 25d×45h · met 4 SVG-plannen",
+        altColor: "#5E6D4B", type: "foto",
+        title: "Impressie 1 — Slanke hangkast 25d×45h & 111 cm open wand",
+        caption: "Zelfde lage olijfgroene opstelling met slanke 25×45 cm hangkast (2 brede greeploze klepdeuren) tegen het plafond.",
+        src: "fase-2/alternatief-3/impressie-1.png",
+        fiche: "fase-2/alternatief-3/fiche.md"
+      },
+      {
+        fase: "2", alt: "3",
+        altName: "Fase 2 · Alt 3 — Olijfgroen Laag + Slanke Bovenkast",
+        altSub: "Uit Fase 1 Alt 8 (impressie 1) · slanke bovenkast 25d×45h · met 4 SVG-plannen",
+        altColor: "#5E6D4B", type: "plan",
+        title: "Vooraanzicht Garagemuur",
+        caption: "325 × 248 cm: vloerniveau H 92, doorlopend eiken plateau, 111 cm open wand en slanke hangkast 25d×45h.",
+        src: "fase-2/alternatief-3/aanzicht-garagemuur.svg",
+        fiche: "fase-2/alternatief-3/fiche.md"
+      },
+      {
+        fase: "2", alt: "3",
+        altName: "Fase 2 · Alt 3 — Olijfgroen Laag + Slanke Bovenkast",
+        altSub: "Uit Fase 1 Alt 8 (impressie 1) · slanke bovenkast 25d×45h · met 4 SVG-plannen",
+        altColor: "#5E6D4B", type: "plan",
+        title: "Vooraanzicht Blinde muur",
+        caption: "3×45 cm (60/60/40d), compacte hoek 71×76 cm, 2 planken, bronzen stang en 25d vs 70d voorgronddiepte.",
+        src: "fase-2/alternatief-3/aanzicht-blinde-muur.svg",
+        fiche: "fase-2/alternatief-3/fiche.md"
+      },
+      {
+        fase: "2", alt: "3",
+        altName: "Fase 2 · Alt 3 — Olijfgroen Laag + Slanke Bovenkast",
+        altSub: "Uit Fase 1 Alt 8 (impressie 1) · slanke bovenkast 25d×45h · met 4 SVG-plannen",
+        altColor: "#5E6D4B", type: "plan",
+        title: "Vooraanzicht Buitenmuur",
+        caption: "Behouden open kast (40×60), extra olijfgroene kast (75×50), buitendeur en 60d zijpaneel bezemkast.",
+        src: "fase-2/alternatief-3/aanzicht-buitenmuur.svg",
+        fiche: "fase-2/alternatief-3/fiche.md"
+      },
+      {
+        fase: "2", alt: "3",
+        altName: "Fase 2 · Alt 3 — Olijfgroen Laag + Slanke Bovenkast",
+        altSub: "Uit Fase 1 Alt 8 (impressie 1) · slanke bovenkast 25d×45h · met 4 SVG-plannen",
+        altColor: "#5E6D4B", type: "plan",
+        title: "Plattegrond (1 cm = 2 px)",
+        caption: "Schaalgetrouw grondplan (209 × 325 cm) met 3×45 cm kasten, compacte hoek en gestippelde slanke hangkast 25d.",
+        src: "fase-2/alternatief-3/plattegrond.svg",
+        fiche: "fase-2/alternatief-3/fiche.md"
+      },
+
+      // ===== FASE 1 (17 foto's, 0 SVG-plannen) =====
+      {
+        fase: "1", alt: "1", altName: "Fase 1 · Alt 1 — Salie Atelier",
+        altSub: "Waskolom in hoek · zachte salie & geolied eik", altColor: "#B4BCA4", type: "foto",
         title: "Impressie 1 — Zicht vanuit keukendeur",
         caption: "Waskolom in de hoek met open LED-nis, 68 cm eiken werkblad en ~2,3 vrije tegels (139 cm).",
-        src: "alternatief-1/impressie-1.png",
-        fiche: "alternatief-1/fiche.md"
+        src: "fase-1/alternatief-1/impressie-1.png", fiche: "fase-1/alternatief-1/fiche.md"
       },
       {
-        alt: "1",
-        altName: "Alt 1 — Salie Atelier",
-        altSub: "Waskolom in hoek · zachte salie & geolied eik · H 248 cm",
-        altColor: "#B4BCA4",
-        type: "foto",
+        fase: "1", alt: "1", altName: "Fase 1 · Alt 1 — Salie Atelier",
+        altSub: "Waskolom in hoek · zachte salie & geolied eik", altColor: "#B4BCA4", type: "foto",
         title: "Impressie 2 — Zicht vanuit buitendeur",
         caption: "Uittrekbaar eiken plankje, 68 cm werkblad, klapdroogrek en 45 cm eiken apotheker.",
-        src: "alternatief-1/impressie-2.png",
-        fiche: "alternatief-1/fiche.md"
+        src: "fase-1/alternatief-1/impressie-2.png", fiche: "fase-1/alternatief-1/fiche.md"
       },
       {
-        alt: "1",
-        altName: "Alt 1 — Salie Atelier",
-        altSub: "Waskolom in hoek · zachte salie & geolied eik · H 248 cm",
-        altColor: "#B4BCA4",
-        type: "plan",
-        title: "Plattegrond (1 cm = 2 px)",
-        caption: "Schaalgetrouw grondplan van Salie Atelier (209 × 325 cm) met directe Ø 10 cm ventilatieroute.",
-        src: "alternatief-1/plattegrond.svg",
-        fiche: "alternatief-1/fiche.md"
-      },
-
-      // Alternatief 2 — Kasjmier & Noten Atelier (4)
-      {
-        alt: "2",
-        altName: "Alt 2 — Kasjmier & Noten Atelier",
-        altSub: "Toestellen naast garagedeur · walnoot hoek 118×71 cm · H 248 cm",
-        altColor: "#D8C8B8",
-        type: "foto",
+        fase: "1", alt: "2", altName: "Fase 1 · Alt 2 — Kasjmier & Noten Atelier",
+        altSub: "Toestellen naast garagedeur · walnoot hoek 118×71 cm", altColor: "#D8C8B8", type: "foto",
         title: "Impressie 1 — Zicht vanuit keukendeur",
         caption: "Waskolom naast de garagedeur met walnoot LED-nis en ruim L-vormig hoekwerkblad (71 cm).",
-        src: "alternatief-2/impressie-1.png",
-        fiche: "alternatief-2/fiche.md"
+        src: "fase-1/alternatief-2/impressie-1.png", fiche: "fase-1/alternatief-2/fiche.md"
       },
       {
-        alt: "2",
-        altName: "Alt 2 — Kasjmier & Noten Atelier",
-        altSub: "Toestellen naast garagedeur · walnoot hoek 118×71 cm · H 248 cm",
-        altColor: "#D8C8B8",
-        type: "foto",
+        fase: "1", alt: "2", altName: "Fase 1 · Alt 2 — Kasjmier & Noten Atelier",
+        altSub: "Toestellen naast garagedeur · walnoot hoek 118×71 cm", altColor: "#D8C8B8", type: "foto",
         title: "Impressie 2 — Zicht vanuit buitendeur",
-        caption: "Waskolom pal bij water en elektra, warm walnoot hoekwerkblad, pegboard en messing accenten.",
-        src: "alternatief-2/impressie-2.png",
-        fiche: "alternatief-2/fiche.md"
+        caption: "Schuin zicht op de waskolom naast de garagedeur en het walnoot hoekwerkblad.",
+        src: "fase-1/alternatief-2/impressie-2.png", fiche: "fase-1/alternatief-2/fiche.md"
       },
       {
-        alt: "2",
-        altName: "Alt 2 — Kasjmier & Noten Atelier",
-        altSub: "Toestellen naast garagedeur · walnoot hoek 118×71 cm · H 248 cm",
-        altColor: "#D8C8B8",
-        type: "plan",
-        title: "Vooraanzicht Garagemuur",
-        caption: "325 × 248 cm aanzicht: waskolom naast garagedeur en 71 cm walnoot hoekwerkblad.",
-        src: "alternatief-2/aanzicht-garagemuur.svg",
-        fiche: "alternatief-2/fiche.md"
-      },
-      {
-        alt: "2",
-        altName: "Alt 2 — Kasjmier & Noten Atelier",
-        altSub: "Toestellen naast garagedeur · walnoot hoek 118×71 cm · H 248 cm",
-        altColor: "#D8C8B8",
-        type: "plan",
-        title: "Plattegrond (1 cm = 2 px)",
-        caption: "Schaalgetrouw grondplan (209 × 325 cm) met 85 cm bezemkast en rechte Ø 10 cm buis naar Blinde muur.",
-        src: "alternatief-2/plattegrond.svg",
-        fiche: "alternatief-2/fiche.md"
-      },
-
-      // Alternatief 3 — Luchtig Mistblauw & Essen (4)
-      {
-        alt: "3",
-        altName: "Alt 3 — Luchtig Mistblauw & Essen",
-        altSub: "Halfhoge waskast H 128 cm · 120 cm open wand · geen bovenkasten",
-        altColor: "#B8C4CC",
-        type: "foto",
+        fase: "1", alt: "3", altName: "Fase 1 · Alt 3 — Luchtig Mistblauw & Essen",
+        altSub: "Doorgestroomd naar Fase 2 · Alt 1 (impressie 1)", altColor: "#B8C4CC", type: "foto",
         title: "Impressie 1 — Zicht vanuit keukendeur",
-        caption: "Open kalkzand wand boven de halfhoge waskast (128 cm) met zwevende essen plank en bronzen roede.",
-        src: "alternatief-3/impressie-1.png",
-        fiche: "alternatief-3/fiche.md"
+        caption: "Halfhoge waskast (128 cm) zonder bovenkasten, 120 cm open kalkzand wand, zwevende plank en hangroede.",
+        src: "fase-1/alternatief-3/impressie-1.png", fiche: "fase-1/alternatief-3/fiche.md"
       },
       {
-        alt: "3",
-        altName: "Alt 3 — Luchtig Mistblauw & Essen",
-        altSub: "Halfhoge waskast H 128 cm · 120 cm open wand · geen bovenkasten",
-        altColor: "#B8C4CC",
-        type: "foto",
+        fase: "1", alt: "3", altName: "Fase 1 · Alt 3 — Luchtig Mistblauw & Essen",
+        altSub: "Doorgestroomd naar Fase 2 · Alt 1 (impressie 1)", altColor: "#B8C4CC", type: "foto",
         title: "Impressie 2 — Zicht vanuit buitendeur",
-        caption: "Halfhoge waskast (128 cm) op 40 cm sokkel met maximaal licht- en ruimtegevoel.",
-        src: "alternatief-3/impressie-2.png",
-        fiche: "alternatief-3/fiche.md"
+        caption: "Halfhoge mistblauwe waskast op 40 cm sokkel met essen bovenblad en compact 68 cm werkblad.",
+        src: "fase-1/alternatief-3/impressie-2.png", fiche: "fase-1/alternatief-3/fiche.md"
       },
       {
-        alt: "3",
-        altName: "Alt 3 — Luchtig Mistblauw & Essen",
-        altSub: "Halfhoge waskast H 128 cm · 120 cm open wand · geen bovenkasten",
-        altColor: "#B8C4CC",
-        type: "plan",
-        title: "Vooraanzicht Garagemuur",
-        caption: "325 × 248 cm aanzicht: halfhoge waskast (128 cm), open wand en 68 cm essen werkblad.",
-        src: "alternatief-3/aanzicht-garagemuur.svg",
-        fiche: "alternatief-3/fiche.md"
-      },
-      {
-        alt: "3",
-        altName: "Alt 3 — Luchtig Mistblauw & Essen",
-        altSub: "Halfhoge waskast H 128 cm · 120 cm open wand · geen bovenkasten",
-        altColor: "#B8C4CC",
-        type: "plan",
-        title: "Plattegrond (1 cm = 2 px)",
-        caption: "Schaalgetrouw grondplan (209 × 325 cm) met 45 cm essen linnen-/medicijnkast en uitneembaar rooster.",
-        src: "alternatief-3/plattegrond.svg",
-        fiche: "alternatief-3/fiche.md"
-      },
-
-      // Alternatief 4 — Salie Hoek Atelier (7)
-      {
-        alt: "4",
-        altName: "Alt 4 — Salie Hoek Atelier",
-        altSub: "2×47 cm kasten · open wand + 40d hangkasten · ingefreesde eiken grepen · extra kast 80×50",
-        altColor: "#56604A",
-        type: "foto",
+        fase: "1", alt: "4", altName: "Fase 1 · Alt 4 — Salie Hoek Atelier",
+        altSub: "2×47 cm kasten · hoekkast 108×76 cm · hangkasten 40d", altColor: "#56604A", type: "foto",
         title: "Impressie 1 — Uitgezoomd vanuit keukendeur",
-        caption: "Witte open hoekkast links, 50 cm extra kast, volledig plafondlicht, 2×47 cm kasten, open wand en garagedeur rechts.",
-        src: "alternatief-4/impressie-1.png",
-        fiche: "alternatief-4/fiche.md"
+        caption: "Witte open hoekkast links, extra kast 50d, open wand boven eiken tablet, hangkasten 40d en garagedeur rechts.",
+        src: "fase-1/alternatief-4/impressie-1.png", fiche: "fase-1/alternatief-4/fiche.md"
       },
       {
-        alt: "4",
-        altName: "Alt 4 — Salie Hoek Atelier",
-        altSub: "2×47 cm kasten · open wand + 40d hangkasten · ingefreesde eiken grepen · extra kast 80×50",
-        altColor: "#56604A",
-        type: "foto",
-        title: "Impressie 2 — Extra uitgezoomd, ~30% naar links",
-        caption: "Vlak naast de buitendeur: volledige glazen deur, 2×47 cm kasten, open L-hoek, pegboard, waszone en alle 4 hangkasten.",
-        src: "alternatief-4/impressie-2.png",
-        fiche: "alternatief-4/fiche.md"
+        fase: "1", alt: "4", altName: "Fase 1 · Alt 4 — Salie Hoek Atelier",
+        altSub: "2×47 cm kasten · hoekkast 108×76 cm · hangkasten 40d", altColor: "#56604A", type: "foto",
+        title: "Impressie 2 — Zicht bij buitendeur",
+        caption: "Volledige buitendeur, 2×47 cm kasten, hoekkast met 2 planken en enkele bronzen stang.",
+        src: "fase-1/alternatief-4/impressie-2.png", fiche: "fase-1/alternatief-4/fiche.md"
       },
       {
-        alt: "4",
-        altName: "Alt 4 — Salie Hoek Atelier",
-        altSub: "2×47 cm kasten · open wand + 40d hangkasten · ingefreesde eiken grepen · extra kast 80×50",
-        altColor: "#56604A",
-        type: "foto",
-        title: "Impressie 3 — Uitgezoomd & ~20% naar links",
-        caption: "Waszone en garagedeur links, keukendeur, extra kast (50d) en bestaande witte open hoekkast (60d) rechts.",
-        src: "alternatief-4/impressie-3.png",
-        fiche: "alternatief-4/fiche.md"
+        fase: "1", alt: "4", altName: "Fase 1 · Alt 4 — Salie Hoek Atelier",
+        altSub: "2×47 cm kasten · hoekkast 108×76 cm · hangkasten 40d", altColor: "#56604A", type: "foto",
+        title: "Impressie 3 — Richting keukendeur & open kast",
+        caption: "Waszone en garagedeur links, keukendeur, extra kast 50d en witte open hoekkast 60d.",
+        src: "fase-1/alternatief-4/impressie-3.png", fiche: "fase-1/alternatief-4/fiche.md"
       },
       {
-        alt: "4",
-        altName: "Alt 4 — Salie Hoek Atelier",
-        altSub: "2×47 cm kasten · open wand + 40d hangkasten · ingefreesde eiken grepen · extra kast 80×50",
-        altColor: "#56604A",
-        type: "plan",
-        title: "Vooraanzicht Garagemuur",
-        caption: "Open wand (45 cm) boven eiken tablet, hangkasten 40d met onderlijst H 173 (geen licht) en 15 cm vrij.",
-        src: "alternatief-4/aanzicht-garagemuur.svg",
-        fiche: "alternatief-4/fiche.md"
-      },
-      {
-        alt: "4",
-        altName: "Alt 4 — Salie Hoek Atelier",
-        altSub: "2×47 cm kasten · open wand + 40d hangkasten · ingefreesde eiken grepen · extra kast 80×50",
-        altColor: "#56604A",
-        type: "plan",
-        title: "Vooraanzicht Blinde muur",
-        caption: "2×47 cm gelijke bezem- & voorraadkast, hoekkast (38 cm deur, volle hoek), 2 planken & enkele stang.",
-        src: "alternatief-4/aanzicht-blinde-muur.svg",
-        fiche: "alternatief-4/fiche.md"
-      },
-      {
-        alt: "4",
-        altName: "Alt 4 — Salie Hoek Atelier",
-        altSub: "2×47 cm kasten · open wand + 40d hangkasten · ingefreesde eiken grepen · extra kast 80×50",
-        altColor: "#56604A",
-        type: "plan",
-        title: "Vooraanzicht Buitenmuur",
-        caption: "Bestaande witte open kast (40×60), extra salie kast (80×50), 35 cm vrije wand, buitendeur en 13 cm speling.",
-        src: "alternatief-4/aanzicht-buitenmuur.svg",
-        fiche: "alternatief-4/fiche.md"
-      },
-      {
-        alt: "4",
-        altName: "Alt 4 — Salie Hoek Atelier",
-        altSub: "2×47 cm kasten · open wand + 40d hangkasten · ingefreesde eiken grepen · extra kast 80×50",
-        altColor: "#56604A",
-        type: "plan",
-        title: "Plattegrond (1 cm = 2 px)",
-        caption: "Volledig grondplan (209 × 325 cm) met 2×47 cm kasten, hangkast 40d stippellijn en 89 cm doorgang.",
-        src: "alternatief-4/plattegrond.svg",
-        fiche: "alternatief-4/fiche.md"
-      },
-
-      // Alternatief 5 — Salie 3-Kast + Hoek (6)
-      {
-        alt: "5",
-        altName: "Alt 5 — Salie 3-Kast + Hoek",
-        altSub: "3×40 cm (60/60/40d) · greeploos salie · open tablet & hangkasten 40d",
-        altColor: "#8C4A30",
-        type: "foto",
+        fase: "1", alt: "5", altName: "Fase 1 · Alt 5 — Salie 3-Kast + Hoek",
+        altSub: "3×40 cm (60/60/40d) · greeploos salie · hangkasten 40d", altColor: "#8C4A30", type: "foto",
         title: "Impressie 1 — Zicht vanuit keukendeur",
-        caption: "3×40 cm in 60/60/40 cm diep (20 cm sprong), greeploos salie, open wand en 40 cm hangkasten.",
-        src: "alternatief-5/impressie-1.png",
-        fiche: "alternatief-5/fiche.md"
+        caption: "3×40 cm kasten met 20 cm sprong, open wand boven eiken tablet, hangkasten 40d en greeploos salie.",
+        src: "fase-1/alternatief-5/impressie-1.png", fiche: "fase-1/alternatief-5/fiche.md"
       },
       {
-        alt: "5",
-        altName: "Alt 5 — Salie 3-Kast + Hoek",
-        altSub: "3×40 cm (60/60/40d) · greeploos salie · open tablet & hangkasten 40d",
-        altColor: "#8C4A30",
-        type: "foto",
-        title: "Impressie 2 — Diagonaal op dieptesprong",
-        caption: "20 cm terugliggende Voorraad 2, 39,4 cm diag. onderopening, open muur en 40d hangkasten.",
-        src: "alternatief-5/impressie-2.png",
-        fiche: "alternatief-5/fiche.md"
+        fase: "1", alt: "5", altName: "Fase 1 · Alt 5 — Salie 3-Kast + Hoek",
+        altSub: "3×40 cm (60/60/40d) · greeploos salie · hangkasten 40d", altColor: "#8C4A30", type: "foto",
+        title: "Impressie 2 — Diagonaal op de 20 cm sprong",
+        caption: "Zicht vanaf de buitendeur op de 20 cm terugliggende Voorraad 2 en de open wand boven het eiken tablet.",
+        src: "fase-1/alternatief-5/impressie-2.png", fiche: "fase-1/alternatief-5/fiche.md"
       },
       {
-        alt: "5",
-        altName: "Alt 5 — Salie 3-Kast + Hoek",
-        altSub: "3×40 cm (60/60/40d) · greeploos salie · open tablet & hangkasten 40d",
-        altColor: "#8C4A30",
-        type: "plan",
-        title: "Vooraanzicht Garagemuur",
-        caption: "Open wand boven eiken tablet, hangkasten 40d (greeploos) en 39,4 cm diag. opening.",
-        src: "alternatief-5/aanzicht-garagemuur.svg",
-        fiche: "alternatief-5/fiche.md"
-      },
-      {
-        alt: "5",
-        altName: "Alt 5 — Salie 3-Kast + Hoek",
-        altSub: "3×40 cm (60/60/40d) · greeploos salie · open tablet & hangkasten 40d",
-        altColor: "#8C4A30",
-        type: "plan",
-        title: "Vooraanzicht Blinde muur",
-        caption: "3×40 cm kasten (60/60/40d), L-hoekkast 86×76 cm, verdekte salie grepen en hangkast 40d.",
-        src: "alternatief-5/aanzicht-blinde-muur.svg",
-        fiche: "alternatief-5/fiche.md"
-      },
-      {
-        alt: "5",
-        altName: "Alt 5 — Salie 3-Kast + Hoek",
-        altSub: "3×40 cm (60/60/40d) · greeploos salie · open tablet & hangkasten 40d",
-        altColor: "#8C4A30",
-        type: "plan",
-        title: "Vooraanzicht Buitenmuur",
-        caption: "Extra kast 75×50 (greeploos), 40 cm vrije wand, buitendeur, 3 cm vrij en zijwand bezemkast (60d).",
-        src: "alternatief-5/aanzicht-buitenmuur.svg",
-        fiche: "alternatief-5/fiche.md"
-      },
-      {
-        alt: "5",
-        altName: "Alt 5 — Salie 3-Kast + Hoek",
-        altSub: "3×40 cm (60/60/40d) · greeploos salie · open tablet & hangkasten 40d",
-        altColor: "#8C4A30",
-        type: "plan",
-        title: "Plattegrond (1 cm = 2 px)",
-        caption: "Schaalgetrouw grondplan (209 × 325 cm) met 60/60/40d, hangkast 40d en 39,4 cm diag. opening.",
-        src: "alternatief-5/plattegrond.svg",
-        fiche: "alternatief-5/fiche.md"
-      },
-
-      // Alternatief 6 — Pastelblauw Hoog + Ruime Hoek (2)
-      {
-        alt: "6",
-        altName: "Alt 6 — Pastelblauw Hoog + Ruime Hoek",
-        altSub: "Variant op Alt 5 · plafondhoge waskast 70d · 2×45 cm hoge kasten · nog geen plannen",
-        altColor: "#B8CDD9",
-        type: "foto",
-        title: "Impressie 1 — Plafondhoge waskast & bredere hoek (1-op-1 op basis van Alt 5)",
+        fase: "1", alt: "6", altName: "Fase 1 · Alt 6 — Pastelblauw Hoog + Ruime Hoek",
+        altSub: "Variant op Alt 5 · plafondhoge waskast 70d", altColor: "#B8CDD9", type: "foto",
+        title: "Impressie 1 — Plafondhoge waskast & bredere hoek",
         caption: "Volledig plafondhoge 70 cm diepe pastelblauwe waskast, 2×45 cm hoge kasten en ruime 116×76 cm hoek.",
-        src: "alternatief-6/impressie-1.png",
-        fiche: "alternatief-6/fiche.md"
+        src: "fase-1/alternatief-6/impressie-1.png", fiche: "fase-1/alternatief-6/fiche.md"
       },
       {
-        alt: "6",
-        altName: "Alt 6 — Pastelblauw Hoog + Ruime Hoek",
-        altSub: "Variant op Alt 5 · plafondhoge waskast 70d · 2×45 cm hoge kasten · nog geen plannen",
-        altColor: "#B8CDD9",
-        type: "foto",
-        title: "Impressie 2 — Plafondhoge waskast & bredere hoek (Google Flow)",
-        caption: "Google Flow-versie van de volledig plafondhoge 70 cm diepe pastelblauwe waskast met 2×45 cm hoge kasten.",
-        src: "alternatief-6/Utility_and_laundry_room_interior_30338c1e.jpg",
-        fiche: "alternatief-6/fiche.md"
-      },
-
-      // Alternatief 7 — Olijfgroen Laag + Plateau (3)
-      {
-        alt: "7",
-        altName: "Alt 7 — Olijfgroen Laag + Plateau",
-        altSub: "Variant op Alt 5 · vloerniveau H 92 · 3×45 cm hoge kasten · nog geen plannen",
-        altColor: "#7D8A68",
-        type: "foto",
-        title: "Impressie 1 — Doorlopend eiken plateau H 92 & dieptesprong (1-op-1 op basis van Alt 5)",
-        caption: "Wasmachine & droger op vloerniveau onder één doorlopend eiken plateau, 81 cm open wand, 40d hangkasten en 3×45 cm kasten met dieptesprong.",
-        src: "alternatief-7/impressie-1.png",
-        fiche: "alternatief-7/fiche.md"
+        fase: "1", alt: "6", altName: "Fase 1 · Alt 6 — Pastelblauw Hoog + Ruime Hoek",
+        altSub: "Variant op Alt 5 · plafondhoge waskast 70d", altColor: "#B8CDD9", type: "foto",
+        title: "Impressie 2 — Google Flow",
+        caption: "Google Flow-versie van de volledig plafondhoge 70 cm diepe pastelblauwe waskast.",
+        src: "fase-1/alternatief-6/Utility_and_laundry_room_interior_30338c1e.jpg", fiche: "fase-1/alternatief-6/fiche.md"
       },
       {
-        alt: "7",
-        altName: "Alt 7 — Olijfgroen Laag + Plateau",
-        altSub: "Variant op Alt 5 · vloerniveau H 92 · 3×45 cm hoge kasten · nog geen plannen",
-        altColor: "#7D8A68",
-        type: "foto",
-        title: "Met hangkasten — Doorlopend eiken plateau H 92 (Google Flow)",
-        caption: "Wasmachine & droger op vloerniveau onder één doorlopend eiken plateau, 81 cm open wand, 40d hangkasten en 3×45 cm hoge kasten.",
-        src: "alternatief-7/Utility_and_laundry_room_interior_9ebc9a37.jpg",
-        fiche: "alternatief-7/fiche.md"
+        fase: "1", alt: "7", altName: "Fase 1 · Alt 7 — Olijfgroen Laag + Plateau",
+        altSub: "Flow: plank doorgestroomd naar Fase 2 · Alt 2", altColor: "#7D8A68", type: "foto",
+        title: "Impressie 1 — Doorlopend plateau & 40d hangkasten",
+        caption: "Wasmachine & droger op vloerniveau onder doorlopend eiken plateau, 40d hangkasten en 3×45 cm kasten.",
+        src: "fase-1/alternatief-7/impressie-1.png", fiche: "fase-1/alternatief-7/fiche.md"
       },
       {
-        alt: "7",
-        altName: "Alt 7 — Olijfgroen Laag + Plateau",
-        altSub: "Variant op Alt 5 · vloerniveau H 92 · 3×45 cm hoge kasten · nog geen plannen",
-        altColor: "#7D8A68",
-        type: "foto",
-        title: "Met open plank — Doorlopend eiken plateau H 92 (Google Flow)",
-        caption: "Zelfde lage olijfgroene waskast en 3×45 cm hoge kasten, maar met enkel een zwevende eiken wandplank zonder bovenkasten.",
-        src: "alternatief-7/Utility_and_laundry_room_interior_6aaca063.jpg",
-        fiche: "alternatief-7/fiche.md"
+        fase: "1", alt: "7", altName: "Fase 1 · Alt 7 — Olijfgroen Laag + Plateau",
+        altSub: "Flow: plank doorgestroomd naar Fase 2 · Alt 2", altColor: "#7D8A68", type: "foto",
+        title: "Met hangkasten — Google Flow",
+        caption: "Google Flow-versie met 40d hangende bovenkasten boven het doorlopende eiken plateau.",
+        src: "fase-1/alternatief-7/Utility_and_laundry_room_interior_9ebc9a37.jpg", fiche: "fase-1/alternatief-7/fiche.md"
       },
-
-      // Alternatief 8 — Olijfgroen Laag + Slanke Hangkast (1)
       {
-        alt: "8",
-        altName: "Alt 8 — Olijfgroen Laag + Slanke Hangkast",
-        altSub: "Variant op Alt 7 · slanke hangkast 25d×45h (H 203–248) · 2 klepdeuren · nog geen plannen",
-        altColor: "#5E6D4B",
-        type: "foto",
-        title: "Impressie 1 — Slanke hangkast 25d×45h & 111 cm open wand",
-        caption: "Zelfde lage olijfgroene waskast en doorlopend eiken plateau H 92 als Alt 7, maar met een slanke 25×45 cm hangkast (2 brede greeploze klepdeuren) strak tegen het plafond.",
-        src: "alternatief-8/impressie-1.png",
-        fiche: "alternatief-8/fiche.md"
+        fase: "1", alt: "7", altName: "Fase 1 · Alt 7 — Olijfgroen Laag + Plateau",
+        altSub: "Flow: plank doorgestroomd naar Fase 2 · Alt 2", altColor: "#7D8A68", type: "foto",
+        title: "Met open plank — Google Flow",
+        caption: "Doorgestroomd naar Fase 2 Alt 2: zwevende eiken wandplank zonder bovenkasten.",
+        src: "fase-1/alternatief-7/Utility_and_laundry_room_interior_6aaca063.jpg", fiche: "fase-1/alternatief-7/fiche.md"
+      },
+      {
+        fase: "1", alt: "8", altName: "Fase 1 · Alt 8 — Olijfgroen Laag + Slanke Hangkast",
+        altSub: "Doorgestroomd naar Fase 2 · Alt 3", altColor: "#5E6D4B", type: "foto",
+        title: "Impressie 1 — Slanke hangkast 25d×45h",
+        caption: "Doorgestroomd naar Fase 2 Alt 3: slanke 25×45 cm hangkast met 2 klepdeuren.",
+        src: "fase-1/alternatief-8/impressie-1.png", fiche: "fase-1/alternatief-8/fiche.md"
       }
     ];
 
     const params = new URLSearchParams(window.location.search);
-    const initialAlt = ["1", "2", "3", "4", "5", "6", "7", "8"].includes(params.get("alt")) ? params.get("alt") : "all";
+    const initialFase = ["1", "2", "all"].includes(params.get("fase")) ? params.get("fase") : "2";
     const initialType = ["foto", "plan"].includes(params.get("type")) ? params.get("type") : "all";
     const initialMode = ["scroll", "slide", "grid"].includes(params.get("mode")) ? params.get("mode") : "scroll";
+    const initialAlt = params.get("alt") || "all";
 
     let state = {
+      fase: initialFase,
       alt: initialAlt,
       type: initialType,
       mode: initialMode,
@@ -1267,6 +967,7 @@
     let plateObserver = null;
 
     const root = document.getElementById("album-root");
+    const altStrip = document.getElementById("alt-filter-strip");
     const globalCounter = document.getElementById("global-counter");
     const keyboardHint = document.getElementById("keyboard-hint");
 
@@ -1279,26 +980,58 @@
     const lbCaption = document.getElementById("lb-caption");
     const lbZoomBtn = document.getElementById("lb-zoom");
 
+    function itemsInFase() {
+      return ITEMS.filter((it) => state.fase === "all" || it.fase === state.fase);
+    }
+
     function computeFiltered() {
       filtered = ITEMS.filter((it) => {
-        if (state.alt !== "all" && it.alt !== state.alt) return false;
+        if (state.fase !== "all" && it.fase !== state.fase) return false;
+        if (state.alt !== "all" && (it.fase + "-" + it.alt) !== state.alt) return false;
         if (state.type !== "all" && it.type !== state.type) return false;
         return true;
       });
       if (state.activeIdx >= filtered.length) state.activeIdx = 0;
     }
 
+    function renderAltPills() {
+      const base = itemsInFase();
+      const groups = [];
+      const seen = new Map();
+      base.forEach((it) => {
+        const key = it.fase + "-" + it.alt;
+        if (!seen.has(key)) {
+          const obj = { key, fase: it.fase, alt: it.alt, color: it.altColor, count: 0 };
+          seen.set(key, obj);
+          groups.push(obj);
+        }
+        seen.get(key).count++;
+      });
+
+      let html = '<button type="button" class="pill-btn' + (state.alt === "all" ? " active" : "") + '" data-alt="all">Alle <span class="pill-count">(' + base.length + ')</span></button><span class="filter-sep" aria-hidden="true"></span>';
+      groups.forEach((g) => {
+        const label = state.fase === "all" ? ("F" + g.fase + " Alt " + g.alt) : ("Alt " + g.alt);
+        html += '<button type="button" class="pill-btn' + (state.alt === g.key ? " active" : "") + '" data-alt="' + g.key + '"><span class="dot" style="background:' + g.color + ';"></span> ' + label + ' <span class="pill-count">(' + g.count + ')</span></button>';
+      });
+      altStrip.innerHTML = html;
+
+      altStrip.querySelectorAll(".pill-btn[data-alt]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.alt = btn.dataset.alt;
+          state.activeIdx = 0;
+          render();
+          window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+      });
+    }
+
     function updateCounter(idx) {
-      if (filtered.length === 0) {
-        globalCounter.textContent = "0 / 0";
-      } else {
-        globalCounter.textContent = (idx + 1) + " / " + filtered.length;
-      }
+      globalCounter.textContent = filtered.length === 0 ? "0 / 0" : ((idx + 1) + " / " + filtered.length);
     }
 
     function syncControlsUI() {
-      document.querySelectorAll(".pill-btn[data-alt]").forEach((btn) => {
-        btn.classList.toggle("active", btn.dataset.alt === state.alt);
+      document.querySelectorAll(".seg-btn[data-fase]").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.fase === state.fase);
       });
       document.querySelectorAll(".seg-btn[data-type]").forEach((btn) => {
         btn.classList.toggle("active", btn.dataset.type === state.type);
@@ -1306,14 +1039,11 @@
       document.querySelectorAll(".seg-btn[data-mode]").forEach((btn) => {
         btn.classList.toggle("active", btn.dataset.mode === state.mode);
       });
+      renderAltPills();
     }
 
     function escapeHtml(str) {
-      return String(str)
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;");
+      return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
     }
 
     function disconnectObserver() {
@@ -1327,13 +1057,14 @@
       const wrap = document.createElement("div");
       wrap.className = "album-feed";
 
-      let lastAlt = null;
+      let lastKey = null;
       filtered.forEach((item, idx) => {
-        if (item.alt !== lastAlt) {
-          lastAlt = item.alt;
+        const key = item.fase + "-" + item.alt;
+        if (key !== lastKey) {
+          lastKey = key;
           const ch = document.createElement("div");
           ch.className = "chapter-header";
-          ch.id = "chapter-" + item.alt;
+          ch.id = "chapter-" + key;
           ch.innerHTML =
             '<div class="chapter-meta">' +
               '<span class="chapter-dot" style="background:' + item.altColor + ';"></span>' +
@@ -1347,18 +1078,18 @@
         const plate = document.createElement("article");
         plate.className = "plate " + (item.type === "plan" ? "is-plan" : "is-foto");
         plate.dataset.index = String(idx);
-        const loadingAttr = idx < 2 ? "eager" : "lazy";
         const typeLabel = item.type === "plan" ? "Plan" : "Foto";
         const badgeClass = item.type === "plan" ? "badge-plan" : "badge-foto";
 
         plate.innerHTML =
           '<button type="button" class="plate-media-btn" data-open="' + idx + '" aria-label="Open grootbeeld: ' + escapeHtml(item.title) + '">' +
-            '<img src="' + item.src + '" alt="' + escapeHtml(item.altName + " — " + item.title) + '" loading="' + loadingAttr + '" decoding="async">' +
+            '<img src="' + item.src + '" alt="' + escapeHtml(item.altName + " — " + item.title) + '" loading="' + (idx < 2 ? "eager" : "lazy") + '" decoding="async">' +
             '<span class="plate-zoom-tag">Grootbeeld &amp; zoom</span>' +
           '</button>' +
           '<div class="plate-footer">' +
             '<div class="plate-info">' +
               '<div class="plate-badges">' +
+                '<span class="badge badge-fase">Fase ' + item.fase + '</span>' +
                 '<span class="badge ' + badgeClass + '">' + typeLabel + '</span>' +
                 '<span class="badge badge-alt">Alt ' + item.alt + '</span>' +
                 '<span class="plate-num">' + (idx + 1) + ' / ' + filtered.length + '</span>' +
@@ -1375,7 +1106,6 @@
       });
 
       root.appendChild(wrap);
-
       wrap.querySelectorAll("[data-open]").forEach((el) => {
         el.addEventListener("click", () => openLightbox(Number(el.dataset.open)));
       });
@@ -1385,9 +1115,7 @@
           (entries) => {
             let best = null;
             for (const e of entries) {
-              if (e.isIntersecting) {
-                if (!best || e.intersectionRatio > best.intersectionRatio) best = e;
-              }
+              if (e.isIntersecting && (!best || e.intersectionRatio > best.intersectionRatio)) best = e;
             }
             if (best) {
               const i = Number(best.target.dataset.index);
@@ -1404,12 +1132,10 @@
     function renderSlideMode() {
       const wrap = document.createElement("div");
       wrap.className = "slide-viewer";
-
       const item = filtered[state.activeIdx];
       const stage = document.createElement("div");
       stage.className = "slide-stage " + (item.type === "plan" ? "is-plan" : "is-foto");
       stage.id = "slide-stage";
-
       const typeLabel = item.type === "plan" ? "Plan" : "Foto";
       const badgeClass = item.type === "plan" ? "badge-plan" : "badge-foto";
 
@@ -1422,6 +1148,7 @@
         '<div class="plate-footer">' +
           '<div class="plate-info">' +
             '<div class="plate-badges">' +
+              '<span class="badge badge-fase" id="slide-fase">Fase ' + item.fase + '</span>' +
               '<span class="badge ' + badgeClass + '" id="slide-badge">' + typeLabel + '</span>' +
               '<span class="badge badge-alt" id="slide-alt">' + escapeHtml(item.altName) + '</span>' +
               '<span class="plate-num" id="slide-num">' + (state.activeIdx + 1) + ' / ' + filtered.length + '</span>' +
@@ -1437,17 +1164,13 @@
 
       const strip = document.createElement("div");
       strip.className = "filmstrip";
-      strip.id = "filmstrip";
-
       filtered.forEach((it, idx) => {
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "strip-thumb " + (it.type === "plan" ? "is-plan" : "is-foto") + (idx === state.activeIdx ? " active" : "");
         btn.dataset.index = String(idx);
-        const shortLabel = "A" + it.alt + " · " + (it.type === "plan" ? it.title.replace("Vooraanzicht ", "").replace(" (1 cm = 2 px)", "") : it.title.split(" — ")[0]);
-        btn.innerHTML =
-          '<img src="' + it.src + '" alt="' + escapeHtml(it.title) + '" loading="lazy" decoding="async">' +
-          '<span class="strip-label">' + escapeHtml(shortLabel) + '</span>';
+        const shortLabel = "F" + it.fase + " A" + it.alt + " · " + (it.type === "plan" ? it.title.replace("Vooraanzicht ", "").replace(" (1 cm = 2 px)", "") : it.title.split(" — ")[0]);
+        btn.innerHTML = '<img src="' + it.src + '" alt="' + escapeHtml(it.title) + '" loading="lazy" decoding="async"><span class="strip-label">' + escapeHtml(shortLabel) + '</span>';
         btn.addEventListener("click", () => setSlide(idx));
         strip.appendChild(btn);
       });
@@ -1456,17 +1179,10 @@
       wrap.appendChild(strip);
       root.appendChild(wrap);
 
-      document.getElementById("slide-prev").addEventListener("click", (e) => {
-        e.stopPropagation();
-        stepSlide(-1);
-      });
-      document.getElementById("slide-next").addEventListener("click", (e) => {
-        e.stopPropagation();
-        stepSlide(1);
-      });
+      document.getElementById("slide-prev").addEventListener("click", (e) => { e.stopPropagation(); stepSlide(-1); });
+      document.getElementById("slide-next").addEventListener("click", (e) => { e.stopPropagation(); stepSlide(1); });
       document.getElementById("slide-media-wrap").addEventListener("click", () => openLightbox(state.activeIdx));
       document.getElementById("slide-open-lb").addEventListener("click", () => openLightbox(state.activeIdx));
-
       attachSwipe(document.getElementById("slide-media-wrap"), (dir) => stepSlide(dir));
       scrollActiveThumbIntoView();
     }
@@ -1477,13 +1193,11 @@
       const item = filtered[state.activeIdx];
       const stage = document.getElementById("slide-stage");
       if (!stage) return;
-
       stage.classList.toggle("is-plan", item.type === "plan");
       stage.classList.toggle("is-foto", item.type !== "plan");
-      const img = document.getElementById("slide-img");
-      img.src = item.src;
-      img.alt = item.altName + " — " + item.title;
-
+      document.getElementById("slide-img").src = item.src;
+      document.getElementById("slide-img").alt = item.altName + " — " + item.title;
+      document.getElementById("slide-fase").textContent = "Fase " + item.fase;
       const badge = document.getElementById("slide-badge");
       badge.textContent = item.type === "plan" ? "Plan" : "Foto";
       badge.className = "badge " + (item.type === "plan" ? "badge-plan" : "badge-foto");
@@ -1492,17 +1206,12 @@
       document.getElementById("slide-title").textContent = item.title;
       document.getElementById("slide-caption").textContent = item.caption;
       document.getElementById("slide-fiche").href = item.fiche;
-
       updateCounter(state.activeIdx);
-      document.querySelectorAll(".strip-thumb").forEach((b) => {
-        b.classList.toggle("active", Number(b.dataset.index) === state.activeIdx);
-      });
+      document.querySelectorAll(".strip-thumb").forEach((b) => b.classList.toggle("active", Number(b.dataset.index) === state.activeIdx));
       scrollActiveThumbIntoView();
     }
 
-    function stepSlide(delta) {
-      setSlide(state.activeIdx + delta);
-    }
+    function stepSlide(delta) { setSlide(state.activeIdx + delta); }
 
     function scrollActiveThumbIntoView() {
       const active = document.querySelector(".strip-thumb.active");
@@ -1512,7 +1221,6 @@
     function renderGridMode() {
       const grid = document.createElement("div");
       grid.className = "raster-grid";
-
       filtered.forEach((item, idx) => {
         const card = document.createElement("button");
         card.type = "button";
@@ -1520,21 +1228,15 @@
         const typeLabel = item.type === "plan" ? "Plan" : "Foto";
         const badgeClass = item.type === "plan" ? "badge-plan" : "badge-foto";
         card.innerHTML =
-          '<div class="grid-media">' +
-            '<img src="' + item.src + '" alt="' + escapeHtml(item.altName + " — " + item.title) + '" loading="' + (idx < 6 ? "eager" : "lazy") + '" decoding="async">' +
-          '</div>' +
+          '<div class="grid-media"><img src="' + item.src + '" alt="' + escapeHtml(item.altName + " — " + item.title) + '" loading="' + (idx < 6 ? "eager" : "lazy") + '" decoding="async"></div>' +
           '<div class="grid-body">' +
-            '<div class="plate-badges">' +
-              '<span class="badge ' + badgeClass + '">' + typeLabel + '</span>' +
-              '<span class="badge badge-alt">Alt ' + item.alt + '</span>' +
-            '</div>' +
+            '<div class="plate-badges"><span class="badge badge-fase">Fase ' + item.fase + '</span><span class="badge ' + badgeClass + '">' + typeLabel + '</span><span class="badge badge-alt">Alt ' + item.alt + '</span></div>' +
             '<h3 class="grid-title">' + escapeHtml(item.title) + '</h3>' +
             '<p class="grid-cap">' + escapeHtml(item.caption) + '</p>' +
           '</div>';
         card.addEventListener("click", () => openLightbox(idx));
         grid.appendChild(card);
       });
-
       root.appendChild(grid);
     }
 
@@ -1544,19 +1246,16 @@
       syncControlsUI();
       root.innerHTML = "";
       updateCounter(state.activeIdx);
-
       keyboardHint.innerHTML =
         state.mode === "scroll"
           ? 'Scroll vrij door alle bladzijden of blader met <kbd>&uarr;</kbd> <kbd>&darr;</kbd> / <kbd>&larr;</kbd> <kbd>&rarr;</kbd> &middot; klik voor grootbeeld &amp; zoom'
           : state.mode === "slide"
           ? 'Blader met <kbd>&larr;</kbd> <kbd>&rarr;</kbd>, <kbd>Home</kbd> / <kbd>End</kbd> of swipe over de afbeelding &middot; klik voor grootbeeld &amp; zoom'
-          : 'Klik op een tegel voor grootbeeld &amp; zoom (100% / 175%) &middot; filter bovenaan op alternatief of foto/plan';
-
+          : 'Klik op een tegel voor grootbeeld &amp; zoom (100% / 175%) &middot; filter bovenaan op fase, alternatief of foto/plan';
       if (filtered.length === 0) {
-        root.innerHTML = '<div class="empty-state"><strong>Geen beelden gevonden voor deze filtercombinatie.</strong><br>Kies een ander alternatief of zet het typefilter terug op <em>Alles</em>.</div>';
+        root.innerHTML = '<div class="empty-state"><strong>Geen beelden gevonden voor deze filtercombinatie.</strong><br>Kies een andere fase of zet het typefilter terug op <em>Alles</em>.</div>';
         return;
       }
-
       if (state.mode === "scroll") renderScrollMode();
       else if (state.mode === "slide") renderSlideMode();
       else renderGridMode();
@@ -1571,7 +1270,6 @@
       if (plate) plate.scrollIntoView({ behavior: "smooth", block: "start" });
     }
 
-    // Lightbox
     function openLightbox(idx) {
       if (filtered.length === 0) return;
       state.lbOpen = true;
@@ -1595,7 +1293,7 @@
       lbImg.src = item.src;
       lbImg.alt = item.altName + " — " + item.title;
       lbCounter.textContent = (state.lbIdx + 1) + " / " + filtered.length;
-      lbBadge.textContent = item.type === "plan" ? "Plan · Alt " + item.alt : "Foto · Alt " + item.alt;
+      lbBadge.textContent = "Fase " + item.fase + " · " + (item.type === "plan" ? "Plan" : "Foto") + " · Alt " + item.alt;
       lbBadge.className = "badge " + (item.type === "plan" ? "badge-plan" : "badge-foto");
       lbTitle.textContent = item.altName + " — " + item.title;
       lbCaption.textContent = item.caption;
@@ -1622,8 +1320,7 @@
     }
 
     function attachSwipe(el, onSwipe) {
-      let startX = 0;
-      let startY = 0;
+      let startX = 0, startY = 0;
       el.addEventListener("touchstart", (e) => {
         if (e.touches.length !== 1) return;
         startX = e.touches[0].clientX;
@@ -1634,16 +1331,14 @@
         const t = e.changedTouches[0];
         const dx = t.clientX - startX;
         const dy = t.clientY - startY;
-        if (Math.abs(dx) > 52 && Math.abs(dx) > Math.abs(dy) * 1.4) {
-          onSwipe(dx < 0 ? 1 : -1);
-        }
+        if (Math.abs(dx) > 52 && Math.abs(dx) > Math.abs(dy) * 1.4) onSwipe(dx < 0 ? 1 : -1);
       }, { passive: true });
     }
 
-    // Bind controls
-    document.querySelectorAll(".pill-btn[data-alt]").forEach((btn) => {
+    document.querySelectorAll(".seg-btn[data-fase]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        state.alt = btn.dataset.alt;
+        state.fase = btn.dataset.fase;
+        state.alt = "all";
         state.activeIdx = 0;
         render();
         window.scrollTo({ top: 0, behavior: "smooth" });
@@ -1671,13 +1366,8 @@
     document.getElementById("lb-zoom").addEventListener("click", toggleZoom);
     document.getElementById("lb-prev").addEventListener("click", () => stepLightbox(-1));
     document.getElementById("lb-next").addEventListener("click", () => stepLightbox(1));
-    lbImg.addEventListener("click", (e) => {
-      e.stopPropagation();
-      toggleZoom();
-    });
-    lbStage.addEventListener("click", (e) => {
-      if (e.target === lbStage && !state.lbZoomed) closeLightbox();
-    });
+    lbImg.addEventListener("click", (e) => { e.stopPropagation(); toggleZoom(); });
+    lbStage.addEventListener("click", (e) => { if (e.target === lbStage && !state.lbZoomed) closeLightbox(); });
     attachSwipe(lbStage, (dir) => stepLightbox(dir));
 
     document.addEventListener("keydown", (e) => {
@@ -1688,28 +1378,17 @@
         else if (e.key === "z" || e.key === "Z" || e.key === "+") toggleZoom();
         return;
       }
-
       if (e.target && ["INPUT", "TEXTAREA", "SELECT"].includes(e.target.tagName)) return;
-
       if (state.mode === "slide") {
         if (e.key === "ArrowLeft") stepSlide(-1);
         else if (e.key === "ArrowRight") stepSlide(1);
         else if (e.key === "Home") { e.preventDefault(); setSlide(0); }
         else if (e.key === "End") { e.preventDefault(); setSlide(filtered.length - 1); }
       } else if (state.mode === "scroll") {
-        if (e.key === "ArrowRight" || e.key === "ArrowDown") {
-          e.preventDefault();
-          scrollToPlate(state.activeIdx + 1);
-        } else if (e.key === "ArrowLeft" || e.key === "ArrowUp") {
-          e.preventDefault();
-          scrollToPlate(state.activeIdx - 1);
-        } else if (e.key === "Home") {
-          e.preventDefault();
-          scrollToPlate(0);
-        } else if (e.key === "End") {
-          e.preventDefault();
-          scrollToPlate(filtered.length - 1);
-        }
+        if (e.key === "ArrowRight" || e.key === "ArrowDown") { e.preventDefault(); scrollToPlate(state.activeIdx + 1); }
+        else if (e.key === "ArrowLeft" || e.key === "ArrowUp") { e.preventDefault(); scrollToPlate(state.activeIdx - 1); }
+        else if (e.key === "Home") { e.preventDefault(); scrollToPlate(0); }
+        else if (e.key === "End") { e.preventDefault(); scrollToPlate(filtered.length - 1); }
       }
     });
 

@@ -1,0 +1,1663 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kleurenkeuze — Maatkasten Online (24 kleuren &amp; decors)</title>
+  <style>
+    :root {
+      --bg: #F6F1E9;
+      --bg-soft: #EFE8DC;
+      --card: #FFFFFF;
+      --ink: #2F2923;
+      --ink-muted: #6A5F53;
+      --border: #E2D8C8;
+      --accent-sage: #7D8A68;
+      --accent-walnut: #7A5438;
+      --accent-oak: #BC8F5F;
+      --accent-mist: #B8C4CC;
+      --accent-terra: #B96B4B;
+      --shadow: 0 10px 30px rgba(47, 41, 35, 0.08);
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent-walnut); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    button { font: inherit; color: inherit; }
+
+    .container {
+      max-width: 1460px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Shared top navigation bar */
+    .phase-nav {
+      background: rgba(246, 241, 233, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 200;
+    }
+
+    .phase-nav-inner {
+      max-width: 1460px;
+      margin: 0 auto;
+      padding: 10px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .nav-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-size: 12.5px;
+      font-weight: 600;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .nav-tab:hover {
+      background: var(--bg-soft);
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+
+    .nav-tab.active {
+      background: #2F2923;
+      border-color: #2F2923;
+      color: #FBF8F3;
+    }
+
+    header {
+      background: linear-gradient(135deg, #EFE6DA 0%, #FBF8F3 55%, #E7EDF0 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 36px 0 28px;
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent-terra);
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(27px, 3.6vw, 40px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0;
+      max-width: 880px;
+      font-size: 15px;
+      color: var(--ink-muted);
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .pill:hover {
+      text-decoration: none;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(47, 41, 35, 0.08);
+    }
+
+    .pill-accent {
+      background: #2F2923;
+      border-color: #2F2923;
+      color: #FBF8F3;
+    }
+
+    .pill-accent:hover {
+      background: #463C33;
+      border-color: #463C33;
+      color: #FFFFFF;
+    }
+
+    main { padding: 32px 0 60px; }
+
+    .section-head {
+      margin: 0 0 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .section-head h2 {
+      margin: 0;
+      font-size: 22px;
+      letter-spacing: -0.015em;
+    }
+
+    .section-head p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+
+    /* Section 1: Match cards */
+    .matches-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+      margin-bottom: 22px;
+    }
+
+    @media (max-width: 980px) {
+      .matches-grid { grid-template-columns: 1fr; }
+    }
+
+    .match-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+      scroll-margin-top: 84px;
+    }
+
+    .match-top {
+      padding: 18px 20px 14px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .match-badge {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 6px;
+    }
+
+    .badge-blue { background: #E4ECF1; color: #334A59; }
+    .badge-olive { background: #E3E9D9; color: #394626; }
+
+    .match-top h3 {
+      margin: 0 0 3px;
+      font-size: 19px;
+    }
+
+    .match-top p {
+      margin: 0;
+      font-size: 12.8px;
+      color: var(--ink-muted);
+    }
+
+    .match-previews {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 8px;
+      padding: 14px 20px;
+      background: #FBF8F3;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .preview-link {
+      display: block;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      background: #EFE8DC;
+      position: relative;
+      aspect-ratio: 3 / 2;
+    }
+
+    .preview-link img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .preview-tag {
+      position: absolute;
+      left: 6px;
+      bottom: 6px;
+      background: rgba(32, 26, 20, 0.78);
+      color: #FFFBF5;
+      font-size: 10px;
+      font-weight: 600;
+      padding: 2px 7px;
+      border-radius: 999px;
+    }
+
+    .match-body {
+      padding: 16px 20px 20px;
+    }
+
+    .match-group-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      margin: 12px 0 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .match-group-label:first-child { margin-top: 0; }
+
+    .target-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      font-size: 10.5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      color: var(--ink);
+      text-transform: none;
+      letter-spacing: 0;
+    }
+
+    .target-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      border: 1px solid rgba(0, 0, 0, 0.16);
+      display: inline-block;
+    }
+
+    /* Spectrum bar showing #7D8A68 between Natural Sage & Green Shadow */
+    .spectrum-wrap {
+      background: #FCF9F5;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      margin-bottom: 12px;
+    }
+
+    .spectrum-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .spectrum-bar {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid rgba(0, 0, 0, 0.14);
+      height: 56px;
+    }
+
+    .spec-stop {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 10.5px;
+      font-weight: 700;
+      text-align: center;
+      line-height: 1.2;
+      padding: 4px;
+    }
+
+    .spec-stop span {
+      font-size: 9.5px;
+      font-weight: 500;
+      opacity: 0.9;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    .match-rows {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .match-row {
+      display: grid;
+      grid-template-columns: 44px 1fr auto;
+      gap: 11px;
+      align-items: center;
+      padding: 8px 10px;
+      background: #FCF9F5;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+    }
+
+    .match-swatch-img {
+      width: 44px;
+      height: 44px;
+      border-radius: 8px;
+      object-fit: cover;
+      border: 1px solid rgba(0, 0, 0, 0.15);
+      display: block;
+    }
+
+    .match-row-title {
+      font-size: 13px;
+      font-weight: 700;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .rank-tag {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: #2F2923;
+      color: #FBF8F3;
+    }
+
+    .rank-tag.alt { background: #E3E9D9; color: #394626; }
+    .rank-tag.mdf { background: #F0E6DC; color: #5E432D; }
+
+    .match-row-desc {
+      font-size: 11.8px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .sample-tip {
+      background: #FCF6EC;
+      border: 1px solid #E8D5B7;
+      border-left: 4px solid var(--accent-oak);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-bottom: 34px;
+      font-size: 13.4px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .sample-tip-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    /* Section 2: Interactive Combinator */
+    .combo-section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 22px 24px 24px;
+      margin-bottom: 38px;
+    }
+
+    .combo-layout {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 24px;
+      align-items: center;
+    }
+
+    @media (max-width: 920px) {
+      .combo-layout { grid-template-columns: 1fr; }
+    }
+
+    .room-preview {
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      overflow: hidden;
+      background: #E6DCCB;
+      position: relative;
+      aspect-ratio: 16 / 10;
+      padding: 0;
+    }
+
+    .rp-ceiling {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 8%;
+      background: #F5F1E8;
+      border-bottom: 1px solid #D8D0C4;
+    }
+
+    .rp-floor {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 11%;
+      background: repeating-linear-gradient(90deg, #CFC6B8 0px, #CFC6B8 119px, #B4AA9B 119px, #B4AA9B 120px);
+      border-top: 1px solid #B3A593;
+    }
+
+    .rp-tall-group {
+      position: absolute;
+      top: 8%;
+      bottom: 11%;
+      left: 5%;
+      width: 34%;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 2px;
+      background: rgba(0, 0, 0, 0.25);
+      border: 1px solid rgba(0, 0, 0, 0.22);
+      box-shadow: 4px 4px 14px rgba(0, 0, 0, 0.12);
+    }
+
+    .rp-tall-door {
+      background-size: cover;
+      background-position: center;
+      position: relative;
+    }
+
+    .rp-tall-door::after {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 5%;
+      background: rgba(0, 0, 0, 0.22);
+    }
+
+    .rp-slim-upper {
+      position: absolute;
+      top: 8%;
+      left: 54%;
+      width: 39%;
+      height: 18%;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2px;
+      background: rgba(0, 0, 0, 0.25);
+      border: 1px solid rgba(0, 0, 0, 0.2);
+      box-shadow: 0 8px 14px rgba(0, 0, 0, 0.14);
+    }
+
+    .rp-slim-door {
+      background-size: cover;
+      background-position: center;
+    }
+
+    .rp-shelf-1, .rp-shelf-2 {
+      position: absolute;
+      left: 40.5%;
+      width: 12%;
+      height: 2.6%;
+      background-size: cover;
+      background-position: center;
+      border-radius: 2px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.18);
+    }
+
+    .rp-shelf-1 { top: 28%; }
+    .rp-shelf-2 { top: 41%; }
+
+    .rp-rail {
+      position: absolute;
+      top: 46%;
+      left: 41.5%;
+      width: 10%;
+      height: 1%;
+      background: #9C7A4E;
+      border-radius: 2px;
+    }
+
+    .rp-towel {
+      position: absolute;
+      top: 46.5%;
+      left: 44.5%;
+      width: 4%;
+      height: 9%;
+      background: linear-gradient(to bottom, #E6DCCB 0%, #E6DCCB 76%, #C47A5A 76%, #C47A5A 84%, #E6DCCB 84%);
+      border: 1px solid rgba(0, 0, 0, 0.12);
+      border-radius: 2px;
+    }
+
+    .rp-lower {
+      position: absolute;
+      bottom: 11%;
+      left: 39%;
+      width: 54%;
+      height: 28%;
+      background-size: cover;
+      background-position: center;
+      border: 1px solid rgba(0, 0, 0, 0.22);
+      display: flex;
+      align-items: flex-end;
+      justify-content: flex-end;
+      padding: 0 4% 0 0;
+      gap: 4%;
+    }
+
+    .rp-plateau {
+      position: absolute;
+      bottom: 39%;
+      left: 39%;
+      width: 54%;
+      height: 2.8%;
+      background-size: cover;
+      background-position: center;
+      border: 1px solid rgba(0, 0, 0, 0.22);
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.12);
+    }
+
+    .rp-machine {
+      width: 31%;
+      height: 92%;
+      background: #F6F4F0;
+      border: 1px solid #9A9E93;
+      border-bottom: none;
+      border-radius: 3px 3px 0 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding-top: 8%;
+    }
+
+    .rp-machine-panel {
+      width: 80%;
+      height: 12%;
+      background: #DDD8CF;
+      border-radius: 2px;
+      margin-bottom: 14%;
+    }
+
+    .rp-machine-drum {
+      width: 56%;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #6B727A, #252A2E);
+      border: 4px solid #4E4944;
+    }
+
+    .rp-label-tag {
+      position: absolute;
+      top: 11%;
+      right: 3%;
+      background: rgba(47, 41, 35, 0.78);
+      color: #FBF8F3;
+      font-size: 10px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+
+    .combo-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .selected-pair {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+    }
+
+    .selected-box {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: #FCF9F5;
+    }
+
+    .selected-thumb {
+      width: 48px;
+      height: 48px;
+      border-radius: 9px;
+      object-fit: cover;
+      border: 1px solid rgba(0, 0, 0, 0.16);
+      flex-shrink: 0;
+    }
+
+    .selected-role {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+    }
+
+    .selected-name {
+      font-size: 13.5px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .selected-meta {
+      font-size: 10.5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      color: var(--ink-muted);
+    }
+
+    .preset-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .preset-btn {
+      padding: 6px 11px;
+      border-radius: 999px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      font-size: 11.8px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .preset-btn:hover { background: #E4DAC8; border-color: #C7B6A0; }
+
+    .combo-note {
+      margin: 0;
+      font-size: 12.2px;
+      color: var(--ink-muted);
+    }
+
+    /* Section 3: Full 24 catalog */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 14px 0 20px;
+    }
+
+    .filter-btn {
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .filter-btn:hover { background: var(--bg-soft); }
+
+    .filter-btn.active {
+      background: #2F2923;
+      border-color: #2F2923;
+      color: #FBF8F3;
+    }
+
+    .catalog-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+      gap: 16px;
+    }
+
+    .color-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(47, 41, 35, 0.06);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .color-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 26px rgba(47, 41, 35, 0.1);
+    }
+
+    .color-card.is-hidden { display: none; }
+
+    .color-swatch-wrap {
+      position: relative;
+      height: 124px;
+      background: #EFE8DC;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .color-swatch-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .card-badges {
+      position: absolute;
+      top: 8px;
+      left: 8px;
+      right: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+      pointer-events: none;
+    }
+
+    .chip {
+      font-size: 9.8px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--ink);
+      border: 1px solid rgba(0, 0, 0, 0.1);
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+    }
+
+    .chip-match-1 { background: #2D4F68; color: #FFFFFF; border-color: #2D4F68; }
+    .chip-match-23 { background: #3E5230; color: #FFFFFF; border-color: #3E5230; }
+    .chip-match-f1 { background: #F0E6DC; color: #5E432D; border-color: #D7C2A8; }
+    .chip-new { background: #B96B4B; color: #FFFFFF; border-color: #B96B4B; }
+    .chip-deal { background: #2F2923; color: #FBF8F3; border-color: #2F2923; }
+
+    .color-card-body {
+      padding: 13px 14px 14px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+      gap: 6px;
+    }
+
+    .color-title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+    }
+
+    .color-name {
+      margin: 0;
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .color-cat {
+      font-size: 10.5px;
+      color: var(--ink-muted);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+
+    .color-finish {
+      margin: 0;
+      font-size: 12px;
+      color: #4F453B;
+    }
+
+    .color-codes {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 10.8px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    .code-btn {
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      color: var(--ink);
+    }
+
+    .code-btn:hover { background: var(--bg-soft); }
+
+    .color-specs {
+      font-size: 11.2px;
+      color: var(--ink-muted);
+    }
+
+    .color-match-note {
+      font-size: 11.3px;
+      background: #F4F7F0;
+      border: 1px solid #D5E0CA;
+      color: #344428;
+      padding: 6px 8px;
+      border-radius: 8px;
+      line-height: 1.35;
+    }
+
+    .color-match-note.blue {
+      background: #EEF3F6;
+      border-color: #CEDAE2;
+      color: #2C3E4A;
+    }
+
+    .color-match-note.warm {
+      background: #FBF4EB;
+      border-color: #E7D6BE;
+      color: #5C432B;
+    }
+
+    .card-actions {
+      margin-top: auto;
+      padding-top: 8px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+    }
+
+    .btn-mini {
+      padding: 5px 8px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--bg-soft);
+      font-size: 11.2px;
+      font-weight: 600;
+      cursor: pointer;
+      text-align: center;
+      transition: background 0.15s ease;
+    }
+
+    .btn-mini:hover { background: #E4DAC8; text-decoration: none; }
+
+    .btn-mini.active-cab,
+    .btn-mini.active-wood {
+      background: #2F2923;
+      border-color: #2F2923;
+      color: #FBF8F3;
+    }
+
+    .btn-sample {
+      grid-column: 1 / -1;
+      background: #FFFFFF;
+      color: var(--accent-walnut);
+      border-color: #D7C2A8;
+    }
+
+    .btn-sample:hover { background: #FCF6EC; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 20px 0 34px;
+      font-size: 12.2px;
+      color: var(--ink-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: #2F2923;
+      color: #FBF8F3;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 1200;
+    }
+
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+
+  <nav class="phase-nav" aria-label="Hoofdnavigatie">
+    <div class="phase-nav-inner">
+      <div class="brand">Berging &amp; Wasplaats 2027</div>
+      <div class="nav-tabs">
+        <a class="nav-tab" href="index.html">Fase 2 &middot; Selectie (3)</a>
+        <a class="nav-tab" href="fase-1.html">Fase 1 &middot; Brainstorming (8)</a>
+        <a class="nav-tab active" href="kleuren.html">Kleurenkeuze &middot; Maatkasten Online (24)</a>
+        <a class="nav-tab" href="album.html">Foto- &amp; planalbum (24)</a>
+      </div>
+    </div>
+  </nav>
+
+  <header>
+    <div class="container">
+      <div class="eyebrow">Maatkasten Online &middot; Kleuren &amp; Decors</div>
+      <h1>Kleurenkeuzepagina: alle 24 decors van Maatkasten Online</h1>
+      <p class="subtitle">
+        Overzicht van alle <strong>24 officiële meubelpanelen</strong> (13 effen uni-kleuren met NCS-code, 9 houtdecors,
+        1 textiellook &amp; overschilderbaar MDF) van <a href="https://www.maatkastenonline.be/nl/onze-kasten/kleuren" target="_blank" rel="noopener"><strong>maatkastenonline.be</strong></a> —
+        inclusief directe vergelijking met de kleuren uit onze <strong>Fase 2-impressies</strong> en een live combinatietester.
+      </p>
+      <div class="header-actions">
+        <a class="pill pill-accent" href="https://www.maatkastenonline.be/nl/gratis-kleurstalen" target="_blank" rel="noopener">3 gratis kleurstalen aanvragen &nearr;</a>
+        <a class="pill" href="https://www.maatkastenonline.be/nl/product/stalenpakket-handgrepen-en-kleuren-p91" target="_blank" rel="noopener">Volledig stalenpakket (23+ kleuren &amp; grepen) &nearr;</a>
+        <a class="pill" href="#matches">Dichtstbijzijnde matches &darr;</a>
+        <a class="pill" href="#combinator">Combinatietester &darr;</a>
+        <a class="pill" href="#catalogus">Alle 24 kleuren &darr;</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- SECTIE 1: DICHTSTBIJZIJNDE MATCHES -->
+    <section id="matches">
+      <div class="section-head">
+        <h2>1. Dichtstbijzijnde matches bij onze Fase 2-impressies</h2>
+        <p>Eerlijke vergelijking tussen de AI-impressiekleuren en het echte Unilin-panelengamma van Maatkasten Online.</p>
+      </div>
+
+      <div class="matches-grid">
+
+        <!-- KAART A: FASE 2 ALT 1 (MISTBLAUW + ESSEN) -->
+        <article class="match-card" id="match-alt-1">
+          <div class="match-top">
+            <div>
+              <span class="match-badge badge-blue">Fase 2 &middot; Alternatief 1</span>
+              <h3>Mistblauw &amp; Licht Essen</h3>
+              <p>Afkomstig uit Fase 1 Alt 3 (impressie 1) &mdash; behouden voor de kleurcombinatie.</p>
+            </div>
+            <a class="pill" href="index.html#alternatief-1" style="padding:5px 11px;font-size:12px;">Bekijk Alt 1 &rarr;</a>
+          </div>
+
+          <div class="match-previews">
+            <a class="preview-link" href="fase-2/alternatief-1/impressie-1.png" target="_blank" rel="noopener">
+              <img src="fase-2/alternatief-1/impressie-1.png" alt="Fase 2 Alt 1 — Mistblauw & Essen">
+              <span class="preview-tag">Fase 2 Alt 1</span>
+            </a>
+          </div>
+
+          <div class="match-body">
+            <div class="match-group-label">
+              Kastkleur impressie
+              <span class="target-chip"><span class="target-dot" style="background:#B8C4CC;"></span> #B8C4CC</span>
+            </div>
+            <div class="match-rows">
+              <div class="match-row">
+                <img class="match-swatch-img" src="kleuren/stalen/silver-blue.jpg" alt="Silver Blue">
+                <div>
+                  <div class="match-row-title">Silver Blue <span class="rank-tag">#1 Beste match</span></div>
+                  <div class="match-row-desc">NCS S4010-R90B (~#8592A3) &middot; enige blauwgrijze unikleur, iets dieper/sprekender dan de pastel-render.</div>
+                </div>
+                <button type="button" class="btn-mini" data-pick-cab="Silver Blue">Test</button>
+              </div>
+              <div class="match-row">
+                <img class="match-swatch-img" src="kleuren/stalen/industrial-green.jpg" alt="Industrial Green">
+                <div>
+                  <div class="match-row-title">Industrial Green <span class="rank-tag alt">#2 Alternatief</span></div>
+                  <div class="match-row-desc">NCS S3010-G10Y (~#909A8F) &middot; iets lichter koel grijs-groenblauw, heel zacht bij daglicht.</div>
+                </div>
+                <button type="button" class="btn-mini" data-pick-cab="Industrial Green">Test</button>
+              </div>
+              <div class="match-row">
+                <img class="match-swatch-img" src="kleuren/stalen/mdf.jpg" alt="MDF">
+                <div>
+                  <div class="match-row-title">MDF (zelf te schilderen) <span class="rank-tag mdf">Exacte tint</span></div>
+                  <div class="match-row-desc">Witte lakdraagfolie &mdash; als je exact pastelblauw <code>#B8C4CC</code> wil laten lakken/schilderen.</div>
+                </div>
+                <button type="button" class="btn-mini" data-pick-cab="MDF (zelf te schilderen)">Test</button>
+              </div>
+            </div>
+
+            <div class="match-group-label">
+              Houtkleur impressie
+              <span class="target-chip"><span class="target-dot" style="background:#D4B895;"></span> #D4B895</span>
+            </div>
+            <div class="match-rows">
+              <div class="match-row">
+                <img class="match-swatch-img" src="kleuren/stalen/atlas-oak.jpg" alt="Atlas Oak">
+                <div>
+                  <div class="match-row-title">Atlas Oak <span class="rank-tag">#1 Beste match</span></div>
+                  <div class="match-row-desc">~#CBAF91 &middot; lichte, rustige naturel eik die het dichtst bij het lichte essen uit de impressie komt.</div>
+                </div>
+                <button type="button" class="btn-mini" data-pick-wood="Atlas Oak">Test</button>
+              </div>
+              <div class="match-row">
+                <img class="match-swatch-img" src="kleuren/stalen/essential-oak-naturel.jpg" alt="Essential Oak Naturel">
+                <div>
+                  <div class="match-row-title">Essential Oak Naturel <span class="rank-tag alt">#2 Alternatief</span></div>
+                  <div class="match-row-desc">~#C5A27A &middot; iets warmer met voelbare houtnerfstructuur.</div>
+                </div>
+                <button type="button" class="btn-mini" data-pick-wood="Essential Oak Naturel">Test</button>
+              </div>
+              <div class="match-row">
+                <img class="match-swatch-img" src="kleuren/stalen/valley-ash-sand.jpg" alt="Sand">
+                <div>
+                  <div class="match-row-title">Sand <span class="rank-tag alt">#3 Alternatief</span></div>
+                  <div class="match-row-desc">~#B4A587 &middot; licht essen met voelbare nerf &amp; vlammenpatroon, iets koeler.</div>
+                </div>
+                <button type="button" class="btn-mini" data-pick-wood="Sand">Test</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- KAART B: FASE 2 ALT 2 & 3 (OLIJFGROEN + WARM EIK) -->
+        <article class="match-card" id="match-alt-23">
+          <div class="match-top">
+            <div>
+              <span class="match-badge badge-olive">Fase 2 &middot; Alternatief 2 &amp; 3</span>
+              <h3>Olijfgroen &amp; Warm Eik</h3>
+              <p>Afkomstig uit Fase 1 Alt 7 (Flow: plank) &amp; Alt 8 (slanke bovenkast).</p>
+            </div>
+            <a class="pill" href="index.html#alternatief-3" style="padding:5px 11px;font-size:12px;">Bekijk Alt 2 &amp; 3 &rarr;</a>
+          </div>
+
+          <div class="match-previews">
+            <a class="preview-link" href="fase-2/alternatief-2/impressie-1.jpg" target="_blank" rel="noopener">
+              <img src="fase-2/alternatief-2/impressie-1.jpg" alt="Fase 2 Alt 2 — Zwevende plank">
+              <span class="preview-tag">Fase 2 Alt 2</span>
+            </a>
+            <a class="preview-link" href="fase-2/alternatief-3/impressie-1.png" target="_blank" rel="noopener">
+              <img src="fase-2/alternatief-3/impressie-1.png" alt="Fase 2 Alt 3 — Slanke bovenkast">
+              <span class="preview-tag">Fase 2 Alt 3</span>
+            </a>
+          </div>
+
+          <div class="match-body">
+            <div class="spectrum-wrap">
+              <div class="spectrum-title">Waar valt ons olijfgroen (#7D8A68) binnen het Maatkasten Online gamma?</div>
+              <div class="spectrum-bar">
+                <div class="spec-stop" style="background:#ABA895;color:#23221C;">
+                  Natural Sage
+                  <span>S3005-G80Y (lichter)</span>
+                </div>
+                <div class="spec-stop" style="background:#7D8A68;color:#FFFFFF;border-left:2px dashed #FFFFFF;border-right:2px dashed #FFFFFF;">
+                  Impressie-doel
+                  <span>#7D8A68 (midden)</span>
+                </div>
+                <div class="spec-stop" style="background:#51503E;color:#FBF8F3;">
+                  Green Shadow
+                  <span>S 6010-G70Y (dieper)</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="match-group-label">
+              Kastkleur impressie
+              <span class="target-chip"><span class="target-dot" style="background:#7D8A68;"></span> #7D8A68</span>
+            </div>
+            <div class="match-rows">
+              <div class="match-row">
+                <img class="match-swatch-img" src="kleuren/stalen/natural-sage.jpg" alt="Natural Sage">
+                <div>
+                  <div class="match-row-title">Natural Sage <span class="rank-tag">#1 Lichtere match</span></div>
+                  <div class="match-row-desc">NCS S3005-G80Y (~#ABA895, <em>Nieuw</em>) &middot; zelfde warme salie/olijf-ondertoon, maar zachter &amp; lichter.</div>
+                </div>
+                <button type="button" class="btn-mini" data-pick-cab="Natural Sage">Test</button>
+              </div>
+              <div class="match-row">
+                <img class="match-swatch-img" src="kleuren/stalen/green-shadow.jpg" alt="Green Shadow">
+                <div>
+                  <div class="match-row-title">Green Shadow <span class="rank-tag alt">#1 Diepere match</span></div>
+                  <div class="match-row-desc">NCS S 6010-G70Y (~#51503E) &middot; zelfde warme olijffamilie (G70Y), maar dieper &amp; donkerder.</div>
+                </div>
+                <button type="button" class="btn-mini" data-pick-cab="Green Shadow">Test</button>
+              </div>
+              <div class="match-row">
+                <img class="match-swatch-img" src="kleuren/stalen/industrial-green.jpg" alt="Industrial Green">
+                <div>
+                  <div class="match-row-title">Industrial Green <span class="rank-tag alt">#2 Koeler midden</span></div>
+                  <div class="match-row-desc">NCS S3010-G10Y (~#909A8F) &middot; juiste lichtsterkte, maar koeler grijsgroen.</div>
+                </div>
+                <button type="button" class="btn-mini" data-pick-cab="Industrial Green">Test</button>
+              </div>
+            </div>
+
+            <div class="match-group-label">
+              Werkblad / Hout
+              <span class="target-chip"><span class="target-dot" style="background:#BC8F5F;"></span> #BC8F5F</span>
+            </div>
+            <div class="match-rows">
+              <div class="match-row">
+                <img class="match-swatch-img" src="kleuren/stalen/essential-oak-naturel.jpg" alt="Essential Oak Naturel">
+                <div>
+                  <div class="match-row-title">Essential Oak Naturel <span class="rank-tag">#1 Beste match</span></div>
+                  <div class="match-row-desc">~#C5A27A &middot; warme naturel eik met voelbare nerf, bijna 1-op-1 met het plateau &amp; de planken.</div>
+                </div>
+                <button type="button" class="btn-mini" data-pick-wood="Essential Oak Naturel">Test</button>
+              </div>
+              <div class="match-row">
+                <img class="match-swatch-img" src="kleuren/stalen/atlas-oak.jpg" alt="Atlas Oak">
+                <div>
+                  <div class="match-row-title">Atlas Oak <span class="rank-tag alt">#2 Lichter</span></div>
+                  <div class="match-row-desc">~#CBAF91 &middot; frisser en lichter eikdecor voor extra ruimtelijk gevoel.</div>
+                </div>
+                <button type="button" class="btn-mini" data-pick-wood="Atlas Oak">Test</button>
+              </div>
+              <div class="match-row">
+                <img class="match-swatch-img" src="kleuren/stalen/valley-ash-sunlit-brown.jpg" alt="Sunlit Brown">
+                <div>
+                  <div class="match-row-title">Sunlit Brown <span class="rank-tag alt">#3 Warmer contrast</span></div>
+                  <div class="match-row-desc">~#7C664A &middot; diepere, warmere houttint met vlammenpatroon.</div>
+                </div>
+                <button type="button" class="btn-mini" data-pick-wood="Sunlit Brown">Test</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="sample-tip">
+        <div>
+          <strong>Aanbevolen proefstalen-combinatie (3 gratis stalen per aanvraag):</strong><br>
+          <em>Optie A (Alt 2/3 Olijf):</em> <strong>Natural Sage</strong> + <strong>Green Shadow</strong> + <strong>Essential Oak Naturel</strong> &nbsp;&middot;&nbsp;
+          <em>Optie B (Alt 1 Mistblauw):</em> <strong>Silver Blue</strong> + <strong>Industrial Green</strong> + <strong>Atlas Oak</strong>.<br>
+          Wil je alle kleuren en handgrepen samen in het daglicht van de berging beoordelen? Kies dan het volledige stalenpakket.
+        </div>
+        <div class="sample-tip-links">
+          <a class="pill pill-accent" href="https://www.maatkastenonline.be/nl/gratis-kleurstalen?samples=Natural%20Sage,Green%20Shadow,Essential%20Oak%20Naturel" target="_blank" rel="noopener">Gratis set Olijf &nearr;</a>
+          <a class="pill" href="https://www.maatkastenonline.be/nl/gratis-kleurstalen?samples=Silver%20Blue,Industrial%20Green,Atlas%20Oak" target="_blank" rel="noopener">Gratis set Blauw &nearr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTIE 2: INTERACTIEVE COMBINATIETESTER -->
+    <section class="combo-section" id="combinator">
+      <div class="section-head">
+        <h2>2. Interactieve Kast + Werkblad combinatietester</h2>
+        <p>Klik op een preset hieronder of kies onderaan in de catalogus een kleur als <em>Kast</em> of <em>Blad</em>.</p>
+      </div>
+
+      <div class="combo-layout">
+        <div class="room-preview" aria-label="Live voorbeeld van gekozen kastkleur en houtdecor">
+          <div class="rp-ceiling"></div>
+          <div class="rp-tall-group">
+            <div class="rp-tall-door js-cab"></div>
+            <div class="rp-tall-door js-cab"></div>
+            <div class="rp-tall-door js-cab"></div>
+          </div>
+          <div class="rp-shelf-1 js-wood"></div>
+          <div class="rp-shelf-2 js-wood"></div>
+          <div class="rp-rail"></div>
+          <div class="rp-towel"></div>
+          <div class="rp-slim-upper">
+            <div class="rp-slim-door js-cab"></div>
+            <div class="rp-slim-door js-cab"></div>
+          </div>
+          <div class="rp-plateau js-wood"></div>
+          <div class="rp-lower js-cab">
+            <div class="rp-machine">
+              <div class="rp-machine-panel"></div>
+              <div class="rp-machine-drum"></div>
+            </div>
+            <div class="rp-machine">
+              <div class="rp-machine-panel"></div>
+              <div class="rp-machine-drum"></div>
+            </div>
+          </div>
+          <div class="rp-floor"></div>
+          <span class="rp-label-tag" id="combo-badge">Natural Sage + Essential Oak Naturel</span>
+        </div>
+
+        <div class="combo-controls">
+          <div class="selected-pair">
+            <div class="selected-box">
+              <img class="selected-thumb" id="sel-cab-img" src="kleuren/stalen/natural-sage.jpg" alt="Gekozen kastkleur">
+              <div>
+                <div class="selected-role">Kastkleur</div>
+                <div class="selected-name" id="sel-cab-name">Natural Sage</div>
+                <div class="selected-meta" id="sel-cab-meta">S3005-G80Y &middot; ~#ABA895</div>
+              </div>
+            </div>
+            <div class="selected-box">
+              <img class="selected-thumb" id="sel-wood-img" src="kleuren/stalen/essential-oak-naturel.jpg" alt="Gekozen werkblad">
+              <div>
+                <div class="selected-role">Werkblad &amp; planken</div>
+                <div class="selected-name" id="sel-wood-name">Essential Oak Naturel</div>
+                <div class="selected-meta" id="sel-wood-meta">Houtdecor &middot; ~#C5A27A</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="preset-row">
+            <button type="button" class="preset-btn" data-preset-cab="Silver Blue" data-preset-wood="Atlas Oak">Preset Alt 1: Silver Blue + Atlas Oak</button>
+            <button type="button" class="preset-btn" data-preset-cab="Natural Sage" data-preset-wood="Essential Oak Naturel">Preset Alt 2/3 Licht: Natural Sage + Essential Oak</button>
+            <button type="button" class="preset-btn" data-preset-cab="Green Shadow" data-preset-wood="Essential Oak Naturel">Preset Alt 2/3 Diep: Green Shadow + Essential Oak</button>
+            <button type="button" class="preset-btn" data-preset-cab="Industrial Green" data-preset-wood="Essential Oak Naturel">Preset Midden: Industrial Green + Essential Oak</button>
+          </div>
+
+          <p class="combo-note">
+            Let op: beeldschermweergave benadert de echte Unilin-meubelpanelen. Achtergrondwand in dit voorbeeld is warm zandbeige (<code>#E6DCCB</code>),
+            vloertegel <code>#CFC6B8</code>, plafond <code>#F5F1E8</code>.
+          </p>
+
+          <div>
+            <a class="pill pill-accent" id="combo-sample-link" href="https://www.maatkastenonline.be/nl/gratis-kleurstalen?samples=Natural%20Sage,Essential%20Oak%20Naturel" target="_blank" rel="noopener">
+              Bestel deze combinatie als gratis kleurstalen &nearr;
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTIE 3: VOLLEDIG KLEURENAANBOD (ALLE 24) -->
+    <section id="catalogus">
+      <div class="section-head">
+        <h2>3. Volledig kleurenaanbod van Maatkasten Online (24 decors)</h2>
+        <p id="catalog-count">24 kleuren zichtbaar &middot; klik op een NCS- of hex-code om te kopiëren.</p>
+      </div>
+
+      <div class="filter-bar" role="tablist" aria-label="Filter op categorie">
+        <button type="button" class="filter-btn active" data-filter="all">Alle (24)</button>
+        <button type="button" class="filter-btn" data-filter="match">Matches met impressies (9)</button>
+        <button type="button" class="filter-btn" data-filter="uni">Effen kleuren / Uni (13)</button>
+        <button type="button" class="filter-btn" data-filter="hout">Houtdecors (9)</button>
+        <button type="button" class="filter-btn" data-filter="overig">Textiel &amp; MDF (2)</button>
+      </div>
+
+      <div class="catalog-grid" id="catalog-grid"></div>
+    </section>
+
+    <footer>
+      <div>Berging / Wasplaats Ontwerp 2027 &middot; Bron kleurenaanbod: <a href="https://www.maatkastenonline.be/nl/onze-kasten/kleuren" target="_blank" rel="noopener">maatkastenonline.be/nl/onze-kasten/kleuren</a></div>
+      <div>Hex-codes zijn gemiddelden gemeten uit de officiële thumbnails; bestel fysieke stalen voor definitieve keuze.</div>
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const COLORS = [
+      // Uni (13)
+      {
+        name: "Front White", cat: "uni", catLabel: "Uni",
+        img: "kleuren/stalen/front-white.jpg", ncs: "S0500-N", hex: "#F8F8F1",
+        finish: "Effen mat, soft pearl", specs: "18 mm · legplanken 18/25 mm · tablet 18/36 mm",
+        tags: ["Beste deal"], isMatch: false, matchNote: "", matchType: ""
+      },
+      {
+        name: "Seashell", cat: "uni", catLabel: "Uni",
+        img: "kleuren/stalen/seashell.jpg", ncs: "S1002-Y50R", hex: "#E6E4D9",
+        finish: "Effen mat, soft pearl (warm gebroken wit)", specs: "18 mm · legplanken 18/25 mm · tablet 18/36 mm",
+        tags: [], isMatch: false, matchNote: "", matchType: ""
+      },
+      {
+        name: "Dune Beige", cat: "uni", catLabel: "Uni",
+        img: "kleuren/stalen/dune-beige.jpg", ncs: "S2005-Y40R", hex: "#C9BCA9",
+        finish: "Effen mat, soft pearl (warm zandbeige)", specs: "18 mm · tablet 18/36 mm",
+        tags: [], isMatch: true, matchNote: "Dicht bij Fase 1 Alt 2 (Kasjmier #D8C8B8).", matchType: "f1"
+      },
+      {
+        name: "Turtle Grey", cat: "uni", catLabel: "Uni",
+        img: "kleuren/stalen/turtle-grey.jpg", ncs: "S2005-Y20R", hex: "#D4D3C2",
+        finish: "Effen mat, soft pearl (licht warm greige)", specs: "18 mm · tablet 18/36 mm",
+        tags: [], isMatch: true, matchNote: "Zachte greige tint; sluit aan bij Fase 1 Alt 2 (#D8C8B8).", matchType: "f1"
+      },
+      {
+        name: "City Grey", cat: "uni", catLabel: "Uni",
+        img: "kleuren/stalen/city-grey.jpg", ncs: "S3000-N", hex: "#9D9998",
+        finish: "Effen mat, soft pearl (neutraal middengrijs)", specs: "18 mm · tablet 18/36 mm",
+        tags: [], isMatch: false, matchNote: "", matchType: ""
+      },
+      {
+        name: "Natural Sage", cat: "uni", catLabel: "Uni",
+        img: "kleuren/stalen/natural-sage.jpg", ncs: "S3005-G80Y", hex: "#ABA895",
+        finish: "Effen mat, soft pearl (zacht warm saliegroen)", specs: "18 mm · tablet 18/36 mm",
+        tags: ["Nieuw"], isMatch: true, matchNote: "Fase 2 Alt 2 & 3 (#1 lichtere olijfmatch) + Fase 1 Salie (#B4BCA4).", matchType: "23"
+      },
+      {
+        name: "Industrial Green", cat: "uni", catLabel: "Uni",
+        img: "kleuren/stalen/industrial-green.jpg", ncs: "S3010-G10Y", hex: "#909A8F",
+        finish: "Effen mat, soft pearl (koel grijsgroen)", specs: "18 mm · tablet 18/36 mm",
+        tags: [], isMatch: true, matchNote: "Fase 2 Alt 1 (#2 alternatief) & Alt 2/3 (#2 koeler midden).", matchType: "23"
+      },
+      {
+        name: "Green Shadow", cat: "uni", catLabel: "Uni",
+        img: "kleuren/stalen/green-shadow.jpg", ncs: "S 6010-G70Y", hex: "#51503E",
+        finish: "Effen mat, soft pearl (diep warm olijfgroen)", specs: "18 mm · tablet 18/36 mm",
+        tags: [], isMatch: true, matchNote: "Fase 2 Alt 2 & 3 (#1 diepere olijfmatch, zelfde G70Y-familie).", matchType: "23"
+      },
+      {
+        name: "Silver Blue", cat: "uni", catLabel: "Uni",
+        img: "kleuren/stalen/silver-blue.jpg", ncs: "S4010-R90B", hex: "#8592A3",
+        finish: "Effen mat, soft pearl (gedempt blauwgrijs)", specs: "18 mm · tablet 18/36 mm",
+        tags: [], isMatch: true, matchNote: "Fase 2 Alt 1 (#1 beste match voor Mistblauw #B8C4CC).", matchType: "1"
+      },
+      {
+        name: "Sunset", cat: "uni", catLabel: "Uni",
+        img: "kleuren/stalen/sunset-beige.jpg", ncs: "S1510-Y30R", hex: "#EAD4AF",
+        finish: "Effen mat, soft pearl (warm zandgeel/crème)", specs: "18 mm · tablet 18/36 mm",
+        tags: [], isMatch: false, matchNote: "", matchType: ""
+      },
+      {
+        name: "Dusty Coral", cat: "uni", catLabel: "Uni",
+        img: "kleuren/stalen/dusty-coral.jpg", ncs: "S2030-Y60R", hex: "#DAAC94",
+        finish: "Effen mat, soft pearl (poederroze / zacht koraal)", specs: "18 mm · tablet 18/36 mm",
+        tags: [], isMatch: false, matchNote: "", matchType: ""
+      },
+      {
+        name: "Quartz", cat: "uni", catLabel: "Uni",
+        img: "kleuren/stalen/quartz.jpg", ncs: "S7500-N", hex: "#464241",
+        finish: "Effen mat, soft pearl (donker antracietgrijs)", specs: "18 mm · legplanken 18/25 mm · tablet 18/36 mm",
+        tags: [], isMatch: false, matchNote: "", matchType: ""
+      },
+      {
+        name: "Diamond Black", cat: "uni", catLabel: "Uni",
+        img: "kleuren/stalen/diamond-black.jpg", ncs: "S 8502-B", hex: "#10100E",
+        finish: "Effen mat, soft pearl (diepzwart)", specs: "18 mm · legplanken 18/25 mm · tablet 18/36 mm",
+        tags: [], isMatch: false, matchNote: "", matchType: ""
+      },
+      // Textiel & MDF (2)
+      {
+        name: "Weave Wool Beige", cat: "overig", catLabel: "Textiel",
+        img: "kleuren/stalen/weave-moss-beige.jpg", ncs: "", hex: "#9D9588",
+        finish: "Geweven textiellook (voelbare structuur)", specs: "18 mm · tablet 18/36 mm",
+        tags: [], isMatch: false, matchNote: "", matchType: ""
+      },
+      {
+        name: "MDF (zelf te schilderen)", cat: "overig", catLabel: "MDF",
+        img: "kleuren/stalen/mdf.jpg", ncs: "", hex: "#E1DED7",
+        finish: "Witte lakdraagfolie, schilderklaar (verticale groeven mogelijk)", specs: "18 mm · tablet 18/36 mm",
+        tags: [], isMatch: true, matchNote: "Enige optie voor exact #B8C4CC (Alt 1) of exact #7D8A68 (Alt 2/3).", matchType: "f1"
+      },
+      // Houtdecors (9)
+      {
+        name: "Atlas Oak", cat: "hout", catLabel: "Hout",
+        img: "kleuren/stalen/atlas-oak.jpg", ncs: "", hex: "#CBAF91",
+        finish: "Houttint (licht, rustig eikdecor)", specs: "18 mm · tablet 18/36 mm",
+        tags: [], isMatch: true, matchNote: "Fase 2 Alt 1 (#1 houtmatch voor Essen #D4B895) & Alt 2/3 (#2 lichter).", matchType: "1"
+      },
+      {
+        name: "Essential Oak Naturel", cat: "hout", catLabel: "Hout",
+        img: "kleuren/stalen/essential-oak-naturel.jpg", ncs: "", hex: "#C5A27A",
+        finish: "Houttint met voelbare nerfstructuur", specs: "18 mm · tablet 18/36 mm",
+        tags: [], isMatch: true, matchNote: "Fase 2 Alt 2 & 3 (#1 houtmatch voor Eik #BC8F5F) & Alt 1 (#2 warmer).", matchType: "23"
+      },
+      {
+        name: "Sand", cat: "hout", catLabel: "Hout",
+        img: "kleuren/stalen/valley-ash-sand.jpg", ncs: "", hex: "#B4A587",
+        finish: "Houttint met voelbare nerfstructuur & vlammenpatroon", specs: "18 mm · tablet 18/36 mm",
+        tags: [], isMatch: true, matchNote: "Fase 2 Alt 1 (#3 licht essen-alternatief, iets koeler).", matchType: "1"
+      },
+      {
+        name: "Sunlit Brown", cat: "hout", catLabel: "Hout",
+        img: "kleuren/stalen/valley-ash-sunlit-brown.jpg", ncs: "", hex: "#7C664A",
+        finish: "Houttint met voelbare nerfstructuur & vlammenpatroon", specs: "18 mm · tablet 18/36 mm",
+        tags: [], isMatch: false, matchNote: "", matchType: ""
+      },
+      {
+        name: "Lorenzo Walnut", cat: "hout", catLabel: "Hout",
+        img: "kleuren/stalen/lorenzo-walnut.jpg", ncs: "", hex: "#5D4433",
+        finish: "Houttint (diep walnoot) met voelbare nerfstructuur", specs: "18 mm · tablet 18/36 mm",
+        tags: [], isMatch: true, matchNote: "Fase 1 Alt 2 match (Kasjmier & Noten #7A5438).", matchType: "f1"
+      },
+      {
+        name: "Coco Brown Oak", cat: "hout", catLabel: "Hout",
+        img: "kleuren/stalen/coco-brown-oak.jpg", ncs: "", hex: "#4B3E38",
+        finish: "Houttint (donker eik) met voelbare nerfstructuur", specs: "18 mm · tablet 18/36 mm",
+        tags: ["Nieuw"], isMatch: false, matchNote: "", matchType: ""
+      },
+      {
+        name: "Patinated Brown", cat: "hout", catLabel: "Hout",
+        img: "kleuren/stalen/valley-ash-patinated-brown.jpg", ncs: "", hex: "#40372C",
+        finish: "Houttint met voelbare nerfstructuur & vlammenpatroon", specs: "18 mm · tablet 18/36 mm",
+        tags: [], isMatch: false, matchNote: "", matchType: ""
+      },
+      {
+        name: "Hudson Oak", cat: "hout", catLabel: "Hout",
+        img: "kleuren/stalen/hudson-oak.jpg", ncs: "", hex: "#2E211E",
+        finish: "Houttint (zeer donker eik) met voelbare nerfstructuur", specs: "18 mm · tablet 18/36 mm",
+        tags: [], isMatch: false, matchNote: "", matchType: ""
+      },
+      {
+        name: "Elegant Black", cat: "hout", catLabel: "Hout",
+        img: "kleuren/stalen/elegant-black.jpg", ncs: "", hex: "#0E0E0C",
+        finish: "Houttint (zwart) met voelbare nerfstructuur", specs: "18 mm · tablet 18/36 mm",
+        tags: [], isMatch: false, matchNote: "", matchType: ""
+      }
+    ];
+
+    let selectedCab = "Natural Sage";
+    let selectedWood = "Essential Oak Naturel";
+    let activeFilter = "all";
+
+    const grid = document.getElementById("catalog-grid");
+    const countEl = document.getElementById("catalog-count");
+    const toast = document.getElementById("toast");
+    let toastTimer = null;
+
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 1800);
+    }
+
+    function copyText(val) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(val)
+          .then(() => showToast("Gekopieerd: " + val))
+          .catch(() => showToast("Code: " + val));
+      } else {
+        showToast("Code: " + val);
+      }
+    }
+
+    function findColor(name) {
+      return COLORS.find((c) => c.name === name) || COLORS[0];
+    }
+
+    function applyCombo() {
+      const cab = findColor(selectedCab);
+      const wood = findColor(selectedWood);
+
+      document.querySelectorAll(".js-cab").forEach((el) => {
+        el.style.backgroundImage = 'url("' + cab.img + '")';
+        el.style.backgroundColor = cab.hex;
+      });
+      document.querySelectorAll(".js-wood").forEach((el) => {
+        el.style.backgroundImage = 'url("' + wood.img + '")';
+        el.style.backgroundColor = wood.hex;
+      });
+
+      document.getElementById("sel-cab-img").src = cab.img;
+      document.getElementById("sel-cab-name").textContent = cab.name;
+      document.getElementById("sel-cab-meta").textContent = (cab.ncs ? cab.ncs + " · " : cab.catLabel + " · ") + "~" + cab.hex;
+
+      document.getElementById("sel-wood-img").src = wood.img;
+      document.getElementById("sel-wood-name").textContent = wood.name;
+      document.getElementById("sel-wood-meta").textContent = (wood.ncs ? wood.ncs + " · " : wood.catLabel + " · ") + "~" + wood.hex;
+
+      document.getElementById("combo-badge").textContent = cab.name + " + " + wood.name;
+      document.getElementById("combo-sample-link").href =
+        "https://www.maatkastenonline.be/nl/gratis-kleurstalen?samples=" +
+        encodeURIComponent(cab.name) + "," + encodeURIComponent(wood.name);
+
+      document.querySelectorAll("[data-set-cab]").forEach((btn) => {
+        btn.classList.toggle("active-cab", btn.dataset.setCab === selectedCab);
+      });
+      document.querySelectorAll("[data-set-wood]").forEach((btn) => {
+        btn.classList.toggle("active-wood", btn.dataset.setWood === selectedWood);
+      });
+    }
+
+    function escapeHtml(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function renderCatalog() {
+      grid.innerHTML = "";
+      COLORS.forEach((c) => {
+        const card = document.createElement("article");
+        card.className = "color-card";
+        card.dataset.cat = c.cat;
+        card.dataset.match = c.isMatch ? "1" : "0";
+
+        let badgesHtml = "";
+        if (c.matchType === "1") badgesHtml += '<span class="chip chip-match-1">Match Fase 2 Alt 1</span>';
+        else if (c.matchType === "23") badgesHtml += '<span class="chip chip-match-23">Match Fase 2 Alt 2 &amp; 3</span>';
+        else if (c.matchType === "f1") badgesHtml += '<span class="chip chip-match-f1">Match / Exact</span>';
+        c.tags.forEach((t) => {
+          const cls = t === "Nieuw" ? "chip-new" : "chip-deal";
+          badgesHtml += '<span class="chip ' + cls + '">' + escapeHtml(t) + '</span>';
+        });
+
+        const noteCls = c.matchType === "1" ? "blue" : c.matchType === "f1" ? "warm" : "";
+        const sampleName = c.name === "MDF (zelf te schilderen)" ? "MDF" : c.name;
+
+        card.innerHTML =
+          '<div class="color-swatch-wrap">' +
+            '<img src="' + c.img + '" alt="' + escapeHtml(c.name) + '" loading="lazy">' +
+            '<div class="card-badges">' + badgesHtml + '</div>' +
+          '</div>' +
+          '<div class="color-card-body">' +
+            '<div class="color-title-row">' +
+              '<h3 class="color-name">' + escapeHtml(c.name) + '</h3>' +
+              '<span class="color-cat">' + escapeHtml(c.catLabel) + '</span>' +
+            '</div>' +
+            '<p class="color-finish">' + escapeHtml(c.finish) + '</p>' +
+            '<div class="color-codes">' +
+              (c.ncs ? '<button type="button" class="code-btn" data-copy="' + escapeHtml(c.ncs) + '">NCS ' + escapeHtml(c.ncs) + '</button>' : '') +
+              '<button type="button" class="code-btn" data-copy="' + escapeHtml(c.hex) + '">~' + escapeHtml(c.hex) + '</button>' +
+            '</div>' +
+            '<div class="color-specs">' + escapeHtml(c.specs) + '</div>' +
+            (c.matchNote ? '<div class="color-match-note ' + noteCls + '">' + escapeHtml(c.matchNote) + '</div>' : '') +
+            '<div class="card-actions">' +
+              '<button type="button" class="btn-mini" data-set-cab="' + escapeHtml(c.name) + '">Als kast</button>' +
+              '<button type="button" class="btn-mini" data-set-wood="' + escapeHtml(c.name) + '">Als blad</button>' +
+              '<a class="btn-mini btn-sample" href="https://www.maatkastenonline.be/nl/gratis-kleurstalen?samples=' + encodeURIComponent(sampleName) + '" target="_blank" rel="noopener">Gratis staal &nearr;</a>' +
+            '</div>' +
+          '</div>';
+
+        grid.appendChild(card);
+      });
+
+      grid.querySelectorAll("[data-copy]").forEach((btn) => {
+        btn.addEventListener("click", () => copyText(btn.dataset.copy));
+      });
+      grid.querySelectorAll("[data-set-cab]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          selectedCab = btn.dataset.setCab;
+          applyCombo();
+          showToast("Kastkleur: " + selectedCab);
+        });
+      });
+      grid.querySelectorAll("[data-set-wood]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          selectedWood = btn.dataset.setWood;
+          applyCombo();
+          showToast("Werkblad: " + selectedWood);
+        });
+      });
+    }
+
+    function applyFilter(filter) {
+      activeFilter = filter;
+      document.querySelectorAll(".filter-btn").forEach((b) => {
+        b.classList.toggle("active", b.dataset.filter === filter);
+      });
+      let visible = 0;
+      grid.querySelectorAll(".color-card").forEach((card) => {
+        const show =
+          filter === "all" ||
+          (filter === "match" && card.dataset.match === "1") ||
+          card.dataset.cat === filter;
+        card.classList.toggle("is-hidden", !show);
+        if (show) visible++;
+      });
+      countEl.textContent = visible + " kleuren zichtbaar · klik op een NCS- of hex-code om te kopiëren.";
+    }
+
+    document.querySelectorAll(".filter-btn").forEach((btn) => {
+      btn.addEventListener("click", () => applyFilter(btn.dataset.filter));
+    });
+
+    document.querySelectorAll("[data-pick-cab]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        selectedCab = btn.dataset.pickCab;
+        applyCombo();
+        document.getElementById("combinator").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+
+    document.querySelectorAll("[data-pick-wood]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        selectedWood = btn.dataset.pickWood;
+        applyCombo();
+        document.getElementById("combinator").scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+
+    document.querySelectorAll(".preset-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        selectedCab = btn.dataset.presetCab;
+        selectedWood = btn.dataset.presetWood;
+        applyCombo();
+        showToast("Preset toegepast");
+      });
+    });
+
+    renderCatalog();
+    applyCombo();
+    applyFilter("all");
+  </script>
+</body>
+</html>

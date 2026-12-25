@@ -10,7 +10,7 @@
 
   - **Links op plan — Buitenmuur** : `325 cm`, met buitendeur (glazen deur).
 
-  - **Rechts op plan — Garagemuur** : `325 cm`, met deur naar de garage, water-, elektra- en luchtafvoeraansluiting.
+  - **Rechts op plan — Garagemuur** : `325 cm`, met deur naar de garage, water- en elektra-aansluiting.
 
 ## 1. Ruimte & plafond
 
@@ -44,8 +44,8 @@ De berging heeft 3 deuren: **keuken**, **garage** en **buitendeur**.
 
 | Onderdeel | Afmeting | Opmerking |
 | --- | --- | --- |
-| Wasmachine (breedte × diepte × hoogte) | *60x60x85* | Richtmaat kastenplan: samen met droogkast + ventilatie `140–155` breed, `65–70` diep |
-| Droogkast (breedte × diepte × hoogte) | *60x60x85* | Beide opties openhouden: huidige met afvoerdarm (`~10 cm` speling) óf toekomstige warmtepompdroger zonder darm |
+| Wasmachine (breedte × diepte × hoogte) | *60x60x85* | Richtmaat kastenplan: samen met droogkast `140–155` breed, `65–70` diep |
+| Droogkast (breedte × diepte × hoogte) | *60x60x85* | Condensatiedroogkast: geen luchtafvoer nodig (condenswater via opvangreservoir of via Y-stuk op de wasmachine-afvoer) |
 | Te behouden plafondhoge Open kast tegen buitenmuur in de hoek met keukenmuur | 40 breed × 60 diep | 40 cm langs de Buitenmuur, 60 cm diep (langs de Keukenmuur, tot aan de keukendeur) |
 | Uitgietbak / spoelbak | Niet nodig |
 | Verwarming / radiator | Niet aanwezig |
@@ -60,4 +60,3 @@ De berging heeft 3 deuren: **keuken**, **garage** en **buitendeur**.
 | Watertoevoer & afvoer wasmachine | Langs Garagemuur (rechts) | Volgens `Berging 2D.drawio`; leidingen lopen langs muur naar buiten en garage |
 | Stopcontacten (wasmachine, droogkast, algemeen) | Langs Garagemuur (rechts) | Volgens `Berging 2D.drawio` (onder wateraansluiting) |
 | Lichtschakelaars & lichtpunten | *Links naast buitendeur* |
-| Ventilatie / afzuiging | In de Blinde muur dicht bij de  Garagemuur |  |
