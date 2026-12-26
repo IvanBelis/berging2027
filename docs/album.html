@@ -964,20 +964,22 @@
     <div class="topbar-inner">
       <div class="topbar-row">
         <div class="brand-group">
-          <a class="back-link" href="index.html">&larr; Fase 3</a>
+          <a class="back-link" href="index.html">&larr; Finale</a>
+          <a class="back-link" href="fase-3.html">Fase 3</a>
           <a class="back-link" href="fase-2.html">Fase 2</a>
           <a class="back-link" href="fase-1.html">Fase 1</a>
           <a class="back-link" href="kleuren.html">Kleurenkeuze</a>
           <h1 class="album-title">Foto- &amp; Planalbum</h1>
-          <span class="album-counter" id="global-counter">1 / 4</span>
+          <span class="album-counter" id="global-counter">1 / 6</span>
         </div>
 
         <div class="controls-right">
           <div class="seg-group" role="tablist" aria-label="Fase filter">
-            <button type="button" class="seg-btn active" data-fase="3">Fase 3 (4)</button>
+            <button type="button" class="seg-btn active" data-fase="finaal">Finale (6)</button>
+            <button type="button" class="seg-btn" data-fase="3">Fase 3 (4)</button>
             <button type="button" class="seg-btn" data-fase="2">Fase 2 (7)</button>
             <button type="button" class="seg-btn" data-fase="1">Fase 1 (17)</button>
-            <button type="button" class="seg-btn" data-fase="all">Alles (28)</button>
+            <button type="button" class="seg-btn" data-fase="all">Alles (34)</button>
           </div>
 
           <div class="seg-group" role="tablist" aria-label="Type filter">
@@ -1033,6 +1035,68 @@
 
   <script>
     const ITEMS = [
+      // ===== FINALE VERSIE (6 items: 2 foto's + 4 SVG-plannen) =====
+      {
+        fase: "finaal", alt: "finaal",
+        altName: "Finale Versie — Natural Sage, Essential Oak & Pure Messing",
+        altSub: "208,5×325 cm · Pure messing grepen · open L-hoekkast (2 schappen) · medicijnkast 124×50×20",
+        altColor: "#ABA895", type: "foto",
+        title: "Impressie 1 — Zicht vanuit de keukendeur",
+        caption: "80×50 vrijstaande kast & 80×55 hoge kast (2 deuren, Pure messing grepen), open L-hoekkast zonder deuren (2 schappen links & rechts), waskast 126,4×65 en greeploze 3-deurs medicijnkast 124×50×20 (geen LED).",
+        src: "finaal/impressie-1.jpg",
+        fiche: "finaal/fiche.md"
+      },
+      {
+        fase: "finaal", alt: "finaal",
+        altName: "Finale Versie — Natural Sage, Essential Oak & Pure Messing",
+        altSub: "208,5×325 cm · Pure messing grepen · open L-hoekkast (2 schappen) · medicijnkast 124×50×20",
+        altColor: "#ABA895", type: "foto",
+        title: "Impressie 2 — Extra zicht vanuit de buitendeur",
+        caption: "Vanaf de glazen buitendeur met tuindaglicht in de rug: 2-deurs 80×55 kast (Pure messing), open L-hoekkast (2 schappen aan beide zijden), 2 planken (105 cm), messing handdoekstang, pegboard en greeploze 124×50×20 medicijnkast.",
+        src: "finaal/impressie-2.jpg",
+        fiche: "finaal/fiche.md"
+      },
+      {
+        fase: "finaal", alt: "finaal",
+        altName: "Finale Versie — Natural Sage, Essential Oak & Pure Messing",
+        altSub: "208,5×325 cm · Pure messing grepen · open L-hoekkast (2 schappen) · medicijnkast 124×50×20",
+        altColor: "#ABA895", type: "plan",
+        title: "Vooraanzicht Garagemuur",
+        caption: "325 × 248 cm: open hoekkast rechts (95×65, 2 schappen, geen deur), waskast 126,4×90, greeploze medicijnkast 124×50×20 (3 deuren, geen LED) en garagedeur.",
+        src: "finaal/aanzicht-garagemuur.svg",
+        fiche: "finaal/fiche.md"
+      },
+      {
+        fase: "finaal", alt: "finaal",
+        altName: "Finale Versie — Natural Sage, Essential Oak & Pure Messing",
+        altSub: "208,5×325 cm · Pure messing grepen · open L-hoekkast (2 schappen) · medicijnkast 124×50×20",
+        altColor: "#ABA895", type: "plan",
+        title: "Vooraanzicht Blinde muur",
+        caption: "208,5 × 248 cm: 80×55 hoge kast (2 deuren, Pure messing), open hoekkast links 128,5×55 (2 schappen), planken 105 cm, messing stang 60 cm en voorgrond 65d/20d.",
+        src: "finaal/aanzicht-blinde-muur.svg",
+        fiche: "finaal/fiche.md"
+      },
+      {
+        fase: "finaal", alt: "finaal",
+        altName: "Finale Versie — Natural Sage, Essential Oak & Pure Messing",
+        altSub: "208,5×325 cm · Pure messing grepen · open L-hoekkast (2 schappen) · medicijnkast 124×50×20",
+        altColor: "#ABA895", type: "plan",
+        title: "Vooraanzicht Buitenmuur",
+        caption: "Behouden open kast (40×60), vrijstaande kast 80×50 (Pure messing), buitendeur in Essential Oak kader, 8 cm vrij en 55d zijpaneel.",
+        src: "finaal/aanzicht-buitenmuur.svg",
+        fiche: "finaal/fiche.md"
+      },
+      {
+        fase: "finaal", alt: "finaal",
+        altName: "Finale Versie — Natural Sage, Essential Oak & Pure Messing",
+        altSub: "208,5×325 cm · Pure messing grepen · open L-hoekkast (2 schappen) · medicijnkast 124×50×20",
+        altColor: "#ABA895", type: "plan",
+        title: "Plattegrond (1 cm = 2 px)",
+        caption: "Schaalgetrouw grondplan (208,5 × 325 cm) met Pure messing grepen, open L-hoekkast (128,5×55 / 95×65, 2 schappen), waskast 126,4×65 en 124×20×50 medicijnkast.",
+        src: "finaal/plattegrond.svg",
+        fiche: "finaal/fiche.md"
+      },
+
       // ===== FASE 3 (4 items: Maatkasten Online kleuren & modules) =====
       {
         fase: "3", alt: "1",
@@ -1270,10 +1334,22 @@
     ];
 
     const params = new URLSearchParams(window.location.search);
-    const initialFase = ["1", "2", "3", "all"].includes(params.get("fase")) ? params.get("fase") : "3";
+    const initialFase = ["finaal", "1", "2", "3", "all"].includes(params.get("fase")) ? params.get("fase") : "finaal";
     const initialType = ["foto", "plan"].includes(params.get("type")) ? params.get("type") : "all";
     const initialMode = ["scroll", "slide", "grid"].includes(params.get("mode")) ? params.get("mode") : "scroll";
     const initialAlt = params.get("alt") || "all";
+
+    function faseLabel(f) {
+      return f === "finaal" ? "Finale" : ("Fase " + f);
+    }
+
+    function altLabel(it) {
+      return it.fase === "finaal" ? "Finale" : ("Alt " + it.alt);
+    }
+
+    function shortPrefix(it) {
+      return it.fase === "finaal" ? "Finale" : ("F" + it.fase + " A" + it.alt);
+    }
 
     let state = {
       fase: initialFase,
@@ -1344,7 +1420,7 @@
 
       let html = '<button type="button" class="pill-btn' + (state.alt === "all" ? " active" : "") + '" data-alt="all">Alle <span class="pill-count">(' + base.length + ')</span></button><span class="filter-sep" aria-hidden="true"></span>';
       groups.forEach((g) => {
-        const label = state.fase === "all" ? ("F" + g.fase + " Alt " + g.alt) : ("Alt " + g.alt);
+        const label = g.fase === "finaal" ? "Finale" : (state.fase === "all" ? ("F" + g.fase + " Alt " + g.alt) : ("Alt " + g.alt));
         html += '<button type="button" class="pill-btn' + (state.alt === g.key ? " active" : "") + '" data-alt="' + g.key + '"><span class="dot" style="background:' + g.color + ';"></span> ' + label + ' <span class="pill-count">(' + g.count + ')</span></button>';
       });
       altStrip.innerHTML = html;
@@ -1423,9 +1499,9 @@
           '<div class="plate-footer">' +
             '<div class="plate-info">' +
               '<div class="plate-badges">' +
-                '<span class="badge badge-fase">Fase ' + item.fase + '</span>' +
+                '<span class="badge badge-fase">' + faseLabel(item.fase) + '</span>' +
                 '<span class="badge ' + badgeClass + '">' + typeLabel + '</span>' +
-                '<span class="badge badge-alt">Alt ' + item.alt + '</span>' +
+                '<span class="badge badge-alt">' + altLabel(item) + '</span>' +
                 '<span class="plate-num">' + (idx + 1) + ' / ' + filtered.length + '</span>' +
               '</div>' +
               '<h3 class="plate-title">' + escapeHtml(item.title) + '</h3>' +
@@ -1492,7 +1568,7 @@
         '<div class="plate-footer">' +
           '<div class="plate-info">' +
             '<div class="plate-badges">' +
-              '<span class="badge badge-fase" id="slide-fase">Fase ' + item.fase + '</span>' +
+              '<span class="badge badge-fase" id="slide-fase">' + faseLabel(item.fase) + '</span>' +
               '<span class="badge ' + badgeClass + '" id="slide-badge">' + typeLabel + '</span>' +
               '<span class="badge badge-alt" id="slide-alt">' + escapeHtml(item.altName) + '</span>' +
               '<span class="plate-num" id="slide-num">' + (state.activeIdx + 1) + ' / ' + filtered.length + '</span>' +
@@ -1513,7 +1589,7 @@
         btn.type = "button";
         btn.className = "strip-thumb " + (it.type === "plan" ? "is-plan" : "is-foto") + (idx === state.activeIdx ? " active" : "");
         btn.dataset.index = String(idx);
-        const shortLabel = "F" + it.fase + " A" + it.alt + " · " + (it.type === "plan" ? it.title.replace("Vooraanzicht ", "").replace(" (1 cm = 2 px)", "") : it.title.split(" — ")[0]);
+        const shortLabel = shortPrefix(it) + " · " + (it.type === "plan" ? it.title.replace("Vooraanzicht ", "").replace(" (1 cm = 2 px)", "") : it.title.split(" — ")[0]);
         btn.innerHTML = '<img src="' + it.src + '" alt="' + escapeHtml(it.title) + '" loading="lazy" decoding="async"><span class="strip-label">' + escapeHtml(shortLabel) + '</span>';
         btn.addEventListener("click", () => setSlide(idx));
         strip.appendChild(btn);
@@ -1612,7 +1688,7 @@
       if (fsCounter) fsCounter.textContent = (state.activeIdx + 1) + " / " + filtered.length;
       document.getElementById("slide-img").src = item.src;
       document.getElementById("slide-img").alt = item.altName + " — " + item.title;
-      document.getElementById("slide-fase").textContent = "Fase " + item.fase;
+      document.getElementById("slide-fase").textContent = faseLabel(item.fase);
       const badge = document.getElementById("slide-badge");
       badge.textContent = item.type === "plan" ? "Plan" : "Foto";
       badge.className = "badge " + (item.type === "plan" ? "badge-plan" : "badge-foto");
@@ -1645,7 +1721,7 @@
         card.innerHTML =
           '<div class="grid-media"><img src="' + item.src + '" alt="' + escapeHtml(item.altName + " — " + item.title) + '" loading="' + (idx < 6 ? "eager" : "lazy") + '" decoding="async"></div>' +
           '<div class="grid-body">' +
-            '<div class="plate-badges"><span class="badge badge-fase">Fase ' + item.fase + '</span><span class="badge ' + badgeClass + '">' + typeLabel + '</span><span class="badge badge-alt">Alt ' + item.alt + '</span></div>' +
+            '<div class="plate-badges"><span class="badge badge-fase">' + faseLabel(item.fase) + '</span><span class="badge ' + badgeClass + '">' + typeLabel + '</span><span class="badge badge-alt">' + altLabel(item) + '</span></div>' +
             '<h3 class="grid-title">' + escapeHtml(item.title) + '</h3>' +
             '<p class="grid-cap">' + escapeHtml(item.caption) + '</p>' +
           '</div>';
@@ -1718,7 +1794,7 @@
       lbImg.src = item.src;
       lbImg.alt = item.altName + " — " + item.title;
       lbCounter.textContent = (state.lbIdx + 1) + " / " + filtered.length;
-      lbBadge.textContent = "Fase " + item.fase + " · " + (item.type === "plan" ? "Plan" : "Foto") + " · Alt " + item.alt;
+      lbBadge.textContent = item.fase === "finaal" ? ("Finale · " + (item.type === "plan" ? "Plan" : "Foto")) : ("Fase " + item.fase + " · " + (item.type === "plan" ? "Plan" : "Foto") + " · Alt " + item.alt);
       lbBadge.className = "badge " + (item.type === "plan" ? "badge-plan" : "badge-foto");
       lbTitle.textContent = item.altName + " — " + item.title;
       lbCaption.textContent = item.caption;

@@ -1,0 +1,291 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 730" width="880" height="730" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <!-- Schaal: 1 cm = 2 px. Garagemuur 325 x 248 cm -> 650 x 496 px. Links = y=0 (Blinde muur) op x=115, Rechts = y=325 (Keukenmuur) op x=765. Plafond y=88, Vloer y=584. -->
+  <defs>
+    <linearGradient id="glassTint" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6F777E"/>
+      <stop offset="45%" stop-color="#33383D"/>
+      <stop offset="100%" stop-color="#1E2226"/>
+    </linearGradient>
+    <linearGradient id="oakGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#D2B28D"/>
+      <stop offset="100%" stop-color="#B38D63"/>
+    </linearGradient>
+    <pattern id="pegDots" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1.2" fill="#7D5E3C"/>
+    </pattern>
+  </defs>
+
+  <rect width="880" height="730" fill="#FBF8F3"/>
+  <text x="440" y="32" text-anchor="middle" font-size="17.5" font-weight="700" fill="#2E2D24">Finale Versie: Vooraanzicht Garagemuur ("Natural Sage &amp; Essential Oak Naturel")</text>
+  <text x="440" y="52" text-anchor="middle" font-size="10.1" fill="#6A5F53">Schaal 1 cm = 2 px · 325×248 cm · open hoek rechts 95×65 (2 schappen, geen deur) · waskast 126,4×90 · medicijnkast 124×50×20 (greeploos)</text>
+
+  <!-- Plafond, achterwand & vloer -->
+  <rect x="115" y="74" width="650" height="14" fill="#F5F1E8" stroke="#D8D0C4" stroke-width="0.8"/>
+  <rect x="115" y="88" width="650" height="496" fill="#E6DCCB" stroke="#BFB4A6" stroke-width="1"/>
+  <rect x="115" y="584" width="650" height="12" fill="#CFC6B8" stroke="#B3A593" stroke-width="0.9"/>
+  <g stroke="#B4AA9B" stroke-width="0.9">
+    <line x1="235" y1="584" x2="235" y2="596"/>
+    <line x1="355" y1="584" x2="355" y2="596"/>
+    <line x1="475" y1="584" x2="475" y2="596"/>
+    <line x1="595" y1="584" x2="595" y2="596"/>
+    <line x1="715" y1="584" x2="715" y2="596"/>
+  </g>
+
+  <!-- ===== 1. LINKS: 95 cm OPEN HOEKZONE (y = 0..95 cm -> x = 115..305, H 0..90 -> y = 404..584) ===== -->
+  <!-- Zijprofiel aanduiding van 2 zwevende planken & handdoekstang op Blinde muur -->
+  <g opacity="0.9">
+    <rect x="115" y="206" width="24" height="8" fill="#C5A27A" stroke="#7D5E3C" stroke-width="0.8"/>
+    <rect x="115" y="276" width="24" height="8" fill="#C5A27A" stroke="#7D5E3C" stroke-width="0.8"/>
+    <line x1="122" y1="284" x2="122" y2="300" stroke="#C6A45B" stroke-width="1.4"/>
+    <circle cx="122" cy="300" r="3" fill="#C6A45B" stroke="#8C6F32" stroke-width="0.6"/>
+  </g>
+
+  <!-- Compact Essential Oak Naturel pegboard (y = 26..70 = 44 cm -> x = 167..255, H 106..162 = 56 cm -> y = 260..372) -->
+  <rect x="167" y="260" width="88" height="112" rx="3" fill="#C5A27A" stroke="#7D5E3C" stroke-width="1.2"/>
+  <rect x="171" y="264" width="80" height="104" fill="url(#pegDots)" opacity="0.55"/>
+  <rect x="178" y="284" width="34" height="4" rx="1" fill="#9A7850"/>
+  <rect x="182" y="274" width="10" height="10" rx="1.5" fill="#C47A5A"/>
+  <rect x="196" y="276" width="12" height="8" rx="1.5" fill="#F5F1E8"/>
+  <circle cx="230" cy="286" r="3" fill="#C6A45B"/>
+  <circle cx="242" cy="316" r="3" fill="#C6A45B"/>
+  <rect x="225" y="290" width="10" height="20" rx="2" fill="#E6DCCB" stroke="#9E8F7C" stroke-width="0.7"/>
+  <rect x="180" y="330" width="46" height="5" rx="1" fill="#9A7850"/>
+  <rect x="184" y="317" width="14" height="13" rx="2" fill="#F5F1E8" stroke="#B6A898" stroke-width="0.7"/>
+  <text x="211" y="384" text-anchor="middle" font-size="6.1" fill="#5A452D">eiken pegboard (44×56)</text>
+
+  <!-- OPEN HOEKKAST RECHTS ZONDER DEUREN MET 2 OPEN SCHAPPEN (3 open vakken, H 0..90 -> y=404..584) -->
+  <g>
+    <!-- Buitenkader / romp in Natural Sage -->
+    <rect x="115" y="410" width="190" height="158" fill="#ABA895" stroke="#73705E" stroke-width="1.4"/>
+    <!-- Terugliggende open nis (géén deur!) -->
+    <rect x="121" y="414" width="178" height="154" fill="#DCD6C9" stroke="#73705E" stroke-width="0.9"/>
+    <rect x="121" y="414" width="178" height="8" fill="#BFB9AB" opacity="0.72"/>
+    <!-- Schap 2 (bovenste open schap) op y=460 -->
+    <rect x="121" y="460" width="178" height="6" fill="#ABA895" stroke="#73705E" stroke-width="0.9"/>
+    <rect x="121" y="466" width="178" height="5" fill="#BFB9AB" opacity="0.55"/>
+    <!-- Schap 1 (onderste open schap) op y=514 -->
+    <rect x="121" y="514" width="178" height="6" fill="#ABA895" stroke="#73705E" stroke-width="0.9"/>
+    <rect x="121" y="520" width="178" height="5" fill="#BFB9AB" opacity="0.55"/>
+
+    <!-- Styling in bovenste vak (y 414..460) -->
+    <rect x="238" y="432" width="14" height="28" rx="2.5" fill="#F5F1E8" stroke="#B6A898" stroke-width="0.7"/>
+    <rect x="242" y="426" width="6" height="6" rx="1" fill="#C6A45B"/>
+    <rect x="259" y="440" width="32" height="20" rx="2" fill="#E6DCCB" stroke="#B6A898" stroke-width="0.7"/>
+    <!-- Styling in middelste vak (y 466..514) -->
+    <rect x="235" y="503" width="36" height="11" rx="2.5" fill="#E6DCCB" stroke="#B6A898" stroke-width="0.7"/>
+    <rect x="238" y="494" width="30" height="9" rx="2.5" fill="#C47A5A" stroke="#8C4A30" stroke-width="0.6"/>
+    <rect x="278" y="486" width="14" height="28" rx="2.5" fill="#FBF8F3" stroke="#9A7850" stroke-width="0.7"/>
+    <!-- Styling in onderste vak (y 520..568): gevlochten mand -->
+    <rect x="234" y="532" width="56" height="36" rx="3" fill="#CFAF82" stroke="#8E6C42" stroke-width="0.9"/>
+    <line x1="234" y1="544" x2="290" y2="544" stroke="#B39062" stroke-width="0.7"/>
+    <line x1="234" y1="556" x2="290" y2="556" stroke="#B39062" stroke-width="0.7"/>
+    <rect x="252" y="537" width="20" height="4.5" rx="2" fill="#8E6C42" opacity="0.55"/>
+
+    <!-- Plint 8 cm (H 0..8 -> y = 568..584) -->
+    <rect x="115" y="568" width="190" height="16" fill="#94917E" stroke="#73705E" stroke-width="1"/>
+  </g>
+
+  <!-- Voorgrond-overlay: linkerpoot open hoekkast (y = 0..55 cm -> x = 115..225, H 0..90 -> y = 404..584) -->
+  <g>
+    <rect x="115" y="404" width="110" height="180" fill="#9E9B88" fill-opacity="0.28" stroke="#73705E" stroke-width="1.3" stroke-dasharray="6,4"/>
+    <rect x="122" y="424" width="96" height="40" rx="4" fill="#FBF8F3" fill-opacity="0.93" stroke="#73705E" stroke-width="0.8" stroke-dasharray="3,2"/>
+    <text x="170" y="437" text-anchor="middle" font-size="5.8" font-weight="700" fill="#2E2D24">VOORGROND (y=0..55)</text>
+    <text x="170" y="447.5" text-anchor="middle" font-size="5.9" fill="#454337">open hoek links (55d)</text>
+    <text x="170" y="457.5" text-anchor="middle" font-size="5.5" fill="#454337">2 schappen · geen deur</text>
+  </g>
+  <!-- Open zijbreedte rechts 40 cm (y = 55..95 -> x = 225..305) -->
+  <g>
+    <rect x="229" y="418" width="70" height="24" rx="3" fill="#EEF3F6" stroke="#6E8BA0" stroke-width="0.7"/>
+    <text x="264" y="428.5" text-anchor="middle" font-size="5.7" font-weight="700" fill="#2C3E4A">40 cm open</text>
+    <text x="264" y="437" text-anchor="middle" font-size="5.2" fill="#2C3E4A">2 schappen</text>
+  </g>
+
+  <!-- ===== 2. MIDDEN: 126,4 cm LAGE WASZONE (y = 95..221,4 cm -> x = 305..557.8) ===== -->
+  <!-- Romp waskast op vloerniveau (H 0..90 -> y = 410..584) -->
+  <rect x="305" y="410" width="252.8" height="174" fill="#9E9B88" stroke="#73705E" stroke-width="1.5"/>
+
+  <!-- 53 cm VRIJE ZANDBEIGE MUUR BOVEN DE MEDICIJNKAST (H 195..248 -> y = 88..194) -->
+  <text x="431.4" y="145" text-anchor="middle" font-size="7.5" font-weight="700" fill="#6B5C4C">53 cm vrije zandbeige muur (H 195–248 cm)</text>
+
+  <!-- SLANKE MEDICIJNKAST (B 124 × H 50 × D 20, H 145..195 -> y = 194..294, X = 307.4..555.4), 3 GELIJKE VERTICALE DEUREN, GREEPLOOS (INGEWERKTE GREPEN) -->
+  <rect x="307.4" y="294" width="248" height="6" fill="#7A6E60" opacity="0.16"/>
+  <rect x="307.4" y="194" width="82.7" height="100" fill="#ABA895" stroke="#73705E" stroke-width="1.3"/>
+  <rect x="390.1" y="194" width="82.6" height="100" fill="#ABA895" stroke="#73705E" stroke-width="1.3"/>
+  <rect x="472.7" y="194" width="82.7" height="100" fill="#ABA895" stroke="#73705E" stroke-width="1.3"/>
+  <!-- Verticale deurnaden -->
+  <line x1="390.1" y1="194" x2="390.1" y2="290" stroke="#73705E" stroke-width="1.5" opacity="0.65"/>
+  <line x1="472.7" y1="194" x2="472.7" y2="290" stroke="#73705E" stroke-width="1.5" opacity="0.65"/>
+  <!-- Ingewerkte grepen / schaduwgroef onderaan (géén opbouwgrepen, géén LED!) -->
+  <rect x="307.4" y="289" width="248" height="5" fill="#73705E" opacity="0.72"/>
+  <rect x="319" y="290.2" width="59" height="2.4" rx="1" fill="#5A5748" opacity="0.6"/>
+  <rect x="402" y="290.2" width="59" height="2.4" rx="1" fill="#5A5748" opacity="0.6"/>
+  <rect x="484.5" y="290.2" width="59" height="2.4" rx="1" fill="#5A5748" opacity="0.6"/>
+
+  <text x="348.7" y="234" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2E2D24">DEUR 1</text>
+  <text x="348.7" y="245" text-anchor="middle" font-size="6" fill="#454337">41,3×50</text>
+  <text x="431.4" y="234" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2E2D24">DEUR 2</text>
+  <text x="431.4" y="245" text-anchor="middle" font-size="6" fill="#454337">41,3×50</text>
+  <text x="514.0" y="234" text-anchor="middle" font-size="6.8" font-weight="700" fill="#2E2D24">DEUR 3</text>
+  <text x="514.0" y="245" text-anchor="middle" font-size="6" fill="#454337">41,3×50</text>
+  <text x="431.4" y="281" text-anchor="middle" font-size="5.6" font-weight="700" fill="#2E2D24">MEDICIJNKAST 124×50×20 · 3 deuren · ingewerkte grepen · geen LED</text>
+
+  <!-- 55 cm OPEN ZANDBEIGE MUUR ONDER DE MEDICIJNKAST (H 90..145 -> y = 294..404) -->
+  <text x="431.4" y="330" text-anchor="middle" font-size="7.4" font-weight="700" fill="#6B5C4C">55 cm open zandbeige muur (H 90–145 cm)</text>
+
+  <!-- Rustige styling los op het doorlopende Essential Oak Naturel plateau (y = 404) -->
+  <g>
+    <rect x="330" y="360" width="22" height="44" rx="3" fill="#FBF8F3" fill-opacity="0.82" stroke="#9A7850" stroke-width="0.9"/>
+    <rect x="330" y="355" width="22" height="6" rx="1" fill="#7D5E3C"/>
+    <rect x="333" y="377" width="16" height="24" rx="1" fill="#E6DCCB"/>
+
+    <rect x="358" y="370" width="22" height="34" rx="3" fill="#FBF8F3" fill-opacity="0.82" stroke="#9A7850" stroke-width="0.9"/>
+    <rect x="358" y="365" width="22" height="6" rx="1" fill="#7D5E3C"/>
+    <rect x="361" y="385" width="16" height="16" rx="1" fill="#CFC6B8"/>
+
+    <rect x="404" y="392" width="58" height="12" rx="3" fill="#C47A5A" stroke="#8C4A30" stroke-width="0.7"/>
+    <rect x="407" y="381" width="52" height="11" rx="3" fill="#E6DCCB" stroke="#B6A898" stroke-width="0.7"/>
+    <rect x="410" y="371" width="46" height="10" rx="3" fill="#F5F1E8" stroke="#B6A898" stroke-width="0.7"/>
+
+    <rect x="484" y="366" width="16" height="38" rx="4" fill="#F5F1E8" stroke="#B6A898" stroke-width="0.8"/>
+    <rect x="489" y="358" width="6" height="8" rx="1" fill="#C6A45B"/>
+  </g>
+
+  <!-- ===== DOORLOPEND ESSENTIAL OAK NATUREL L-PLATEAU (3 cm dik: H 87..90 -> y = 404..410, lengte 221,4 cm) ===== -->
+  <rect x="115" y="404" width="442.8" height="6" fill="url(#oakGrad)" stroke="#7D5E3C" stroke-width="1.1"/>
+
+  <!-- Inbouwruimte achter/tussen toestellen -->
+  <rect x="308.6" y="410" width="120.8" height="174" fill="#73705E"/>
+  <rect x="433.4" y="410" width="120.8" height="174" fill="#73705E"/>
+  <!-- Verticale Natural Sage stijlen (1,8 cm = 3,6 px) -->
+  <rect x="305" y="410" width="3.6" height="174" fill="#ABA895" stroke="#73705E" stroke-width="0.7"/>
+  <rect x="429.6" y="410" width="3.6" height="174" fill="#ABA895" stroke="#73705E" stroke-width="0.7"/>
+  <rect x="554.2" y="410" width="3.6" height="174" fill="#ABA895" stroke="#73705E" stroke-width="0.7"/>
+
+  <!-- DROOGKAST OP VLOERNIVEAU (H 0..85 cm -> y = 414..584) -->
+  <g>
+    <rect x="309.5" y="415" width="119" height="169" rx="3" fill="#F6F4F0" stroke="#9A9E93" stroke-width="1.2"/>
+    <line x1="309.5" y1="443" x2="428.5" y2="443" stroke="#CCC3B8" stroke-width="1"/>
+    <rect x="316" y="422" width="31" height="15" rx="1.5" fill="#ECE8E1" stroke="#BEB4A8" stroke-width="0.8"/>
+    <line x1="322" y1="433" x2="341" y2="433" stroke="#9A9084" stroke-width="1.2"/>
+    <circle cx="369" cy="429" r="8" fill="#E3DDD5" stroke="#7A7168" stroke-width="1"/>
+    <line x1="369" y1="429" x2="369" y2="423" stroke="#4A423B" stroke-width="1.4"/>
+    <rect x="387" y="423" width="33" height="12" rx="1.5" fill="#322E2B"/>
+    <rect x="391" y="427" width="15" height="4" rx="1" fill="#F3D6A4" opacity="0.8"/>
+    <circle cx="369" cy="505" r="45" fill="#4E4944" stroke="#2D2926" stroke-width="1.6"/>
+    <circle cx="369" cy="505" r="38" fill="url(#glassTint)" stroke="#756E67" stroke-width="1.2"/>
+    <circle cx="369" cy="505" r="23" fill="none" stroke="#8C939A" stroke-width="0.9" stroke-dasharray="3,3" opacity="0.5"/>
+    <path d="M343,487 A35,35 0 0 1 378,472" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" opacity="0.22"/>
+    <rect x="407" y="497" width="4" height="16" rx="1.5" fill="#8C857D"/>
+    <rect x="320" y="562" width="36" height="12" rx="1" fill="#EAE5DD" stroke="#BEB4A8" stroke-width="0.8"/>
+    <text x="369" y="573" text-anchor="middle" font-size="6.4" font-weight="700" fill="#454337">DROOGKAST</text>
+  </g>
+
+  <!-- WASMACHINE OP VLOERNIVEAU (H 0..85 cm -> y = 414..584) -->
+  <g>
+    <rect x="434.3" y="415" width="119" height="169" rx="3" fill="#F6F4F0" stroke="#9A9E93" stroke-width="1.2"/>
+    <line x1="434.3" y1="443" x2="553.3" y2="443" stroke="#CCC3B8" stroke-width="1"/>
+    <rect x="441" y="422" width="31" height="15" rx="1.5" fill="#ECE8E1" stroke="#BEB4A8" stroke-width="0.8"/>
+    <line x1="447" y1="433" x2="466" y2="433" stroke="#9A9084" stroke-width="1.2"/>
+    <circle cx="493.8" cy="429" r="8" fill="#E3DDD5" stroke="#7A7168" stroke-width="1"/>
+    <line x1="493.8" y1="429" x2="498.8" y2="425" stroke="#4A423B" stroke-width="1.4"/>
+    <rect x="512" y="423" width="33" height="12" rx="1.5" fill="#322E2B"/>
+    <rect x="516" y="427" width="17" height="4" rx="1" fill="#D5ECEA" opacity="0.85"/>
+    <circle cx="493.8" cy="505" r="45" fill="#4E4944" stroke="#2D2926" stroke-width="1.6"/>
+    <circle cx="493.8" cy="505" r="38" fill="url(#glassTint)" stroke="#756E67" stroke-width="1.2"/>
+    <circle cx="493.8" cy="505" r="26" fill="#5A6168" fill-opacity="0.38" stroke="#9FA6AD" stroke-width="0.9"/>
+    <circle cx="493.8" cy="505" r="6" fill="#8C939A" opacity="0.35"/>
+    <path d="M468,487 A35,35 0 0 1 503,472" fill="none" stroke="#FFFFFF" stroke-width="3.2" stroke-linecap="round" opacity="0.22"/>
+    <rect x="532" y="497" width="4" height="16" rx="1.5" fill="#8C857D"/>
+    <rect x="526" y="562" width="16" height="12" rx="1" fill="#EAE5DD" stroke="#BEB4A8" stroke-width="0.8"/>
+    <text x="493.8" y="573" text-anchor="middle" font-size="6.4" font-weight="700" fill="#454337">WASMACHINE</text>
+  </g>
+
+  <!-- ===== 3. GARAGEDEUR (3,6 cm vrije wand: X=557.8..565) ===== -->
+  <rect x="565" y="159" width="194" height="425" fill="#C6B7A5" stroke="#8D7E6E" stroke-width="1.2"/>
+  <rect x="580" y="174" width="164" height="410" fill="#EAE3D8" stroke="#9C8E7E" stroke-width="1.2"/>
+  <rect x="598" y="200" width="128" height="148" rx="1" fill="none" stroke="#D2C7B8" stroke-width="1.2"/>
+  <rect x="598" y="370" width="128" height="186" rx="1" fill="none" stroke="#D2C7B8" stroke-width="1.2"/>
+  <rect x="741" y="218" width="5" height="18" rx="1" fill="#C6A45B"/>
+  <rect x="741" y="370" width="5" height="18" rx="1" fill="#C6A45B"/>
+  <rect x="741" y="514" width="5" height="18" rx="1" fill="#C6A45B"/>
+  <circle cx="596" cy="374" r="5" fill="#C6A45B" stroke="#8C6F32" stroke-width="0.8"/>
+  <rect x="594" y="371.5" width="24" height="5" rx="2" fill="#C6A45B" stroke="#8C6F32" stroke-width="0.7"/>
+  <circle cx="596" cy="390" r="3.4" fill="#C6A45B" stroke="#8C6F32" stroke-width="0.6"/>
+  <text x="662" y="282" text-anchor="middle" font-size="9.5" font-weight="700" fill="#6E6153" letter-spacing="1">GARAGEDEUR</text>
+  <text x="662" y="296" text-anchor="middle" font-size="8" fill="#7A6E60">82 cm opening</text>
+  <text x="662" y="308" text-anchor="middle" font-size="7.4" fill="#7A6E60">(97 cm incl. kozijn)</text>
+
+  <!-- ===== 4. EINDSTROOK 3 cm ===== -->
+  <rect x="759" y="88" width="6" height="496" fill="#E6DCCB" stroke="#BFB4A6" stroke-width="0.7"/>
+
+  <!-- ===== HOOGTEMAATLIJNEN LINKS ===== -->
+  <g stroke="#3A5A7A" stroke-width="0.9">
+    <line x1="88" y1="88" x2="88" y2="584"/>
+    <line x1="82" y1="88" x2="112" y2="88"/>
+    <line x1="82" y1="194" x2="112" y2="194"/>
+    <line x1="82" y1="294" x2="112" y2="294"/>
+    <line x1="82" y1="404" x2="112" y2="404"/>
+    <line x1="82" y1="414" x2="112" y2="414" stroke-dasharray="2,2"/>
+    <line x1="82" y1="584" x2="112" y2="584"/>
+  </g>
+  <g font-size="8.8" font-weight="600" fill="#3A5A7A" text-anchor="end">
+    <text x="77" y="92">248</text>
+    <text x="77" y="198">195</text>
+    <text x="77" y="298">145</text>
+    <text x="77" y="406">90</text>
+    <text x="77" y="420" font-size="7.2" fill="#5E7A96">85</text>
+    <text x="77" y="587">0 cm</text>
+  </g>
+  <g font-size="7.2" fill="#5E7A96" text-anchor="middle">
+    <text x="48" y="141" transform="rotate(-90 48 141)">vrij 53</text>
+    <text x="48" y="244" transform="rotate(-90 48 244)">medicijn 50</text>
+    <text x="48" y="349" transform="rotate(-90 48 349)">open 55</text>
+    <text x="48" y="499" transform="rotate(-90 48 499)">toestellen 85</text>
+  </g>
+
+  <!-- ===== BREEDTEMAATLIJNEN ONDERAAN ===== -->
+  <g stroke="#3A5A7A" stroke-width="0.9">
+    <line x1="115" y1="612" x2="765" y2="612"/>
+    <line x1="115" y1="600" x2="115" y2="618"/>
+    <line x1="225" y1="600" x2="225" y2="618"/>
+    <line x1="305" y1="600" x2="305" y2="618"/>
+    <line x1="431.4" y1="600" x2="431.4" y2="618"/>
+    <line x1="557.8" y1="600" x2="557.8" y2="618"/>
+    <line x1="565" y1="600" x2="565" y2="618"/>
+    <line x1="759" y1="600" x2="759" y2="618"/>
+    <line x1="765" y1="600" x2="765" y2="618"/>
+  </g>
+  <g font-size="8.4" font-weight="600" fill="#3A5A7A" text-anchor="middle">
+    <text x="170" y="626">55 cm</text>
+    <text x="170" y="636" font-size="7" font-weight="400">hoek links 55d</text>
+
+    <text x="265" y="626">40 cm</text>
+    <text x="265" y="636" font-size="7" font-weight="400">open hoek</text>
+
+    <text x="431.4" y="626">126,4 cm</text>
+    <text x="431.4" y="636" font-size="7" font-weight="400">droogkast + wasmachine</text>
+
+    <text x="561.4" y="626" font-size="6.8">3,6</text>
+
+    <text x="662" y="626">97 cm</text>
+    <text x="662" y="636" font-size="7.1" font-weight="400">garagedeur (82 vrij)</text>
+
+    <text x="774" y="626" text-anchor="start">3*</text>
+  </g>
+
+  <text x="115" y="70" text-anchor="start" font-size="8.6" font-weight="700" fill="#7A6E60">← BLINDE MUUR (y = 0)</text>
+  <text x="765" y="70" text-anchor="end" font-size="8.6" font-weight="700" fill="#7A6E60">KEUKENMUUR (y = 325) →</text>
+
+  <!-- ===== COMPACTE KLEURENPALET-LEGENDE ===== -->
+  <g transform="translate(80,652)" font-size="8.6" fill="#4A4036">
+    <rect x="0" y="0" width="720" height="62" rx="8" fill="#FFFFFF" stroke="#D6CCBC"/>
+    <rect x="14" y="13" width="15" height="12" rx="2" fill="#ABA895" stroke="#73705E"/><text x="34" y="23">Natural Sage (NCS S3005-G80Y)</text>
+    <rect x="226" y="13" width="15" height="12" rx="2" fill="#C5A27A" stroke="#7D5E3C"/><text x="246" y="23">Essential Oak Naturel</text>
+    <rect x="394" y="13" width="15" height="12" rx="2" fill="#C6A45B" stroke="#8C6F32"/><text x="414" y="23">Pure messing / beslag</text>
+    <rect x="556" y="13" width="15" height="12" rx="2" fill="#E6DCCB" stroke="#C4B6A4"/><text x="576" y="23">Zandbeige (#E6DCCB)</text>
+
+    <rect x="14" y="36" width="15" height="12" rx="2" fill="#DCD6C9" stroke="#73705E"/><text x="34" y="46">Open L-hoekkast (2 schappen, geen deur)</text>
+    <rect x="272" y="36" width="15" height="12" rx="2" fill="#9E9B88" fill-opacity="0.28" stroke="#73705E" stroke-dasharray="3,2"/><text x="292" y="46">Voorgrond hoek links (55d, H 90)</text>
+    <text x="492" y="46" font-size="7.9" fill="#7A6E60">Som: 95+126,4+3,6+97+3=325 (*6 in 328)</text>
+  </g>
+</svg>

@@ -1,0 +1,226 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 920" width="760" height="920" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <!-- Schaal: 1 cm = 2 px. Binnenmaat ruimte 208,5 x 325 cm -> 417 x 650 px, oorsprong binnenhoek Buitenmuur/Blinde muur op (120,100) -->
+  <defs>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#7D5E3C" stroke-width="1.2"/>
+    </pattern>
+    <marker id="diagArrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#3A5A7A"/>
+    </marker>
+  </defs>
+
+  <rect width="760" height="920" fill="#FBF8F3"/>
+  <text x="329" y="30" text-anchor="middle" font-size="17.5" font-weight="700" fill="#2E2D24">Finale Versie: "Natural Sage &amp; Essential Oak Naturel"</text>
+  <text x="329" y="49" text-anchor="middle" font-size="9.9" fill="#6A5F53">Bovenaanzicht · 1 cm = 2 px · 208,5×325 cm · open L-hoekkast (2 schappen, geen deuren) · Pure messing · medicijnkast 124×20×50</text>
+
+  <!-- Vloer (warm greige basis #EFE8DC) -->
+  <rect x="120" y="100" width="417" height="650" fill="#EFE8DC"/>
+
+  <!-- Tegelraster 60x60 cm (120x120 px) recht raster als schaalreferentie -->
+  <g stroke="#DDD4C5" stroke-width="0.9" opacity="0.9">
+    <line x1="240" y1="100" x2="240" y2="750"/>
+    <line x1="360" y1="100" x2="360" y2="750"/>
+    <line x1="480" y1="100" x2="480" y2="750"/>
+    <line x1="120" y1="220" x2="537" y2="220"/>
+    <line x1="120" y1="340" x2="537" y2="340"/>
+    <line x1="120" y1="460" x2="537" y2="460"/>
+    <line x1="120" y1="580" x2="537" y2="580"/>
+    <line x1="120" y1="700" x2="537" y2="700"/>
+  </g>
+
+  <!-- ===== 1. HOGE KAST NAAST HOEKKAST (x = 0..80 cm, y = 0..55 cm -> X=120..280, Y=100..210, 2 deuren à 40 cm, Pure messing) ===== -->
+  <rect x="120" y="100" width="160" height="110" fill="#ABA895" stroke="#73705E" stroke-width="1.5"/>
+  <line x1="200" y1="100" x2="200" y2="210" stroke="#73705E" stroke-width="1.1"/>
+  <!-- 2 Pure messing handgrepen (20 cm verticaal, bovenaanzicht profiel op voorrand Y=210) -->
+  <rect x="192" y="209" width="4" height="4.5" rx="1" fill="#C6A45B" stroke="#8C6F32" stroke-width="0.6"/>
+  <rect x="204" y="209" width="4" height="4.5" rx="1" fill="#C6A45B" stroke="#8C6F32" stroke-width="0.6"/>
+  <text x="200" y="141" text-anchor="middle" font-size="8.8" font-weight="700" fill="#2E2D24">HOGE KAST</text>
+  <text x="200" y="154" text-anchor="middle" font-size="7.6" fill="#454337">80×55 · H 248</text>
+  <text x="200" y="166" text-anchor="middle" font-size="6.8" fill="#454337">2 deuren (2×40)</text>
+  <text x="200" y="177" text-anchor="middle" font-size="6.4" font-weight="600" fill="#7D5E3C">Pure messing grepen</text>
+
+  <!-- ===== 2. OPEN L-VORMIGE HOEKKAST ZONDER DEUREN (Links: 128,5×55, Rechts: 95×65, H 90, 2 schappen) ===== -->
+  <polygon points="280,100 537,100 537,290 407,290 407,210 280,210" fill="#C5A27A" stroke="#7D5E3C" stroke-width="1.5"/>
+
+  <!-- Gestippelde open voorranden (géén deuren, 2 schappen!) -->
+  <line x1="280" y1="210" x2="407" y2="210" stroke="#73705E" stroke-width="2.2" stroke-dasharray="4,2.5"/>
+  <line x1="407" y1="210" x2="407" y2="290" stroke="#73705E" stroke-width="2.2" stroke-dasharray="4,2.5"/>
+  <text x="343.5" y="222" text-anchor="middle" font-size="6.3" font-weight="700" fill="#2E2D24">63,5 open · 2 schappen</text>
+  <text x="398" y="250" text-anchor="middle" font-size="6.1" font-weight="700" fill="#2E2D24" transform="rotate(-90 398 250)">40 open</text>
+
+  <!-- 2 zwevende Essential Oak Naturel planken (105 cm = 210 px -> X=303..513) -->
+  <rect x="303" y="103" width="210" height="14" fill="none" stroke="#FBF8F3" stroke-width="0.9" stroke-dasharray="3,2" opacity="0.92"/>
+  <!-- Enkele bronzen/messing handdoekstang onder onderste plank (60 cm = 120 px -> X=348..468) -->
+  <line x1="348" y1="122" x2="468" y2="122" stroke="#C6A45B" stroke-width="2.6" stroke-linecap="round"/>
+
+  <!-- Labels open L-hoekkast -->
+  <text x="415" y="155" text-anchor="middle" font-size="8.4" font-weight="700" fill="#FBF8F3">OPEN L-HOEKKAST</text>
+  <text x="415" y="167" text-anchor="middle" font-size="7.1" font-weight="600" fill="#F5F1E8">Links 128,5×55 · Rechts 95×65</text>
+  <text x="415" y="179" text-anchor="middle" font-size="6.8" fill="#F5F1E8">H 90 · 2 schappen · géén deuren</text>
+  <text x="415" y="191" text-anchor="middle" font-size="6.1" fill="#F5F1E8">planken 105 · stang 60</text>
+
+  <!-- Compact eiken pegboard op Garagemuur (y 26..70 -> Y 152..240) -->
+  <line x1="518" y1="152" x2="518" y2="240" stroke="#7D5E3C" stroke-width="2" stroke-dasharray="3,2"/>
+  <text x="511" y="196" text-anchor="end" font-size="6.1" fill="#FBF8F3" transform="rotate(-90 511 196)">pegboard</text>
+
+  <!-- ===== 3. LAGE WASKAST GARAGEMUUR (B 126,4 × H 90 × D 65 -> X=407..537, Y=290..542.8) ===== -->
+  <rect x="407" y="290" width="130" height="252.8" fill="#ABA895" stroke="#73705E" stroke-width="1.5"/>
+  <!-- Technische ruimte / leidingzone 5 cm (x 203,5..208,5 -> X=527..537) -->
+  <rect x="527" y="290" width="10" height="252.8" fill="url(#hatch)" stroke="#7D5E3C" stroke-width="0.9"/>
+
+  <!-- Droogkast (y 95..158,2 -> Y=290..416.4) -->
+  <rect x="411" y="294" width="112" height="118.4" fill="#F6F4F0" stroke="#73705E" stroke-width="1.2"/>
+  <circle cx="467" cy="353.2" r="28" fill="#FFFFFF" stroke="#6E665E" stroke-width="1.3"/>
+  <circle cx="467" cy="353.2" r="22" fill="none" stroke="#B8ADA1" stroke-width="0.8" stroke-dasharray="2,2"/>
+  <text x="467" y="349" text-anchor="middle" font-size="8.6" font-weight="700" fill="#2E2D24">DROOGKAST</text>
+  <text x="467" y="361" text-anchor="middle" font-size="6.8" fill="#454337">vloerniveau</text>
+
+  <!-- Wasmachine (y 158,2..221,4 -> Y=416.4..542.8) -->
+  <rect x="411" y="420.4" width="112" height="118.4" fill="#F6F4F0" stroke="#73705E" stroke-width="1.2"/>
+  <circle cx="467" cy="479.6" r="28" fill="#FFFFFF" stroke="#6E665E" stroke-width="1.3"/>
+  <circle cx="467" cy="479.6" r="22" fill="none" stroke="#B8ADA1" stroke-width="0.8" stroke-dasharray="2,2"/>
+  <text x="467" y="475" text-anchor="middle" font-size="8.6" font-weight="700" fill="#2E2D24">WASMACHINE</text>
+  <text x="467" y="487" text-anchor="middle" font-size="6.8" fill="#454337">vloerniveau</text>
+
+  <!-- Scheidingslijn tussen droogkast & wasmachine -->
+  <line x1="407" y1="416.4" x2="527" y2="416.4" stroke="#73705E" stroke-width="1.4"/>
+
+  <!-- ===== 4. MEDICIJNKAST (B 124 × H 50 × D 20, H 145–195, gecentreerd op y=96,2..220,2 -> X=497..537, Y=292.4..540.4) ===== -->
+  <rect x="497" y="292.4" width="40" height="248" fill="#2E2D24" fill-opacity="0.10" stroke="#2E2D24" stroke-width="1.4" stroke-dasharray="5,3"/>
+  <line x1="497" y1="375.1" x2="537" y2="375.1" stroke="#2E2D24" stroke-width="0.8" stroke-dasharray="2,2" opacity="0.55"/>
+  <line x1="497" y1="457.7" x2="537" y2="457.7" stroke="#2E2D24" stroke-width="0.8" stroke-dasharray="2,2" opacity="0.55"/>
+  <text x="507" y="416" text-anchor="middle" font-size="5.9" font-weight="700" fill="#2E2D24" transform="rotate(90 507 416)">medicijnkast 124×20×50 (H 145–195 · 3d)</text>
+
+  <!-- Voetregel lage waskast -->
+  <rect x="409" y="525" width="116" height="14" rx="3" fill="#9E9B88" opacity="0.96"/>
+  <text x="467" y="534.5" text-anchor="middle" font-size="5.9" font-weight="700" fill="#2E2D24">waskast 126,4×65 · H 90</text>
+
+  <!-- Vrije wand y 221,4..225 (3,6 cm = 7,2 px) -->
+  <text x="530" y="549" text-anchor="end" font-size="5.7" font-weight="600" fill="#6E6256">3,6</text>
+
+  <!-- ===== 5. VRIJSTAANDE KAST BUITENMUUR (B 80 × H 248 × D 50 -> X=120..220, Y=510..670, 2 deuren, Pure messing) ===== -->
+  <rect x="120" y="510" width="100" height="160" fill="#ABA895" stroke="#73705E" stroke-width="1.5"/>
+  <line x1="120" y1="590" x2="220" y2="590" stroke="#73705E" stroke-width="1.1"/>
+  <!-- 2 Pure messing handgrepen op voorrand X=220 -->
+  <rect x="219" y="582" width="4.5" height="4" rx="1" fill="#C6A45B" stroke="#8C6F32" stroke-width="0.6"/>
+  <rect x="219" y="594" width="4.5" height="4" rx="1" fill="#C6A45B" stroke="#8C6F32" stroke-width="0.6"/>
+  <text x="168" y="548" text-anchor="middle" font-size="8.4" font-weight="700" fill="#2E2D24">VRIJSTAAND</text>
+  <text x="168" y="560" text-anchor="middle" font-size="7.5" fill="#454337">80×50 · H 248</text>
+  <text x="168" y="572" text-anchor="middle" font-size="6.4" fill="#454337">voorraad</text>
+  <text x="168" y="618" text-anchor="middle" font-size="7.4" font-weight="700" fill="#2E2D24">2 deuren (2×40)</text>
+  <text x="168" y="630" text-anchor="middle" font-size="6.3" font-weight="600" fill="#7D5E3C">Pure messing</text>
+  <text x="168" y="641" text-anchor="middle" font-size="6.3" fill="#454337">huishoud</text>
+
+  <!-- Open kast te behouden: 40 langs Buitenmuur (y 285-325) x 60 diep (x 0-60) -->
+  <rect x="120" y="670" width="120" height="80" fill="#F3E6C9" stroke="#A9773E" stroke-width="1.5"/>
+  <text x="180" y="705" text-anchor="middle" font-size="9.5" font-weight="700" fill="#6B4A26">OPEN KAST</text>
+  <text x="180" y="718" text-anchor="middle" font-size="8.3" fill="#6B4A26">(behouden) 40×60</text>
+
+  <!-- ===== MUREN ===== -->
+  <g fill="#5A5046">
+    <rect x="105" y="85" width="447" height="15"/>
+    <rect x="105" y="85" width="15" height="141"/>
+    <rect x="105" y="434" width="15" height="331"/>
+    <rect x="105" y="750" width="135" height="15"/>
+    <rect x="433" y="750" width="119" height="15"/>
+    <rect x="537" y="85" width="15" height="465"/>
+    <rect x="537" y="744" width="15" height="21"/>
+  </g>
+  <!-- Deurstijlen / kozijnen -->
+  <g fill="#9A8F80">
+    <rect x="240" y="750" width="15" height="15"/><rect x="418" y="750" width="15" height="15"/>
+    <rect x="537" y="550" width="15" height="15"/><rect x="537" y="729" width="15" height="15"/>
+  </g>
+
+  <!-- ===== DEUREN ===== -->
+  <line x1="120" y1="226" x2="120" y2="434" stroke="#C9B79C" stroke-width="2"/>
+  <path d="M120,434 A208,208 0 0 0 328,226" fill="none" stroke="#C47A5A" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <line x1="120" y1="226" x2="328" y2="226" stroke="#C47A5A" stroke-width="4" stroke-linecap="round"/>
+  <text x="235" y="294" text-anchor="middle" font-size="9.5" font-weight="700" fill="#8C4A30">BUITENDEUR 104</text>
+  <text x="235" y="306" text-anchor="middle" font-size="8.2" fill="#8C4A30">enkel glas, Essential Oak kader</text>
+  <text x="235" y="317" text-anchor="middle" font-size="7.6" fill="#8C4A30">8 vrij (55d) · vloerstopper</text>
+
+  <path d="M418,750 A164,164 0 0 0 254,586" fill="none" stroke="#C47A5A" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <line x1="254" y1="750" x2="254" y2="586" stroke="#C47A5A" stroke-width="4" stroke-linecap="round"/>
+  <text x="331" y="706" text-anchor="middle" font-size="9.2" font-weight="700" fill="#8C4A30">KEUKENDEUR 82</text>
+
+  <path d="M537,565 A164,164 0 0 0 373,729" fill="none" stroke="#C47A5A" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <line x1="537" y1="729" x2="373" y2="729" stroke="#C47A5A" stroke-width="4" stroke-linecap="round"/>
+  <text x="467" y="660" text-anchor="middle" font-size="9.2" font-weight="700" fill="#8C4A30">GARAGEDEUR 82</text>
+
+  <!-- ===== TECHNIEK ===== -->
+  <rect x="531" y="362" width="6" height="18" fill="#3A7CA5"/>
+  <text x="548" y="376" font-size="7.8" fill="#3A7CA5" transform="rotate(90 548 376)">water</text>
+  <rect x="531" y="403" width="6" height="14" fill="#9C7A4E"/>
+  <text x="548" y="415" font-size="7.8" fill="#7A5E35" transform="rotate(90 548 415)">elektra</text>
+  <circle cx="114" cy="442" r="5" fill="#F7E7A1" stroke="#B08A1E" stroke-width="1.2"/>
+  <text x="128" y="446" font-size="8" fill="#7A5E10">schakelaar</text>
+  <circle cx="328.5" cy="425" r="9" fill="#FFF3D1" stroke="#C49A3A" stroke-width="1.4"/>
+  <line x1="321.5" y1="418" x2="335.5" y2="432" stroke="#C49A3A" stroke-width="1.2"/>
+  <line x1="335.5" y1="418" x2="321.5" y2="432" stroke="#C49A3A" stroke-width="1.2"/>
+  <text x="328.5" y="447" text-anchor="middle" font-size="8" fill="#8C6A20">plafondlicht</text>
+
+  <!-- ===== VRIJE BREEDTES & SPELINGEN ===== -->
+  <line x1="120" y1="468" x2="407" y2="468" stroke="#6E6256" stroke-width="1" stroke-dasharray="2,3"/>
+  <text x="263.5" y="463" text-anchor="middle" font-size="8.4" fill="#4A4036">vrije breedte 143,5 cm (~2,4 tegels)</text>
+
+  <line x1="407" y1="517" x2="220" y2="517" stroke="#3A5A7A" stroke-width="1.5" stroke-dasharray="4,3" marker-start="url(#diagArrow)" marker-end="url(#diagArrow)"/>
+  <rect x="275" y="509" width="78" height="16" rx="4" fill="#FBF8F3" opacity="0.94"/>
+  <text x="314" y="520" text-anchor="middle" font-size="7.6" font-weight="700" fill="#3A5A7A">doorgang 93,5 cm</text>
+
+  <line x1="132" y1="210" x2="132" y2="226" stroke="#3A5A7A" stroke-width="1"/>
+  <text x="137" y="220" font-size="6.4" font-weight="600" fill="#3A5A7A">8 vrij</text>
+
+  <line x1="220" y1="628" x2="254" y2="628" stroke="#3A5A7A" stroke-width="1"/>
+  <text x="237" y="623" text-anchor="middle" font-size="6.8" font-weight="700" fill="#3A5A7A">17</text>
+
+  <!-- ===== MUURNAMEN ===== -->
+  <g font-size="13" font-weight="700" fill="#7A6E60" letter-spacing="2" text-anchor="middle">
+    <text x="328.5" y="76">BLINDE MUUR 208,5</text>
+    <text x="328.5" y="788">KEUKENMUUR 208,5</text>
+    <text x="64" y="425" transform="rotate(-90 64 425)">BUITENMUUR 325</text>
+    <text x="574" y="425" transform="rotate(90 574 425)">GARAGEMUUR 325</text>
+  </g>
+
+  <!-- ===== MATEN ===== -->
+  <g font-size="8.4" fill="#3A5A7A" text-anchor="middle">
+    <line x1="120" y1="64" x2="537" y2="64" stroke="#3A5A7A" stroke-width="0.8"/>
+    <text x="200" y="61">80 (hoge kast 55d)</text>
+    <text x="408.5" y="61">128,5 (open hoekkast links 55d)</text>
+
+    <line x1="90" y1="100" x2="90" y2="750" stroke="#3A5A7A" stroke-width="0.8"/>
+    <g text-anchor="end">
+      <text x="86" y="158">55</text>
+      <text x="86" y="220">8</text>
+      <text x="86" y="333">104</text>
+      <text x="86" y="474">38</text>
+      <text x="86" y="592">80</text>
+      <text x="86" y="714">40</text>
+    </g>
+
+    <line x1="604" y1="100" x2="604" y2="750" stroke="#3A5A7A" stroke-width="0.8"/>
+    <text x="616" y="105" text-anchor="start">0</text>
+    <text x="616" y="195" text-anchor="start">open hoek 0–95 (95)</text>
+    <text x="616" y="416" text-anchor="start">waskast 95–221,4 (126,4)</text>
+    <text x="616" y="547" text-anchor="start">vrij 3,6</text>
+    <text x="616" y="650" text-anchor="start">garagedeur 225–322</text>
+    <text x="616" y="748" text-anchor="start">325 (3 eind*)</text>
+  </g>
+
+  <!-- ===== LEGENDE ===== -->
+  <g transform="translate(55,820)" font-size="8.8" fill="#4A4036">
+    <rect x="0" y="0" width="650" height="88" rx="8" fill="#FFFFFF" stroke="#D6CCBC"/>
+    <rect x="14" y="12" width="16" height="12" fill="#ABA895" stroke="#73705E"/><text x="36" y="22">Natural Sage (NCS S3005-G80Y)</text>
+    <rect x="218" y="12" width="16" height="12" fill="#C5A27A" stroke="#7D5E3C"/><text x="240" y="22">Essential Oak Naturel</text>
+    <rect x="384" y="12" width="16" height="12" fill="#C6A45B" stroke="#8C6F32"/><text x="406" y="22">Pure greep messing (20 cm)</text>
+    <rect x="556" y="12" width="16" height="12" fill="url(#hatch)" stroke="#7D5E3C"/><text x="577" y="22">5 cm leiding</text>
+
+    <rect x="14" y="34" width="16" height="12" fill="#F3E6C9" stroke="#A9773E"/><text x="36" y="44">Te behouden open kast (40×60)</text>
+    <rect x="218" y="34" width="16" height="12" fill="#2E2D24" fill-opacity="0.12" stroke="#2E2D24" stroke-dasharray="3,2"/><text x="240" y="44">Medicijnkast 124×20×50 (greeploos, 3d)</text>
+    <line x1="468" y1="40" x2="484" y2="40" stroke="#73705E" stroke-width="2" stroke-dasharray="4,2"/><text x="490" y="44">Open hoek (2 schappen)</text>
+
+    <line x1="14" y1="60" x2="30" y2="60" stroke="#C47A5A" stroke-width="1.8" stroke-dasharray="4,3"/><text x="36" y="64">Deurzwaai (#C47A5A)</text>
+    <text x="180" y="64" font-size="8.2" fill="#4A4036">Blinde muur: 80 + 128,5 = 208,5 cm · Buitenmuur: 55 + 8 + 104 + 38 + 80 + 40 = 325 cm</text>
+    <text x="14" y="80" font-size="8.1" fill="#7A6E60">Garagemuur: 95 + 126,4 + 3,6 + 97 + 3 = 325 cm. Wasmachine &amp; droger op vloerniveau (H 90). *6 cm in deursom 328 cm.</text>
+  </g>
+</svg>

@@ -1,0 +1,1202 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Berging &amp; Wasplaats 2027 — Fase 3: Maatkasten Online (4 varianten)</title>
+  <style>
+    :root {
+      --bg: #F6F1E9;
+      --bg-soft: #EFE8DC;
+      --card: #FFFFFF;
+      --ink: #2F2923;
+      --ink-muted: #6A5F53;
+      --border: #E2D8C8;
+      --accent-silver: #8592A3;
+      --accent-sage: #ABA895;
+      --accent-ind: #909A8F;
+      --accent-shadow: #51503E;
+      --accent-walnut: #7A5438;
+      --accent-terra: #B96B4B;
+      --accent-oak: #BC8F5F;
+      --shadow: 0 10px 30px rgba(47, 41, 35, 0.08);
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent-walnut); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      max-width: 1460px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Shared top navigation bar */
+    .phase-nav {
+      background: rgba(246, 241, 233, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 200;
+    }
+
+    .phase-nav-inner {
+      max-width: 1460px;
+      margin: 0 auto;
+      padding: 10px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .nav-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-size: 12.5px;
+      font-weight: 600;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .nav-tab:hover {
+      background: var(--bg-soft);
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+
+    .nav-tab.active {
+      background: #2F2923;
+      border-color: #2F2923;
+      color: #FBF8F3;
+    }
+
+    header {
+      background: linear-gradient(135deg, #EFE6DA 0%, #FBF8F3 55%, #E7EDF0 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 36px 0 28px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent-terra);
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(28px, 3.8vw, 42px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0;
+      max-width: 920px;
+      font-size: 15.5px;
+      color: var(--ink-muted);
+    }
+
+    .facts-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .fact {
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 15px;
+    }
+
+    .fact-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    .fact-value {
+      font-size: 15px;
+      font-weight: 700;
+      margin-top: 3px;
+    }
+
+    .fact-note {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .quick-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .pill:hover {
+      text-decoration: none;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(47, 41, 35, 0.08);
+    }
+
+    .pill-accent {
+      background: #2F2923;
+      border-color: #2F2923;
+      color: #FBF8F3;
+    }
+
+    .pill-accent:hover {
+      background: #463C33;
+      border-color: #463C33;
+      color: #FFFFFF;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+      border: 1px solid rgba(0, 0, 0, 0.15);
+    }
+
+    main { padding: 34px 0 60px; }
+
+    .group-head {
+      margin: 8px 0 16px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .group-head.second { margin-top: 40px; }
+
+    .group-head h2 {
+      margin: 0;
+      font-size: 22px;
+      letter-spacing: -0.015em;
+    }
+
+    .group-head p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--ink-muted);
+    }
+
+    .group-tag {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: #2F2923;
+      color: #FBF8F3;
+      margin-right: 8px;
+      vertical-align: middle;
+    }
+
+    .group-tag.alt-b {
+      background: #E8D5B7;
+      color: #4A3826;
+    }
+
+    /* 2-column grid for each Fase 3 group */
+    .alternatives-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (max-width: 960px) {
+      .alternatives-grid { grid-template-columns: 1fr; }
+    }
+
+    .alt-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      scroll-margin-top: 84px;
+    }
+
+    .alt-header {
+      padding: 20px 22px 14px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .alt-badge {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 7px;
+    }
+
+    .badge-1 { background: #E1E7EE; color: #2D3D4E; }
+    .badge-2 { background: #EAE9E0; color: #3C3A2C; }
+    .badge-3 { background: #E2E7E1; color: #2F3C30; }
+    .badge-4 { background: #E0DFD5; color: #2E2D1F; }
+
+    .alt-header h3 {
+      margin: 0 0 3px;
+      font-size: 20px;
+      letter-spacing: -0.015em;
+    }
+
+    .alt-subtitle {
+      margin: 0;
+      font-size: 12.8px;
+      color: var(--ink-muted);
+    }
+
+    .btn-fiche {
+      display: inline-flex;
+      align-items: center;
+      padding: 7px 11px;
+      border-radius: 9px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .btn-fiche:hover { background: #E5DBCB; text-decoration: none; }
+
+    .gallery-box {
+      padding: 15px 22px 12px;
+      background: #FBF8F3;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-frame {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #EFE8DC;
+      aspect-ratio: 3 / 2;
+      cursor: zoom-in;
+      border: 1px solid var(--border);
+    }
+
+    .hero-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+
+    .hero-frame:hover img { transform: scale(1.015); }
+
+    .hero-caption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 22px 12px 8px;
+      background: linear-gradient(to top, rgba(32, 26, 20, 0.8), transparent);
+      color: #FFFBF5;
+      font-size: 11.4px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .zoom-hint {
+      font-size: 10px;
+      background: rgba(255, 255, 255, 0.24);
+      padding: 2px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .alt-body { padding: 16px 22px 22px; }
+
+    .summary {
+      margin: 0 0 12px;
+      font-size: 13.5px;
+      color: #463D34;
+    }
+
+    .section-title {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.085em;
+      color: var(--ink-muted);
+      font-weight: 700;
+      margin: 15px 0 8px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .section-title::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    .mko-stalen {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    @media (max-width: 520px) {
+      .mko-stalen { grid-template-columns: 1fr; }
+    }
+
+    .staal-btn {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 9px;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      background: #FCF9F5;
+      cursor: pointer;
+      text-align: left;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .staal-btn:hover { background: #F4EDE2; border-color: #CBBBA5; }
+
+    .staal-img {
+      width: 40px;
+      height: 40px;
+      border-radius: 7px;
+      object-fit: cover;
+      border: 1px solid rgba(0, 0, 0, 0.15);
+      flex-shrink: 0;
+    }
+
+    .staal-role {
+      font-size: 9.8px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-muted);
+    }
+
+    .staal-name {
+      font-size: 12.6px;
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .staal-code {
+      font-size: 10px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      color: var(--ink-muted);
+    }
+
+    ul.clean-list {
+      margin: 0;
+      padding-left: 17px;
+      font-size: 12.8px;
+    }
+
+    ul.clean-list li { margin-bottom: 4px; }
+
+    .card-ctas {
+      margin-top: 15px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .cta-btn {
+      flex: 1 1 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 12px;
+      border-radius: 10px;
+      background: #2F2923;
+      border: 1px solid #2F2923;
+      color: #FBF8F3;
+      font-size: 12.2px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .cta-btn:hover { background: #463C33; border-color: #463C33; color: #FFFFFF; text-decoration: none; }
+
+    .cta-btn.secondary {
+      background: #FCF6EC;
+      border-color: #E8D5B7;
+      color: var(--ink);
+    }
+
+    .cta-btn.secondary:hover { background: #F5EBD9; }
+
+    .comparison-section {
+      margin-top: 40px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .comparison-head {
+      padding: 20px 24px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .comparison-head h2 { margin: 0 0 4px; font-size: 21px; }
+    .comparison-head p { margin: 0; font-size: 13.5px; color: var(--ink-muted); }
+
+    .table-wrap { overflow-x: auto; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      min-width: 860px;
+    }
+
+    th, td {
+      padding: 12px 16px;
+      border-bottom: 1px solid #EDE5D8;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    thead th {
+      background: #FBF8F3;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--ink-muted);
+      font-weight: 700;
+    }
+
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover td { background: #FCF9F4; }
+    td.crit { font-weight: 700; width: 18%; color: var(--ink); }
+
+    .chip-dot {
+      display: inline-block;
+      width: 11px;
+      height: 11px;
+      border-radius: 50%;
+      border: 1px solid rgba(0, 0, 0, 0.18);
+      vertical-align: -1px;
+      margin-right: 5px;
+    }
+
+    .info-box {
+      margin-top: 22px;
+      padding: 16px 20px;
+      background: #EEF3F6;
+      border: 1px solid #CEDAE2;
+      border-left: 4px solid #6E8BA0;
+      border-radius: 12px;
+      font-size: 13.3px;
+      color: #2C3E4A;
+    }
+
+    .note-box {
+      margin-top: 14px;
+      padding: 15px 20px;
+      background: #FCF6EC;
+      border: 1px solid #E8D5B7;
+      border-left: 4px solid var(--accent-oak);
+      border-radius: 12px;
+      font-size: 13.2px;
+      color: #4F4235;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 20px 0 34px;
+      font-size: 12.2px;
+      color: var(--ink-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(24, 20, 16, 0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      padding: 24px;
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lb-inner {
+      max-width: min(1240px, 95vw);
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .lb-media {
+      max-width: 100%;
+      max-height: 78vh;
+      border-radius: 10px;
+      background: #FFFFFF;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    }
+
+    .lb-caption {
+      color: #F3ECE2;
+      font-size: 13.5px;
+      text-align: center;
+      max-width: 900px;
+    }
+
+    .lb-counter { color: #C7B9A5; font-size: 12px; margin-left: 8px; }
+
+    .lb-btn {
+      position: fixed;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #FFFFFF;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      font-size: 22px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lb-btn:hover { background: rgba(255, 255, 255, 0.28); }
+    .lb-close { top: 20px; right: 20px; font-size: 24px; }
+    .lb-prev { left: 20px; top: 50%; transform: translateY(-50%); }
+    .lb-next { right: 20px; top: 50%; transform: translateY(-50%); }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: #2F2923;
+      color: #FBF8F3;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 1200;
+    }
+
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+
+  <nav class="phase-nav" aria-label="Hoofdnavigatie">
+    <div class="phase-nav-inner">
+      <div class="brand">Berging &amp; Wasplaats 2027</div>
+      <div class="nav-tabs">
+        <a class="nav-tab" href="index.html">Finale versie</a>
+        <a class="nav-tab active" href="fase-3.html">Fase 3 &middot; MKO (4)</a>
+        <a class="nav-tab" href="fase-2.html">Fase 2 &middot; Selectie (3)</a>
+        <a class="nav-tab" href="fase-1.html">Fase 1 &middot; Brainstorming (8)</a>
+        <a class="nav-tab" href="kleuren.html">Kleurenkeuze &middot; Maatkasten Online (24)</a>
+        <a class="nav-tab" href="album.html">Foto- &amp; planalbum (34)</a>
+      </div>
+    </div>
+  </nav>
+
+  <header>
+    <div class="container">
+      <div class="eyebrow">Berging / Wasplaats 2027 &middot; Fase 3 Maatkasten Online</div>
+      <h1>4 uitvoerbare varianten met echte Maatkasten Online kleuren</h1>
+      <p class="subtitle">
+        Gebaseerd op <strong>Fase 2 &middot; Alternatief 1</strong> (medicijnkast <code>50h</code>) en
+        <strong>Fase 2 &middot; Alternatief 3</strong> (medicijnkast <code>40h</code>), aangepast aan de
+        technische aandachtspunten uit <a href="maadkastenonline.md"><strong>maadkastenonline.md</strong></a>:
+        <strong>4 losse MKO-modules + los hoekpaneel + extern doorlopend werkblad</strong>,
+        <strong>3 verticale draaideuren</strong> op de medicijnkast en <strong>officiële Unilin-decors</strong>.
+      </p>
+
+      <div class="facts-bar">
+        <div class="fact">
+          <div class="fact-label">Binnenmaat ruimte</div>
+          <div class="fact-value">209 &times; 325 cm</div>
+          <div class="fact-note">Plafond 248 cm &middot; meet na (325 vs 328)</div>
+        </div>
+        <div class="fact">
+          <div class="fact-label">Fase 3 varianten</div>
+          <div class="fact-value">4 MKO-kleursets</div>
+          <div class="fact-note">2 dichtstbijzijnde + 2 tweede varianten</div>
+        </div>
+        <div class="fact">
+          <div class="fact-label">Opbouw per variant</div>
+          <div class="fact-value">4 losse MKO-modules</div>
+          <div class="fact-note">+ 16 cm hoekpaneel &amp; extern werkblad</div>
+        </div>
+        <div class="fact">
+          <div class="fact-label">Medicijnkast</div>
+          <div class="fact-value">3 verticale draaideuren</div>
+          <div class="fact-note">134 &times; 20d &times; 50h / 40h (Push-to-open)</div>
+        </div>
+        <div class="fact">
+          <div class="fact-label">Hoekaansluiting</div>
+          <div class="fact-value">16 cm gesloten paneel</div>
+          <div class="fact-note">Of open nis voor 15 cm uittrekrekje</div>
+        </div>
+      </div>
+
+      <div class="quick-nav">
+        <a class="pill pill-accent" href="maadkastenonline.md">Aandachtspunten &amp; modulelijst (MD) &rarr;</a>
+        <a class="pill" href="kleuren.html">Alle 24 MKO-kleuren &rarr;</a>
+        <a class="pill" href="#alternatief-1"><span class="dot" style="background:#8592A3;"></span> Alt 1: Silver Blue</a>
+        <a class="pill" href="#alternatief-2"><span class="dot" style="background:#ABA895;"></span> Alt 2: Natural Sage</a>
+        <a class="pill" href="#alternatief-3"><span class="dot" style="background:#909A8F;"></span> Alt 3: Industrial Green</a>
+        <a class="pill" href="#alternatief-4"><span class="dot" style="background:#51503E;"></span> Alt 4: Green Shadow</a>
+        <a class="pill" href="fase-2.html">Vergelijk met Fase 2 &rarr;</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- GROEP A: DICHTSTBIJZIJNDE KLEUREN -->
+    <div class="group-head">
+      <h2><span class="group-tag">Groep A</span> Dichtstbijzijnde Maatkasten Online kleuren (#1 matches)</h2>
+      <p>De twee officiële kleurcombinaties die het dichtst bij Fase 2 Alt 1 en Alt 3 aanleunen.</p>
+    </div>
+
+    <section class="alternatives-grid">
+
+      <!-- FASE 3 - ALT 1 -->
+      <article class="alt-card" id="alternatief-1">
+        <div class="alt-header">
+          <div>
+            <span class="alt-badge badge-1">Fase 3 &middot; Alternatief 1</span>
+            <h3>Silver Blue &amp; Atlas Oak</h3>
+            <p class="alt-subtitle">Basis Fase 2 Alt 1 &middot; 3&times;45 (60d) &middot; medicijnkast <strong>20d &times; 50h</strong> (H&nbsp;145–195)</p>
+          </div>
+          <a class="btn-fiche" href="fase-3/alternatief-1/fiche.md">Fiche &rarr;</a>
+        </div>
+
+        <div class="gallery-box">
+          <div class="hero-frame" data-alt="1" role="button" tabindex="0" aria-label="Open afbeelding op volledig scherm">
+            <img src="fase-3/alternatief-1/impressie-1.png" alt="Fase 3 Alternatief 1 — Silver Blue & Atlas Oak">
+            <div class="hero-caption">
+              <span>Silver Blue + Atlas Oak &middot; 3 draaideuren (50h) &amp; 16 cm hoekpaneel</span>
+              <span class="zoom-hint">Grootbeeld</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="alt-body">
+          <p class="summary">
+            De dichtstbijzijnde vertaling van <strong>Fase 2 Alt&nbsp;1 (mistblauw &amp; essen)</strong> in het MKO-gamma:
+            gedempt blauwgrijs <strong>Silver Blue</strong> met licht, rustig <strong>Atlas Oak</strong>.
+            Symmetrisch <code>53&nbsp;cm</code> open kalkzand-muur boven en onder de hogere medicijnkast.
+          </p>
+
+          <div class="section-title">Officiële MKO-stalen (klik om hex te kopiëren)</div>
+          <div class="mko-stalen">
+            <button type="button" class="staal-btn" data-copy="#8592A3">
+              <img class="staal-img" src="kleuren/stalen/silver-blue.jpg" alt="Silver Blue">
+              <div>
+                <div class="staal-role">Kasten &amp; paneel</div>
+                <div class="staal-name">Silver Blue</div>
+                <div class="staal-code">S4010-R90B &middot; ~#8592A3</div>
+              </div>
+            </button>
+            <button type="button" class="staal-btn" data-copy="#CBAF91">
+              <img class="staal-img" src="kleuren/stalen/atlas-oak.jpg" alt="Atlas Oak">
+              <div>
+                <div class="staal-role">Blad &amp; hout</div>
+                <div class="staal-name">Atlas Oak</div>
+                <div class="staal-code">Houtdecor &middot; ~#CBAF91</div>
+              </div>
+            </button>
+          </div>
+
+          <div class="section-title">MKO-modules (4 los + extern)</div>
+          <ul class="clean-list">
+            <li><strong>1. Blinde muur:</strong> Draaideurkast <code>138–140 &times; 60 &times; 248</code> (<code>3&times;45</code>, Push-to-open).</li>
+            <li><strong>2. Waszone:</strong> Lage wasmachinekast <code>~134 &times; 65 &times; 86,4/90</code> (zonder eigen blad).</li>
+            <li><strong>3. Medicijnkast:</strong> Plafondkast <code>134 &times; 20 &times; 50</code> (<strong>3 verticale draaideuren</strong>, geen LED).</li>
+            <li><strong>4. Buitenmuur:</strong> Draaideurkast <code>78–80 &times; 50 &times; 248</code> (2 deuren + paslat).</li>
+            <li><strong>Hoek + blad:</strong> Los <code>16&nbsp;cm</code> paneel + doorlopend blad <code>210 &times; 65–71</code>.</li>
+          </ul>
+
+          <div class="card-ctas">
+            <a class="cta-btn" href="https://www.maatkastenonline.be/nl/gratis-kleurstalen?samples=Silver%20Blue,Atlas%20Oak" target="_blank" rel="noopener">Gratis stalen Silver Blue + Atlas Oak &nearr;</a>
+            <a class="cta-btn secondary" href="fase-3/alternatief-1/fiche.md">Volledige fiche &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- FASE 3 - ALT 2 -->
+      <article class="alt-card" id="alternatief-2">
+        <div class="alt-header">
+          <div>
+            <span class="alt-badge badge-2">Fase 3 &middot; Alternatief 2</span>
+            <h3>Natural Sage &amp; Essential Oak Naturel</h3>
+            <p class="alt-subtitle">Basis Fase 2 Alt 3 &middot; 3&times;45 (60d) &middot; medicijnkast <strong>20d &times; 40h</strong> (H&nbsp;160–200)</p>
+          </div>
+          <a class="btn-fiche" href="fase-3/alternatief-2/fiche.md">Fiche &rarr;</a>
+        </div>
+
+        <div class="gallery-box">
+          <div class="hero-frame" data-alt="2" role="button" tabindex="0" aria-label="Open afbeelding op volledig scherm">
+            <img src="fase-3/alternatief-2/impressie-1.png" alt="Fase 3 Alternatief 2 — Natural Sage & Essential Oak Naturel">
+            <div class="hero-caption">
+              <span>Natural Sage + Essential Oak Naturel &middot; 3 draaideuren (40h) &amp; 16 cm hoekpaneel</span>
+              <span class="zoom-hint">Grootbeeld</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="alt-body">
+          <p class="summary">
+            De dichtstbijzijnde warme match voor <strong>Fase 2 Alt&nbsp;3 (licht saliegroen &amp; eik)</strong>:
+            zacht licht <strong>Natural Sage</strong> (<em>Nieuw</em> bij MKO) met warm <strong>Essential Oak Naturel</strong>.
+            Extra slanke medicijnkast op exact de <strong>minimumhoogte van <code>40&nbsp;cm</code></strong> bij MKO.
+          </p>
+
+          <div class="section-title">Officiële MKO-stalen (klik om hex te kopiëren)</div>
+          <div class="mko-stalen">
+            <button type="button" class="staal-btn" data-copy="#ABA895">
+              <img class="staal-img" src="kleuren/stalen/natural-sage.jpg" alt="Natural Sage">
+              <div>
+                <div class="staal-role">Kasten &amp; paneel</div>
+                <div class="staal-name">Natural Sage</div>
+                <div class="staal-code">S3005-G80Y &middot; ~#ABA895</div>
+              </div>
+            </button>
+            <button type="button" class="staal-btn" data-copy="#C5A27A">
+              <img class="staal-img" src="kleuren/stalen/essential-oak-naturel.jpg" alt="Essential Oak Naturel">
+              <div>
+                <div class="staal-role">Blad &amp; hout</div>
+                <div class="staal-name">Essential Oak Naturel</div>
+                <div class="staal-code">Houtdecor &middot; ~#C5A27A</div>
+              </div>
+            </button>
+          </div>
+
+          <div class="section-title">MKO-modules (4 los + extern)</div>
+          <ul class="clean-list">
+            <li><strong>1. Blinde muur:</strong> Draaideurkast <code>138–140 &times; 60 &times; 248</code> (<code>3&times;45</code>, Push-to-open).</li>
+            <li><strong>2. Waszone:</strong> Lage wasmachinekast <code>~134 &times; 65 &times; 86,4/90</code> (zonder eigen blad).</li>
+            <li><strong>3. Medicijnkast:</strong> Plafondkast <code>134 &times; 20 &times; 40</code> (<strong>3 verticale draaideuren</strong>, min. hoogte).</li>
+            <li><strong>4. Buitenmuur:</strong> Draaideurkast <code>78–80 &times; 50 &times; 248</code> (2 deuren + paslat).</li>
+            <li><strong>Hoek + blad:</strong> Los <code>16&nbsp;cm</code> paneel + doorlopend blad <code>210 &times; 65–71</code>.</li>
+          </ul>
+
+          <div class="card-ctas">
+            <a class="cta-btn" href="https://www.maatkastenonline.be/nl/gratis-kleurstalen?samples=Natural%20Sage,Essential%20Oak%20Naturel" target="_blank" rel="noopener">Gratis stalen Natural Sage + Essential Oak &nearr;</a>
+            <a class="cta-btn secondary" href="fase-3/alternatief-2/fiche.md">Volledige fiche &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- GROEP B: TWEEDE KLEURVARIANT -->
+    <div class="group-head second">
+      <h2><span class="group-tag alt-b">Groep B</span> Tweede kleurvariant (andere Maatkasten Online kleuren)</h2>
+      <p>Alternatieve combinaties met dezelfde uitvoerbare modules: koeler grijsgroen en dieper olijfgroen.</p>
+    </div>
+
+    <section class="alternatives-grid">
+
+      <!-- FASE 3 - ALT 3 -->
+      <article class="alt-card" id="alternatief-3">
+        <div class="alt-header">
+          <div>
+            <span class="alt-badge badge-3">Fase 3 &middot; Alternatief 3</span>
+            <h3>Industrial Green &amp; Essential Oak Naturel</h3>
+            <p class="alt-subtitle">Basis Fase 2 Alt 1 &middot; 3&times;45 (60d) &middot; medicijnkast <strong>20d &times; 50h</strong> (H&nbsp;145–195)</p>
+          </div>
+          <a class="btn-fiche" href="fase-3/alternatief-3/fiche.md">Fiche &rarr;</a>
+        </div>
+
+        <div class="gallery-box">
+          <div class="hero-frame" data-alt="3" role="button" tabindex="0" aria-label="Open afbeelding op volledig scherm">
+            <img src="fase-3/alternatief-3/impressie-1.png" alt="Fase 3 Alternatief 3 — Industrial Green & Essential Oak Naturel">
+            <div class="hero-caption">
+              <span>Industrial Green + Essential Oak Naturel &middot; 3 draaideuren (50h) &amp; 16 cm hoekpaneel</span>
+              <span class="zoom-hint">Grootbeeld</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="alt-body">
+          <p class="summary">
+            Tweede kleurvariant op <strong>Fase 2 Alt&nbsp;1 (medicijnkast <code>50h</code>)</strong>:
+            zacht koel grijsgroen <strong>Industrial Green</strong> gecombineerd met het iets warmere
+            <strong>Essential Oak Naturel</strong> voor een rustige, evenwichtige uitstraling bij daglicht.
+          </p>
+
+          <div class="section-title">Officiële MKO-stalen (klik om hex te kopiëren)</div>
+          <div class="mko-stalen">
+            <button type="button" class="staal-btn" data-copy="#909A8F">
+              <img class="staal-img" src="kleuren/stalen/industrial-green.jpg" alt="Industrial Green">
+              <div>
+                <div class="staal-role">Kasten &amp; paneel</div>
+                <div class="staal-name">Industrial Green</div>
+                <div class="staal-code">S3010-G10Y &middot; ~#909A8F</div>
+              </div>
+            </button>
+            <button type="button" class="staal-btn" data-copy="#C5A27A">
+              <img class="staal-img" src="kleuren/stalen/essential-oak-naturel.jpg" alt="Essential Oak Naturel">
+              <div>
+                <div class="staal-role">Blad &amp; hout</div>
+                <div class="staal-name">Essential Oak Naturel</div>
+                <div class="staal-code">Houtdecor &middot; ~#C5A27A</div>
+              </div>
+            </button>
+          </div>
+
+          <div class="section-title">MKO-modules (4 los + extern)</div>
+          <ul class="clean-list">
+            <li><strong>1. Blinde muur:</strong> Draaideurkast <code>138–140 &times; 60 &times; 248</code> (<code>3&times;45</code>, Push-to-open).</li>
+            <li><strong>2. Waszone:</strong> Lage wasmachinekast <code>~134 &times; 65 &times; 86,4/90</code> (zonder eigen blad).</li>
+            <li><strong>3. Medicijnkast:</strong> Plafondkast <code>134 &times; 20 &times; 50</code> (<strong>3 verticale draaideuren</strong>, geen LED).</li>
+            <li><strong>4. Buitenmuur:</strong> Draaideurkast <code>78–80 &times; 50 &times; 248</code> (2 deuren + paslat).</li>
+            <li><strong>Hoek + blad:</strong> Los <code>16&nbsp;cm</code> paneel + doorlopend blad <code>210 &times; 65–71</code>.</li>
+          </ul>
+
+          <div class="card-ctas">
+            <a class="cta-btn" href="https://www.maatkastenonline.be/nl/gratis-kleurstalen?samples=Industrial%20Green,Essential%20Oak%20Naturel" target="_blank" rel="noopener">Gratis stalen Industrial Green + Essential Oak &nearr;</a>
+            <a class="cta-btn secondary" href="fase-3/alternatief-3/fiche.md">Volledige fiche &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- FASE 3 - ALT 4 -->
+      <article class="alt-card" id="alternatief-4">
+        <div class="alt-header">
+          <div>
+            <span class="alt-badge badge-4">Fase 3 &middot; Alternatief 4</span>
+            <h3>Green Shadow &amp; Atlas Oak</h3>
+            <p class="alt-subtitle">Basis Fase 2 Alt 3 &middot; 3&times;45 (60d) &middot; medicijnkast <strong>20d &times; 40h</strong> (H&nbsp;160–200)</p>
+          </div>
+          <a class="btn-fiche" href="fase-3/alternatief-4/fiche.md">Fiche &rarr;</a>
+        </div>
+
+        <div class="gallery-box">
+          <div class="hero-frame" data-alt="4" role="button" tabindex="0" aria-label="Open afbeelding op volledig scherm">
+            <img src="fase-3/alternatief-4/impressie-1.png" alt="Fase 3 Alternatief 4 — Green Shadow & Atlas Oak">
+            <div class="hero-caption">
+              <span>Green Shadow + Atlas Oak &middot; 3 draaideuren (40h) &amp; 16 cm hoekpaneel</span>
+              <span class="zoom-hint">Grootbeeld</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="alt-body">
+          <p class="summary">
+            Tweede kleurvariant op <strong>Fase 2 Alt&nbsp;3 (medicijnkast <code>40h</code>)</strong>:
+            diep warm olijfgroen <strong>Green Shadow</strong> in mooi contrast met helder licht
+            <strong>Atlas Oak</strong> zodat de ruimte fris en licht blijft.
+          </p>
+
+          <div class="section-title">Officiële MKO-stalen (klik om hex te kopiëren)</div>
+          <div class="mko-stalen">
+            <button type="button" class="staal-btn" data-copy="#51503E">
+              <img class="staal-img" src="kleuren/stalen/green-shadow.jpg" alt="Green Shadow">
+              <div>
+                <div class="staal-role">Kasten &amp; paneel</div>
+                <div class="staal-name">Green Shadow</div>
+                <div class="staal-code">S 6010-G70Y &middot; ~#51503E</div>
+              </div>
+            </button>
+            <button type="button" class="staal-btn" data-copy="#CBAF91">
+              <img class="staal-img" src="kleuren/stalen/atlas-oak.jpg" alt="Atlas Oak">
+              <div>
+                <div class="staal-role">Blad &amp; hout</div>
+                <div class="staal-name">Atlas Oak</div>
+                <div class="staal-code">Houtdecor &middot; ~#CBAF91</div>
+              </div>
+            </button>
+          </div>
+
+          <div class="section-title">MKO-modules (4 los + extern)</div>
+          <ul class="clean-list">
+            <li><strong>1. Blinde muur:</strong> Draaideurkast <code>138–140 &times; 60 &times; 248</code> (<code>3&times;45</code>, Push-to-open).</li>
+            <li><strong>2. Waszone:</strong> Lage wasmachinekast <code>~134 &times; 65 &times; 86,4/90</code> (zonder eigen blad).</li>
+            <li><strong>3. Medicijnkast:</strong> Plafondkast <code>134 &times; 20 &times; 40</code> (<strong>3 verticale draaideuren</strong>, min. hoogte).</li>
+            <li><strong>4. Buitenmuur:</strong> Draaideurkast <code>78–80 &times; 50 &times; 248</code> (2 deuren + paslat).</li>
+            <li><strong>Hoek + blad:</strong> Los <code>16&nbsp;cm</code> paneel + doorlopend blad <code>210 &times; 65–71</code>.</li>
+          </ul>
+
+          <div class="card-ctas">
+            <a class="cta-btn" href="https://www.maatkastenonline.be/nl/gratis-kleurstalen?samples=Green%20Shadow,Atlas%20Oak" target="_blank" rel="noopener">Gratis stalen Green Shadow + Atlas Oak &nearr;</a>
+            <a class="cta-btn secondary" href="fase-3/alternatief-4/fiche.md">Volledige fiche &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- VERGELIJKINGSTABEL -->
+    <section class="comparison-section">
+      <div class="comparison-head">
+        <h2>Overzicht &amp; vergelijking van de 4 Fase 3 varianten</h2>
+        <p>Identieke uitvoerbare Maatkasten Online module-opbouw; enkel de kleurcombinatie en medicijnkasthoogte verschillen.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Kenmerk</th>
+              <th>Alt 1 (Groep A)</th>
+              <th>Alt 2 (Groep A)</th>
+              <th>Alt 3 (Groep B)</th>
+              <th>Alt 4 (Groep B)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="crit">Basisontwerp</td>
+              <td>Fase 2 &middot; Alt 1</td>
+              <td>Fase 2 &middot; Alt 3</td>
+              <td>Fase 2 &middot; Alt 1</td>
+              <td>Fase 2 &middot; Alt 3</td>
+            </tr>
+            <tr>
+              <td class="crit">Kastkleur (MKO)</td>
+              <td><span class="chip-dot" style="background:#8592A3;"></span><strong>Silver Blue</strong><br><code>NCS S4010-R90B</code></td>
+              <td><span class="chip-dot" style="background:#ABA895;"></span><strong>Natural Sage</strong><br><code>NCS S3005-G80Y</code></td>
+              <td><span class="chip-dot" style="background:#909A8F;"></span><strong>Industrial Green</strong><br><code>NCS S3010-G10Y</code></td>
+              <td><span class="chip-dot" style="background:#51503E;"></span><strong>Green Shadow</strong><br><code>NCS S 6010-G70Y</code></td>
+            </tr>
+            <tr>
+              <td class="crit">Houtdecor / blad</td>
+              <td><span class="chip-dot" style="background:#CBAF91;"></span><strong>Atlas Oak</strong></td>
+              <td><span class="chip-dot" style="background:#C5A27A;"></span><strong>Essential Oak Naturel</strong></td>
+              <td><span class="chip-dot" style="background:#C5A27A;"></span><strong>Essential Oak Naturel</strong></td>
+              <td><span class="chip-dot" style="background:#CBAF91;"></span><strong>Atlas Oak</strong></td>
+            </tr>
+            <tr>
+              <td class="crit">Medicijnkast</td>
+              <td><code>134 &times; 20 &times; 50 cm</code><br>H 145–195 (<code>53/53</code> vrij)</td>
+              <td><code>134 &times; 20 &times; 40 cm</code><br>H 160–200 (<code>68/48</code> vrij)</td>
+              <td><code>134 &times; 20 &times; 50 cm</code><br>H 145–195 (<code>53/53</code> vrij)</td>
+              <td><code>134 &times; 20 &times; 40 cm</code><br>H 160–200 (<code>68/48</code> vrij)</td>
+            </tr>
+            <tr>
+              <td class="crit">Deuren medicijnkast</td>
+              <td colspan="4">3 verticale greeploze Push-to-open draaideuren (&agrave; ~<code>44,7 cm</code>), géén klepdeuren, géén LED</td>
+            </tr>
+            <tr>
+              <td class="crit">Hoek &amp; werkblad</td>
+              <td colspan="4">Gesloten <code>16 cm</code> hoekpaneel in kastkleur (of los <code>15 cm</code> uittrekrekje) + doorlopend blad <code>210 &times; 65–71 cm</code> (extern of losse MKO-offerte <code>36 mm</code>)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <div class="info-box">
+      <strong>Aandachtspunten vóór bestelling bij Maatkasten Online:</strong>
+      Lees <a href="maadkastenonline.md"><strong>maadkastenonline.md</strong></a> voor het volledige technische overzicht:
+      vaste diepte <code>65 cm</code> van de MKO-wasmodule, standaard <code>5 cm</code> zijpaslat, krappe binnendiepte bij <code>18 cm</code> (vandaar aanbeveling <code>20 cm</code>),
+      optie <strong>overschilderbaar MDF</strong> (enige optie voor ingefreesde grepen of exacte eigen lakkleur), en de <strong>4 concrete vragen</strong> om vooraf naar <code>info@maatkastenonline.be</code> te mailen.
+    </div>
+
+    <div class="note-box">
+      <strong>Maatvoering &amp; proefstalen:</strong>
+      Meet vóór bestelling elke wand op 3 plaatsen (Regel van 3) en los het verschil tussen <strong>325&nbsp;cm en 328&nbsp;cm</strong> op met een lasermeter.
+      Beoordeel gratis fysieke stalen altijd in het daglicht van de glazen buitendeur — zie ook de <a href="kleuren.html"><strong>24 officiële decors</strong></a> en de eerdere <a href="fase-2.html"><strong>Fase 2-selectie</strong></a>.
+    </div>
+
+    <footer>
+      <div>Berging / Wasplaats Ontwerp 2027 &middot; Gepubliceerde galerij op GitHub Pages (<code>docs/</code>)</div>
+      <div>Bron: <code>github.com/IvanBelis/berging2027</code> (branch <code>main</code> / <code>/docs</code>)</div>
+    </footer>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Afbeelding op volledig scherm">
+    <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Sluiten">&times;</button>
+    <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="Vorige afbeelding">&#8249;</button>
+    <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Volgende afbeelding">&#8250;</button>
+    <div class="lb-inner">
+      <img class="lb-media" id="lb-img" src="" alt="">
+      <div class="lb-caption">
+        <span id="lb-text"></span>
+        <span class="lb-counter" id="lb-counter"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const LB_ITEMS = [
+      { alt: "1", src: "fase-3/alternatief-1/impressie-1.png", caption: "Fase 3 · Alternatief 1 — Silver Blue (NCS S4010-R90B) & Atlas Oak · basis F2 Alt 1 (medicijnkast 20d×50h, 3 draaideuren)" },
+      { alt: "2", src: "fase-3/alternatief-2/impressie-1.png", caption: "Fase 3 · Alternatief 2 — Natural Sage (NCS S3005-G80Y) & Essential Oak Naturel · basis F2 Alt 3 (medicijnkast 20d×40h, 3 draaideuren)" },
+      { alt: "3", src: "fase-3/alternatief-3/impressie-1.png", caption: "Fase 3 · Alternatief 3 — Industrial Green (NCS S3010-G10Y) & Essential Oak Naturel · basis F2 Alt 1 (medicijnkast 20d×50h, 3 draaideuren)" },
+      { alt: "4", src: "fase-3/alternatief-4/impressie-1.png", caption: "Fase 3 · Alternatief 4 — Green Shadow (NCS S 6010-G70Y) & Atlas Oak · basis F2 Alt 3 (medicijnkast 20d×40h, 3 draaideuren)" }
+    ];
+
+    const lightbox = document.getElementById("lightbox");
+    const lbImg = document.getElementById("lb-img");
+    const lbText = document.getElementById("lb-text");
+    const lbCounter = document.getElementById("lb-counter");
+    let lbIdx = 0;
+
+    function openLightbox(idx) {
+      lbIdx = idx;
+      updateLightbox();
+      lightbox.classList.add("open");
+    }
+
+    function closeLightbox() { lightbox.classList.remove("open"); }
+
+    function updateLightbox() {
+      const item = LB_ITEMS[lbIdx];
+      lbImg.src = item.src;
+      lbImg.alt = item.caption;
+      lbText.textContent = item.caption;
+      lbCounter.textContent = "(" + (lbIdx + 1) + " / " + LB_ITEMS.length + ")";
+    }
+
+    function stepLightbox(delta) {
+      lbIdx = (lbIdx + delta + LB_ITEMS.length) % LB_ITEMS.length;
+      updateLightbox();
+    }
+
+    document.querySelectorAll(".hero-frame").forEach((frame) => {
+      const idx = LB_ITEMS.findIndex((it) => it.alt === frame.dataset.alt);
+      frame.addEventListener("click", () => openLightbox(idx >= 0 ? idx : 0));
+      frame.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openLightbox(idx >= 0 ? idx : 0);
+        }
+      });
+    });
+
+    document.getElementById("lb-close").addEventListener("click", closeLightbox);
+    document.getElementById("lb-prev").addEventListener("click", () => stepLightbox(-1));
+    document.getElementById("lb-next").addEventListener("click", () => stepLightbox(1));
+    lightbox.addEventListener("click", (e) => { if (e.target === lightbox) closeLightbox(); });
+
+    document.addEventListener("keydown", (e) => {
+      if (!lightbox.classList.contains("open")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft") stepLightbox(-1);
+      if (e.key === "ArrowRight") stepLightbox(1);
+    });
+
+    const toast = document.getElementById("toast");
+    let toastTimer = null;
+
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 1800);
+    }
+
+    document.querySelectorAll("[data-copy]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const val = btn.dataset.copy;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(val).then(() => showToast("Gekopieerd: " + val)).catch(() => showToast("Kleurcode: " + val));
+        } else {
+          showToast("Kleurcode: " + val);
+        }
+      });
+    });
+  </script>
+</body>
+</html>

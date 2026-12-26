@@ -4,9 +4,9 @@
 
 - **Oriëntatie (zoals op de plattegrond in `Berging 2D.drawio`):**
 - 
-  - **Boven op plan — Blinde muur** : `209 cm`, volledig gesloten muur.
+  - **Boven op plan — Blinde muur** : `208,5 cm`, volledig gesloten muur.
 
-  - **Onder op plan — Keukenmuur**: `209 cm`, met deur naar de keuken.
+  - **Onder op plan — Keukenmuur**: `208,5 cm`, met deur naar de keuken.
 
   - **Links op plan — Buitenmuur** : `325 cm`, met buitendeur (glazen deur).
 
@@ -16,7 +16,7 @@
 
 | Onderdeel | Afmeting | Opmerking |
 | --- | --- | --- |
-| Breedte berging (Blinde muur & Keukenmuur) | 209 |
+| Breedte berging (Blinde muur & Keukenmuur) | 208,5 | Definitief nagemeten voor finale kasten (`80 + 128,5 = 208,5 cm`) |
 | Lengte / diepte berging (Buitenmuur & Garagemuur) | 325 |  |
 | Hoogte plafond | 248 |
 | Vloeropbouw / hoogteverschil drempel | 0.5 cm | Tegelvloer |

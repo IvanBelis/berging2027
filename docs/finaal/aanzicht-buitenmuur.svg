@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 730" width="880" height="730" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <!-- Schaal: 1 cm = 2 px. Buitenmuur 325 x 248 cm -> 650 x 496 px. Gezien vanuit de ruimte: Links = y=325 (Keukenmuur) op X=115, Rechts = y=0 (Blinde muur) op X=765. Plafond Y=88, Vloer Y=584. -->
+  <defs>
+    <linearGradient id="gardenGlass" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCE8EC"/>
+      <stop offset="55%" stop-color="#EBF2EC"/>
+      <stop offset="100%" stop-color="#C8D6C3"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="880" height="730" fill="#FBF8F3"/>
+  <text x="440" y="32" text-anchor="middle" font-size="18" font-weight="700" fill="#2E2D24">Finale Versie: Vooraanzicht Buitenmuur</text>
+  <text x="440" y="52" text-anchor="middle" font-size="10.2" fill="#6A5F53">Gezien vanuit de berging · 1 cm = 2 px · 325 × 248 cm · vrijstaande Natural Sage kast 80×50 (Pure messing) · Essential Oak deurkader</text>
+
+  <!-- Plafond, wand & vloer -->
+  <rect x="115" y="74" width="650" height="14" fill="#F5F1E8" stroke="#D8D0C4" stroke-width="0.8"/>
+  <rect x="115" y="88" width="650" height="496" fill="#E6DCCB" stroke="#BFB4A6" stroke-width="1"/>
+  <rect x="115" y="584" width="650" height="12" fill="#CFC6B8" stroke="#B3A593" stroke-width="0.9"/>
+  <g stroke="#B4AA9B" stroke-width="0.9">
+    <line x1="235" y1="584" x2="235" y2="596"/>
+    <line x1="355" y1="584" x2="355" y2="596"/>
+    <line x1="475" y1="584" x2="475" y2="596"/>
+    <line x1="595" y1="584" x2="595" y2="596"/>
+    <line x1="715" y1="584" x2="715" y2="596"/>
+  </g>
+
+  <!-- ===== 1. BESTAANDE OPEN KAST (y = 285..325 = 40 cm -> X = 115..195, diep 60, H 248) ===== -->
+  <g>
+    <rect x="115" y="88" width="80" height="496" fill="#F3E6C9" stroke="#A9773E" stroke-width="1.4"/>
+    <g stroke="#A9773E" stroke-width="2">
+      <line x1="117" y1="168" x2="193" y2="168"/>
+      <line x1="117" y1="248" x2="193" y2="248"/>
+      <line x1="117" y1="328" x2="193" y2="328"/>
+      <line x1="117" y1="408" x2="193" y2="408"/>
+      <line x1="117" y1="488" x2="193" y2="488"/>
+    </g>
+    <rect x="125" y="136" width="38" height="31" rx="2" fill="#E3D2B2" stroke="#A9773E" stroke-width="0.7"/>
+    <rect x="142" y="218" width="40" height="29" rx="2" fill="#D9C4A0" stroke="#A9773E" stroke-width="0.7"/>
+    <rect x="124" y="302" width="22" height="25" rx="2" fill="#C47A5A" opacity="0.72"/>
+    <rect x="150" y="298" width="26" height="29" rx="2" fill="#E6DCCB" stroke="#B6A898" stroke-width="0.7"/>
+    <rect x="126" y="376" width="46" height="31" rx="2" fill="#CFC6B8" stroke="#9C8F7E" stroke-width="0.7"/>
+    <rect x="126" y="454" width="54" height="33" rx="2" fill="#D9C4A0" stroke="#A9773E" stroke-width="0.7"/>
+    <rect x="124" y="534" width="58" height="48" rx="2" fill="#E3D2B2" stroke="#A9773E" stroke-width="0.7"/>
+    <text x="155" y="122" text-anchor="middle" font-size="7.6" font-weight="700" fill="#6B4A26">OPEN KAST</text>
+    <text x="155" y="132" text-anchor="middle" font-size="6.4" fill="#6B4A26">(behouden)</text>
+  </g>
+
+  <!-- ===== 2. VRIJSTAANDE NATURAL SAGE KAST (y = 205..285 = 80 cm -> X = 195..355, D 50, H 248, Pure messing) ===== -->
+  <g>
+    <rect x="195" y="88" width="80" height="480" fill="#ABA895" stroke="#73705E" stroke-width="1.4"/>
+    <rect x="275" y="88" width="80" height="480" fill="#ABA895" stroke="#73705E" stroke-width="1.4"/>
+    <rect x="195" y="568" width="160" height="16" fill="#94917E" stroke="#73705E" stroke-width="1"/>
+    <line x1="195" y1="90" x2="355" y2="90" stroke="#73705E" stroke-width="1.2" opacity="0.45"/>
+    <rect x="274" y="88" width="2" height="480" fill="#73705E" opacity="0.55"/>
+
+    <!-- 2 Pure handgrepen in messing (20 cm = 40 px verticaal, Y = 344..384) -->
+    <rect x="266" y="344" width="4" height="40" rx="1.4" fill="#C6A45B" stroke="#8C6F32" stroke-width="0.7"/>
+    <rect x="280" y="344" width="4" height="40" rx="1.4" fill="#C6A45B" stroke="#8C6F32" stroke-width="0.7"/>
+    <line x1="268" y1="348" x2="268" y2="380" stroke="#E5CC89" stroke-width="0.8" opacity="0.8"/>
+    <line x1="282" y1="348" x2="282" y2="380" stroke="#E5CC89" stroke-width="0.8" opacity="0.8"/>
+
+    <text x="275" y="216" text-anchor="middle" font-size="9" font-weight="700" fill="#2E2D24">VRIJSTAANDE KAST</text>
+    <text x="275" y="230" text-anchor="middle" font-size="7.6" fill="#454337">80×50 cm · H 248</text>
+    <text x="275" y="242" text-anchor="middle" font-size="7.1" fill="#454337">2 deuren (2×40 cm)</text>
+    <text x="275" y="255" text-anchor="middle" font-size="6.4" font-weight="600" fill="#7D5E3C">Pure grepen messing</text>
+    <text x="275" y="405" text-anchor="middle" font-size="6.1" fill="#454337">voorraad &amp; huishoud</text>
+  </g>
+
+  <!-- ===== 3. VRIJE WAND (y = 167..205 = 38 cm -> X = 355..431) + SCHAKELAAR ===== -->
+  <text x="393" y="295" text-anchor="middle" font-size="7.8" fill="#7A6E60">38 cm vrije wand</text>
+  <rect x="415" y="366" width="14" height="16" rx="2" fill="#F7F3EC" stroke="#8C7E6A" stroke-width="1"/>
+  <rect x="418" y="370" width="8" height="8" rx="1" fill="#E6DCCB" stroke="#9C8E7A" stroke-width="0.7"/>
+  <text x="422" y="394" text-anchor="end" font-size="6.4" fill="#6E6256">schakelaar (H 105)</text>
+
+  <!-- ===== 4. ENKELE GLAZEN BUITENDEUR (y = 63..167 = 104 cm -> X = 431..639, H 210 -> Y = 164..584) ===== -->
+  <g>
+    <rect x="431" y="164" width="208" height="420" fill="#C5A27A" stroke="#7D5E3C" stroke-width="1.5"/>
+    <rect x="449" y="182" width="172" height="366" fill="url(#gardenGlass)" stroke="#7D5E3C" stroke-width="1.2"/>
+    <path d="M460,210 L515,182 H538 L460,234 Z" fill="#FFFFFF" opacity="0.35"/>
+    <path d="M475,548 Q510,505 565,512 Q595,500 621,520 V548 Z" fill="#9CAE92" opacity="0.35"/>
+    <rect x="449" y="548" width="172" height="36" fill="#C5A27A" stroke="#7D5E3C" stroke-width="1"/>
+    <rect x="625" y="206" width="6" height="18" rx="1" fill="#C6A45B"/>
+    <rect x="625" y="366" width="6" height="18" rx="1" fill="#C6A45B"/>
+    <rect x="625" y="520" width="6" height="18" rx="1" fill="#C6A45B"/>
+    <circle cx="443" cy="374" r="5" fill="#C6A45B" stroke="#8C6F32" stroke-width="0.8"/>
+    <rect x="441" y="371.5" width="22" height="5" rx="2" fill="#C6A45B" stroke="#8C6F32" stroke-width="0.7"/>
+    <circle cx="443" cy="389" r="3.2" fill="#C6A45B" stroke="#8C6F32" stroke-width="0.6"/>
+    <text x="535" y="346" text-anchor="middle" font-size="10.5" font-weight="700" fill="#4E6150" letter-spacing="0.8">BUITENDEUR</text>
+    <text x="535" y="361" text-anchor="middle" font-size="8.4" fill="#5A6C5C">104 cm · enkel glas</text>
+    <text x="535" y="374" text-anchor="middle" font-size="7.4" fill="#5A6C5C">Essential Oak Naturel kader</text>
+  </g>
+
+  <!-- ===== 5. VRIJE WAND (y = 55..63 = 8 cm -> X = 639..655) ===== -->
+  <text x="647" y="360" text-anchor="middle" font-size="6.2" font-weight="600" fill="#7A6E60" transform="rotate(-90 647 360)">8 cm vrij</text>
+
+  <!-- ===== 6. ZIJPANEEL HOGE KAST BLINDE MUUR (y = 0..55 = 55 cm -> X = 655..765) ===== -->
+  <g>
+    <rect x="655" y="88" width="110" height="480" fill="#9E9B88" stroke="#73705E" stroke-width="1.4"/>
+    <rect x="655" y="568" width="110" height="16" fill="#94917E" stroke="#73705E" stroke-width="1"/>
+    <text x="710" y="318" text-anchor="middle" font-size="8.2" font-weight="700" fill="#2E2D24">ZIJPANEEL</text>
+    <text x="710" y="331" text-anchor="middle" font-size="7.4" fill="#454337">hoge kast</text>
+    <text x="710" y="342" text-anchor="middle" font-size="7.2" fill="#454337">55 cm diep</text>
+  </g>
+
+  <!-- ===== HOOGTEMAATLIJNEN LINKS ===== -->
+  <g stroke="#3A5A7A" stroke-width="0.9">
+    <line x1="88" y1="88" x2="88" y2="584"/>
+    <line x1="82" y1="88" x2="112" y2="88"/>
+    <line x1="82" y1="164" x2="112" y2="164" stroke-dasharray="2,2"/>
+    <line x1="82" y1="374" x2="112" y2="374" stroke-dasharray="2,2"/>
+    <line x1="82" y1="584" x2="112" y2="584"/>
+  </g>
+  <g font-size="8.8" font-weight="600" fill="#3A5A7A" text-anchor="end">
+    <text x="77" y="92">248</text>
+    <text x="77" y="168">210</text>
+    <text x="77" y="378">105</text>
+    <text x="77" y="587">0 cm</text>
+  </g>
+
+  <!-- ===== BREEDTEMAATLIJNEN ONDERAAN ===== -->
+  <g stroke="#3A5A7A" stroke-width="0.9">
+    <line x1="115" y1="612" x2="765" y2="612"/>
+    <line x1="115" y1="600" x2="115" y2="618"/>
+    <line x1="195" y1="600" x2="195" y2="618"/>
+    <line x1="355" y1="600" x2="355" y2="618"/>
+    <line x1="431" y1="600" x2="431" y2="618"/>
+    <line x1="639" y1="600" x2="639" y2="618"/>
+    <line x1="655" y1="600" x2="655" y2="618"/>
+    <line x1="765" y1="600" x2="765" y2="618"/>
+  </g>
+  <g font-size="8.4" font-weight="600" fill="#3A5A7A" text-anchor="middle">
+    <text x="155" y="626">40 cm</text>
+    <text x="155" y="636" font-size="7" font-weight="400">open kast</text>
+    <text x="275" y="626">80 cm</text>
+    <text x="275" y="636" font-size="7" font-weight="400">vrijstaand (50d)</text>
+    <text x="393" y="626">38</text>
+    <text x="393" y="636" font-size="7" font-weight="400">vrij</text>
+    <text x="535" y="626">104 cm</text>
+    <text x="535" y="636" font-size="7" font-weight="400">buitendeur</text>
+    <text x="647" y="626" font-size="7">8</text>
+    <text x="710" y="626">55 cm</text>
+    <text x="710" y="636" font-size="7" font-weight="400">zijwand</text>
+  </g>
+
+  <text x="115" y="70" text-anchor="start" font-size="8.6" font-weight="700" fill="#7A6E60">← KEUKENMUUR (y = 325)</text>
+  <text x="765" y="70" text-anchor="end" font-size="8.6" font-weight="700" fill="#7A6E60">BLINDE MUUR (y = 0) →</text>
+
+  <!-- ===== KLEURENPALET-LEGENDE ===== -->
+  <g transform="translate(80,652)" font-size="8.6" fill="#4A4036">
+    <rect x="0" y="0" width="720" height="62" rx="8" fill="#FFFFFF" stroke="#D6CCBC"/>
+    <rect x="14" y="13" width="15" height="12" rx="2" fill="#ABA895" stroke="#73705E"/><text x="34" y="23">Natural Sage (NCS S3005-G80Y)</text>
+    <rect x="226" y="13" width="15" height="12" rx="2" fill="#C5A27A" stroke="#7D5E3C"/><text x="246" y="23">Essential Oak Naturel</text>
+    <rect x="394" y="13" width="15" height="12" rx="2" fill="#C6A45B" stroke="#8C6F32"/><text x="414" y="23">Pure greep messing (20 cm)</text>
+    <rect x="576" y="13" width="15" height="12" rx="2" fill="#E6DCCB" stroke="#C4B6A4"/><text x="596" y="23">Zandbeige</text>
+
+    <rect x="14" y="36" width="15" height="12" rx="2" fill="#F3E6C9" stroke="#A9773E"/><text x="34" y="46">Te behouden open kast</text>
+    <rect x="218" y="36" width="15" height="12" rx="2" fill="#CFC6B8" stroke="#A69887"/><text x="238" y="46">Vloer 60×60 (#CFC6B8)</text>
+    <rect x="382" y="36" width="15" height="12" rx="2" fill="#F5F1E8" stroke="#CFC6BA"/><text x="402" y="46">Plafond (#F5F1E8)</text>
+    <text x="546" y="46" font-size="8" fill="#7A6E60">Som: 40+80+38+104+8+55=325</text>
+  </g>
+</svg>

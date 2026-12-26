@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Berging &amp; Wasplaats 2027 — Fase 3: Maatkasten Online (4 varianten)</title>
+  <title>Berging &amp; Wasplaats 2027 — Finale Versie (Natural Sage &amp; Essential Oak Naturel)</title>
   <style>
     :root {
       --bg: #F6F1E9;
@@ -12,13 +12,14 @@
       --ink: #2F2923;
       --ink-muted: #6A5F53;
       --border: #E2D8C8;
-      --accent-silver: #8592A3;
-      --accent-sage: #ABA895;
-      --accent-ind: #909A8F;
-      --accent-shadow: #51503E;
-      --accent-walnut: #7A5438;
-      --accent-terra: #B96B4B;
-      --accent-oak: #BC8F5F;
+      --sage: #ABA895;
+      --sage-dark: #73705E;
+      --sage-soft: #ECEBE3;
+      --oak: #C5A27A;
+      --oak-dark: #7D5E3C;
+      --walnut: #7A5438;
+      --terra: #C47A5A;
+      --bronze: #9C7A4E;
       --shadow: 0 10px 30px rgba(47, 41, 35, 0.08);
       --radius: 18px;
     }
@@ -35,8 +36,15 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    a { color: var(--accent-walnut); text-decoration: none; }
+    a { color: var(--walnut); text-decoration: none; }
     a:hover { text-decoration: underline; }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.92em;
+      background: #F3ECE2;
+      padding: 1px 5px;
+      border-radius: 5px;
+    }
 
     .container {
       max-width: 1460px;
@@ -106,9 +114,9 @@
     }
 
     header {
-      background: linear-gradient(135deg, #EFE6DA 0%, #FBF8F3 55%, #E7EDF0 100%);
+      background: linear-gradient(135deg, #ECEBE3 0%, #FBF8F3 52%, #F1E6D6 100%);
       border-bottom: 1px solid var(--border);
-      padding: 36px 0 28px;
+      padding: 36px 0 30px;
     }
 
     .eyebrow {
@@ -119,33 +127,42 @@
       font-weight: 700;
       letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: var(--accent-terra);
+      color: var(--sage-dark);
       margin-bottom: 10px;
+    }
+
+    .eyebrow-badge {
+      background: #2F2923;
+      color: #FBF8F3;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      letter-spacing: 0.08em;
     }
 
     h1 {
       margin: 0 0 10px;
-      font-size: clamp(28px, 3.8vw, 42px);
-      line-height: 1.15;
+      font-size: clamp(28px, 3.8vw, 43px);
+      line-height: 1.14;
       letter-spacing: -0.02em;
     }
 
     .subtitle {
       margin: 0;
-      max-width: 920px;
+      max-width: 940px;
       font-size: 15.5px;
       color: var(--ink-muted);
     }
 
     .facts-bar {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
       gap: 12px;
       margin-top: 22px;
     }
 
     .fact {
-      background: rgba(255, 255, 255, 0.82);
+      background: rgba(255, 255, 255, 0.86);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 12px 15px;
@@ -174,7 +191,7 @@
     .quick-nav {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
+      gap: 9px;
       margin-top: 20px;
     }
 
@@ -218,10 +235,10 @@
       border: 1px solid rgba(0, 0, 0, 0.15);
     }
 
-    main { padding: 34px 0 60px; }
+    main { padding: 34px 0 64px; }
 
-    .group-head {
-      margin: 8px 0 16px;
+    .sec-head {
+      margin: 40px 0 16px;
       display: flex;
       flex-wrap: wrap;
       align-items: baseline;
@@ -229,23 +246,24 @@
       gap: 8px;
       padding-bottom: 10px;
       border-bottom: 1px solid var(--border);
+      scroll-margin-top: 84px;
     }
 
-    .group-head.second { margin-top: 40px; }
+    .sec-head.first { margin-top: 6px; }
 
-    .group-head h2 {
+    .sec-head h2 {
       margin: 0;
       font-size: 22px;
       letter-spacing: -0.015em;
     }
 
-    .group-head p {
+    .sec-head p {
       margin: 0;
       font-size: 13.5px;
       color: var(--ink-muted);
     }
 
-    .group-tag {
+    .sec-tag {
       display: inline-block;
       font-size: 10.5px;
       font-weight: 700;
@@ -253,30 +271,26 @@
       letter-spacing: 0.08em;
       padding: 3px 9px;
       border-radius: 999px;
-      background: #2F2923;
-      color: #FBF8F3;
+      background: var(--sage-soft);
+      color: var(--sage-dark);
+      border: 1px solid #D3D1C2;
       margin-right: 8px;
       vertical-align: middle;
     }
 
-    .group-tag.alt-b {
-      background: #E8D5B7;
-      color: #4A3826;
-    }
-
-    /* 2-column grid for each Fase 3 group */
-    .alternatives-grid {
+    /* Photos grid */
+    .photos-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 24px;
-      align-items: start;
+      gap: 22px;
+      align-items: stretch;
     }
 
-    @media (max-width: 960px) {
-      .alternatives-grid { grid-template-columns: 1fr; }
+    @media (max-width: 980px) {
+      .photos-grid { grid-template-columns: 1fr; }
     }
 
-    .alt-card {
+    .card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: var(--radius);
@@ -284,11 +298,10 @@
       box-shadow: var(--shadow);
       display: flex;
       flex-direction: column;
-      scroll-margin-top: 84px;
     }
 
-    .alt-header {
-      padding: 20px 22px 14px;
+    .card-head {
+      padding: 16px 20px 12px;
       border-bottom: 1px solid var(--border);
       display: flex;
       justify-content: space-between;
@@ -296,66 +309,42 @@
       gap: 10px;
     }
 
-    .alt-badge {
-      display: inline-block;
-      font-size: 10.5px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      padding: 4px 10px;
-      border-radius: 999px;
-      margin-bottom: 7px;
+    .card-head h3 {
+      margin: 0 0 2px;
+      font-size: 17px;
+      letter-spacing: -0.01em;
     }
 
-    .badge-1 { background: #E1E7EE; color: #2D3D4E; }
-    .badge-2 { background: #EAE9E0; color: #3C3A2C; }
-    .badge-3 { background: #E2E7E1; color: #2F3C30; }
-    .badge-4 { background: #E0DFD5; color: #2E2D1F; }
-
-    .alt-header h3 {
-      margin: 0 0 3px;
-      font-size: 20px;
-      letter-spacing: -0.015em;
-    }
-
-    .alt-subtitle {
+    .card-head p {
       margin: 0;
-      font-size: 12.8px;
+      font-size: 12.6px;
       color: var(--ink-muted);
     }
 
-    .btn-fiche {
+    .status-pill {
       display: inline-flex;
       align-items: center;
-      padding: 7px 11px;
-      border-radius: 9px;
-      background: var(--bg-soft);
-      border: 1px solid var(--border);
-      color: var(--ink);
-      font-size: 12px;
-      font-weight: 600;
+      gap: 5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
       white-space: nowrap;
+      border: 1px solid #D3D1C2;
+      background: var(--sage-soft);
+      color: var(--sage-dark);
     }
 
-    .btn-fiche:hover { background: #E5DBCB; text-decoration: none; }
-
-    .gallery-box {
-      padding: 15px 22px 12px;
-      background: #FBF8F3;
+    .media-frame {
+      position: relative;
+      background: #EFE8DC;
+      aspect-ratio: 3 / 2;
+      overflow: hidden;
+      cursor: zoom-in;
       border-bottom: 1px solid var(--border);
     }
 
-    .hero-frame {
-      position: relative;
-      border-radius: 12px;
-      overflow: hidden;
-      background: #EFE8DC;
-      aspect-ratio: 3 / 2;
-      cursor: zoom-in;
-      border: 1px solid var(--border);
-    }
-
-    .hero-frame img {
+    .media-frame img {
       width: 100%;
       height: 100%;
       object-fit: cover;
@@ -363,17 +352,17 @@
       transition: transform 0.25s ease;
     }
 
-    .hero-frame:hover img { transform: scale(1.015); }
+    .media-frame:hover img { transform: scale(1.015); }
 
-    .hero-caption {
+    .media-caption {
       position: absolute;
       left: 0;
       right: 0;
       bottom: 0;
-      padding: 22px 12px 8px;
-      background: linear-gradient(to top, rgba(32, 26, 20, 0.8), transparent);
+      padding: 24px 14px 9px;
+      background: linear-gradient(to top, rgba(32, 26, 20, 0.84), transparent);
       color: #FFFBF5;
-      font-size: 11.4px;
+      font-size: 11.6px;
       display: flex;
       justify-content: space-between;
       align-items: center;
@@ -383,136 +372,280 @@
     .zoom-hint {
       font-size: 10px;
       background: rgba(255, 255, 255, 0.24);
-      padding: 2px 7px;
+      padding: 2px 8px;
       border-radius: 999px;
       white-space: nowrap;
     }
 
-    .alt-body { padding: 16px 22px 22px; }
-
-    .summary {
-      margin: 0 0 12px;
-      font-size: 13.5px;
+    .card-body {
+      padding: 15px 20px 18px;
+      font-size: 13.2px;
       color: #463D34;
-    }
-
-    .section-title {
-      font-size: 11px;
-      text-transform: uppercase;
-      letter-spacing: 0.085em;
-      color: var(--ink-muted);
-      font-weight: 700;
-      margin: 15px 0 8px;
-      display: flex;
-      align-items: center;
-      gap: 7px;
-    }
-
-    .section-title::after {
-      content: "";
       flex: 1;
-      height: 1px;
-      background: var(--border);
-    }
-
-    .mko-stalen {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 8px;
-    }
-
-    @media (max-width: 520px) {
-      .mko-stalen { grid-template-columns: 1fr; }
-    }
-
-    .staal-btn {
       display: flex;
-      align-items: center;
+      flex-direction: column;
       gap: 10px;
-      padding: 7px 9px;
-      border: 1px solid var(--border);
-      border-radius: 11px;
-      background: #FCF9F5;
-      cursor: pointer;
-      text-align: left;
-      transition: background 0.15s ease, border-color 0.15s ease;
     }
 
-    .staal-btn:hover { background: #F4EDE2; border-color: #CBBBA5; }
+    .card-body p { margin: 0; }
 
-    .staal-img {
-      width: 40px;
-      height: 40px;
-      border-radius: 7px;
-      object-fit: cover;
-      border: 1px solid rgba(0, 0, 0, 0.15);
-      flex-shrink: 0;
-    }
-
-    .staal-role {
-      font-size: 9.8px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--ink-muted);
-    }
-
-    .staal-name {
-      font-size: 12.6px;
-      font-weight: 700;
-      line-height: 1.2;
-      color: var(--ink);
-    }
-
-    .staal-code {
-      font-size: 10px;
-      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-      color: var(--ink-muted);
-    }
-
-    ul.clean-list {
-      margin: 0;
-      padding-left: 17px;
-      font-size: 12.8px;
-    }
-
-    ul.clean-list li { margin-bottom: 4px; }
-
-    .card-ctas {
-      margin-top: 15px;
+    .btn-row {
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
     }
 
-    .cta-btn {
-      flex: 1 1 auto;
+    .btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 6px;
-      padding: 9px 12px;
+      padding: 9px 13px;
       border-radius: 10px;
       background: #2F2923;
       border: 1px solid #2F2923;
       color: #FBF8F3;
-      font-size: 12.2px;
+      font-size: 12.4px;
       font-weight: 600;
+      cursor: pointer;
       white-space: nowrap;
+      transition: background 0.15s ease, transform 0.12s ease;
     }
 
-    .cta-btn:hover { background: #463C33; border-color: #463C33; color: #FFFFFF; text-decoration: none; }
+    .btn:hover {
+      background: #463C33;
+      border-color: #463C33;
+      color: #FFFFFF;
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
 
-    .cta-btn.secondary {
+    .btn.secondary {
       background: #FCF6EC;
       border-color: #E8D5B7;
       color: var(--ink);
     }
 
-    .cta-btn.secondary:hover { background: #F5EBD9; }
+    .btn.secondary:hover { background: #F5EBD9; }
 
-    .comparison-section {
-      margin-top: 40px;
+    details.prompt-box {
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      background: #FFFFFF;
+      overflow: hidden;
+    }
+
+    details.prompt-box summary {
+      padding: 9px 12px;
+      font-size: 12.3px;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #FBF8F3;
+    }
+
+    details.prompt-box summary::-webkit-details-marker { display: none; }
+    details.prompt-box summary::after { content: "Toon prompt ▾"; font-size: 11px; color: var(--ink-muted); font-weight: 600; }
+    details.prompt-box[open] summary::after { content: "Verberg ▴"; }
+
+    .prompt-pre {
+      margin: 0;
+      padding: 12px;
+      font-size: 11.4px;
+      line-height: 1.5;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      color: #3E352C;
+      background: #FCFAF7;
+      border-top: 1px solid var(--border);
+      white-space: pre-wrap;
+      max-height: 220px;
+      overflow-y: auto;
+    }
+
+    /* SVG Plans 2x2 grid */
+    .plans-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    @media (max-width: 960px) {
+      .plans-grid { grid-template-columns: 1fr; }
+    }
+
+    .plan-frame {
+      position: relative;
+      background: #FFFFFF;
+      aspect-ratio: 4 / 3;
+      padding: 10px;
+      border-bottom: 1px solid var(--border);
+      cursor: zoom-in;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .plan-frame img {
+      max-width: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .plan-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: auto;
+      padding-top: 4px;
+    }
+
+    .btn-sm {
+      padding: 6px 11px;
+      font-size: 12px;
+      border-radius: 8px;
+    }
+
+    /* Colors section */
+    .colors-layout {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    @media (max-width: 980px) {
+      .colors-layout { grid-template-columns: 1fr; }
+    }
+
+    .hero-stalen {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    @media (max-width: 560px) {
+      .hero-stalen { grid-template-columns: 1fr; }
+    }
+
+    .staal-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      overflow: hidden;
+      cursor: pointer;
+      text-align: left;
+      padding: 0;
+      box-shadow: 0 6px 18px rgba(47, 41, 35, 0.06);
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .staal-card:hover {
+      transform: translateY(-2px);
+      border-color: #CBBBA5;
+    }
+
+    .staal-card img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      display: block;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .staal-card-body {
+      padding: 12px 14px 14px;
+    }
+
+    .staal-role {
+      font-size: 10.2px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--ink-muted);
+    }
+
+    .staal-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      margin: 2px 0;
+    }
+
+    .staal-code {
+      font-size: 11px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      color: var(--ink-muted);
+    }
+
+    .staal-desc {
+      font-size: 12.2px;
+      color: #4F453B;
+      margin-top: 6px;
+      line-height: 1.45;
+    }
+
+    .swatches-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 18px 20px;
+    }
+
+    .swatches-box h3 {
+      margin: 0 0 12px;
+      font-size: 15.5px;
+    }
+
+    .swatches-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .swatch-btn {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      padding: 8px 10px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #FCF9F5;
+      cursor: pointer;
+      text-align: left;
+    }
+
+    .swatch-btn:hover { background: #F4EDE2; border-color: #CBBBA5; }
+
+    .swatch-chip {
+      width: 26px;
+      height: 26px;
+      border-radius: 7px;
+      border: 1px solid rgba(0, 0, 0, 0.14);
+      flex-shrink: 0;
+    }
+
+    .swatch-name {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.15;
+    }
+
+    .swatch-hex {
+      font-size: 10.5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      color: var(--ink-muted);
+    }
+
+    /* Tables */
+    .table-card {
       background: var(--card);
       border: 1px solid var(--border);
       border-radius: var(--radius);
@@ -520,21 +653,13 @@
       overflow: hidden;
     }
 
-    .comparison-head {
-      padding: 20px 24px 14px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .comparison-head h2 { margin: 0 0 4px; font-size: 21px; }
-    .comparison-head p { margin: 0; font-size: 13.5px; color: var(--ink-muted); }
-
     .table-wrap { overflow-x: auto; }
 
     table {
       width: 100%;
       border-collapse: collapse;
       font-size: 13px;
-      min-width: 860px;
+      min-width: 820px;
     }
 
     th, td {
@@ -546,7 +671,7 @@
 
     thead th {
       background: #FBF8F3;
-      font-size: 11.5px;
+      font-size: 11.4px;
       text-transform: uppercase;
       letter-spacing: 0.07em;
       color: var(--ink-muted);
@@ -554,18 +679,55 @@
     }
 
     tbody tr:last-child td { border-bottom: none; }
+    tbody tr.highlight-row td { background: #F8F6F0; }
     tbody tr:hover td { background: #FCF9F4; }
-    td.crit { font-weight: 700; width: 18%; color: var(--ink); }
 
-    .chip-dot {
-      display: inline-block;
-      width: 11px;
-      height: 11px;
-      border-radius: 50%;
-      border: 1px solid rgba(0, 0, 0, 0.18);
-      vertical-align: -1px;
-      margin-right: 5px;
+    /* Wall dimensions grid */
+    .walls-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
     }
+
+    @media (max-width: 900px) {
+      .walls-grid { grid-template-columns: 1fr; }
+    }
+
+    .wall-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 18px 20px;
+    }
+
+    .wall-card h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .wall-dim {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--sage-dark);
+      background: var(--sage-soft);
+      padding: 2px 9px;
+      border-radius: 999px;
+      border: 1px solid #D3D1C2;
+    }
+
+    .wall-card ul {
+      margin: 0;
+      padding-left: 17px;
+      font-size: 12.9px;
+      color: #463D34;
+    }
+
+    .wall-card li { margin-bottom: 5px; }
 
     .info-box {
       margin-top: 22px;
@@ -574,23 +736,31 @@
       border: 1px solid #CEDAE2;
       border-left: 4px solid #6E8BA0;
       border-radius: 12px;
-      font-size: 13.3px;
+      font-size: 13.2px;
       color: #2C3E4A;
     }
+
+    .info-box ul {
+      margin: 8px 0 0;
+      padding-left: 18px;
+    }
+
+    .info-box li { margin-bottom: 4px; }
 
     .note-box {
       margin-top: 14px;
       padding: 15px 20px;
       background: #FCF6EC;
       border: 1px solid #E8D5B7;
-      border-left: 4px solid var(--accent-oak);
+      border-left: 4px solid var(--oak);
       border-radius: 12px;
-      font-size: 13.2px;
+      font-size: 13.1px;
       color: #4F4235;
     }
 
     footer {
       border-top: 1px solid var(--border);
+      margin-top: 34px;
       padding: 20px 0 34px;
       font-size: 12.2px;
       color: var(--ink-muted);
@@ -600,6 +770,7 @@
       gap: 10px;
     }
 
+    /* Lightbox */
     .lightbox {
       position: fixed;
       inset: 0;
@@ -630,11 +801,16 @@
       box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
     }
 
+    .lightbox.is-svg .lb-media {
+      padding: 10px;
+      background: #FFFFFF;
+    }
+
     .lb-caption {
       color: #F3ECE2;
       font-size: 13.5px;
       text-align: center;
-      max-width: 900px;
+      max-width: 920px;
     }
 
     .lb-counter { color: #C7B9A5; font-size: 12px; margin-left: 8px; }
@@ -686,415 +862,409 @@
     <div class="phase-nav-inner">
       <div class="brand">Berging &amp; Wasplaats 2027</div>
       <div class="nav-tabs">
-        <a class="nav-tab active" href="index.html">Fase 3 &middot; Maatkasten Online (4)</a>
+        <a class="nav-tab active" href="index.html">Finale versie</a>
+        <a class="nav-tab" href="fase-3.html">Fase 3 &middot; MKO (4)</a>
         <a class="nav-tab" href="fase-2.html">Fase 2 &middot; Selectie (3)</a>
         <a class="nav-tab" href="fase-1.html">Fase 1 &middot; Brainstorming (8)</a>
         <a class="nav-tab" href="kleuren.html">Kleurenkeuze &middot; Maatkasten Online (24)</a>
-        <a class="nav-tab" href="album.html">Foto- &amp; planalbum (28)</a>
+        <a class="nav-tab" href="album.html">Foto- &amp; planalbum (34)</a>
       </div>
     </div>
   </nav>
 
   <header>
     <div class="container">
-      <div class="eyebrow">Berging / Wasplaats 2027 &middot; Fase 3 Maatkasten Online</div>
-      <h1>4 uitvoerbare varianten met echte Maatkasten Online kleuren</h1>
+      <div class="eyebrow">
+        <span class="eyebrow-badge">Gekozen ontwerp</span>
+        Berging / Wasplaats 2027 &middot; Finale versie
+      </div>
+      <h1>Natural Sage, Essential Oak &amp; Pure Messing</h1>
       <p class="subtitle">
-        Gebaseerd op <strong>Fase 2 &middot; Alternatief 1</strong> (medicijnkast <code>50h</code>) en
-        <strong>Fase 2 &middot; Alternatief 3</strong> (medicijnkast <code>40h</code>), aangepast aan de
-        technische aandachtspunten uit <a href="maadkastenonline.md"><strong>maadkastenonline.md</strong></a>:
-        <strong>4 losse MKO-modules + los hoekpaneel + extern doorlopend werkblad</strong>,
-        <strong>3 verticale draaideuren</strong> op de medicijnkast en <strong>officiële Unilin-decors</strong>.
+        Definitieve uitvoering op <strong>208,5 &times; 325 &times; 248&nbsp;cm</strong> in de officiële Maatkasten Online kleuren
+        <strong>Natural Sage</strong> &amp; <strong>Essential Oak Naturel</strong>, met <strong>Pure handgrepen in messing</strong> (20&nbsp;cm verticaal),
+        een brede <strong>open L-vormige hoekkast zonder deuren (2 schappen links &amp; rechts)</strong>,
+        lage waskast <code>126,4&times;90&times;65</code> en <strong>greeploze 3-deurs medicijnkast</strong> <code>124&times;50&times;20</code>.
       </p>
 
       <div class="facts-bar">
         <div class="fact">
           <div class="fact-label">Binnenmaat ruimte</div>
-          <div class="fact-value">209 &times; 325 cm</div>
-          <div class="fact-note">Plafond 248 cm &middot; meet na (325 vs 328)</div>
+          <div class="fact-value">208,5 &times; 325 cm</div>
+          <div class="fact-note">Plafond 248 cm &middot; check 325 vs 328</div>
         </div>
         <div class="fact">
-          <div class="fact-label">Fase 3 varianten</div>
-          <div class="fact-value">4 MKO-kleursets</div>
-          <div class="fact-note">2 dichtstbijzijnde + 2 tweede varianten</div>
+          <div class="fact-label">Kleuren (MKO)</div>
+          <div class="fact-value"><span class="dot" style="background:#ABA895;vertical-align:-1px;margin-right:4px;"></span><span class="dot" style="background:#C5A27A;vertical-align:-1px;margin-right:5px;"></span>Sage &amp; Oak</div>
+          <div class="fact-note">Natural Sage &amp; Essential Oak Naturel</div>
         </div>
         <div class="fact">
-          <div class="fact-label">Opbouw per variant</div>
-          <div class="fact-value">4 losse MKO-modules</div>
-          <div class="fact-note">+ 16 cm hoekpaneel &amp; extern werkblad</div>
+          <div class="fact-label">Handgrepen</div>
+          <div class="fact-value"><span class="dot" style="background:#C6A45B;vertical-align:-1px;margin-right:5px;"></span>Pure messing</div>
+          <div class="fact-note">20 cm verticaal op beide B&nbsp;80 kasten</div>
+        </div>
+        <div class="fact">
+          <div class="fact-label">Open L-hoekkast</div>
+          <div class="fact-value">Zonder deuren</div>
+          <div class="fact-note">L 128,5&times;55 &middot; R 95&times;65 &middot; 2 schappen</div>
         </div>
         <div class="fact">
           <div class="fact-label">Medicijnkast</div>
-          <div class="fact-value">3 verticale draaideuren</div>
-          <div class="fact-note">134 &times; 20d &times; 50h / 40h (Push-to-open)</div>
-        </div>
-        <div class="fact">
-          <div class="fact-label">Hoekaansluiting</div>
-          <div class="fact-value">16 cm gesloten paneel</div>
-          <div class="fact-note">Of open nis voor 15 cm uittrekrekje</div>
+          <div class="fact-value">124 &times; 50 &times; 20 cm</div>
+          <div class="fact-note">3 deuren &middot; ingewerkte grepen (geen LED)</div>
         </div>
       </div>
 
       <div class="quick-nav">
-        <a class="pill pill-accent" href="maadkastenonline.md">Aandachtspunten &amp; modulelijst (MD) &rarr;</a>
-        <a class="pill" href="kleuren.html">Alle 24 MKO-kleuren &rarr;</a>
-        <a class="pill" href="#alternatief-1"><span class="dot" style="background:#8592A3;"></span> Alt 1: Silver Blue</a>
-        <a class="pill" href="#alternatief-2"><span class="dot" style="background:#ABA895;"></span> Alt 2: Natural Sage</a>
-        <a class="pill" href="#alternatief-3"><span class="dot" style="background:#909A8F;"></span> Alt 3: Industrial Green</a>
-        <a class="pill" href="#alternatief-4"><span class="dot" style="background:#51503E;"></span> Alt 4: Green Shadow</a>
-        <a class="pill" href="fase-2.html">Vergelijk met Fase 2 &rarr;</a>
+        <a class="pill pill-accent" href="finaal/fiche.md">Volledige finale fiche (MD) &rarr;</a>
+        <a class="pill" href="#fotos">Foto-impressies (2)</a>
+        <a class="pill" href="#plannen">Alle 4 SVG-plannen</a>
+        <a class="pill" href="#kleuren">Kleuren &amp; stalen</a>
+        <a class="pill" href="#modules">MKO-modules</a>
+        <a class="pill" href="#maatvoering">Maatvoering &amp; checklist</a>
+        <a class="pill" href="album.html?fase=finaal">Open in album (6) &rarr;</a>
       </div>
     </div>
   </header>
 
   <main class="container">
 
-    <!-- GROEP A: DICHTSTBIJZIJNDE KLEUREN -->
-    <div class="group-head">
-      <h2><span class="group-tag">Groep A</span> Dichtstbijzijnde Maatkasten Online kleuren (#1 matches)</h2>
-      <p>De twee officiële kleurcombinaties die het dichtst bij Fase 2 Alt 1 en Alt 3 aanleunen.</p>
+    <!-- SECTIE 1: FOTO-IMPRESSIES -->
+    <div class="sec-head first" id="fotos">
+      <h2><span class="sec-tag">01</span> Foto-impressies (keukendeur &amp; buitendeur)</h2>
+      <p>Definitieve sfeerimpressies in Natural Sage, Essential Oak Naturel, Pure messing grepen en open L-hoekkast (2 schappen).</p>
     </div>
 
-    <section class="alternatives-grid">
-
-      <!-- FASE 3 - ALT 1 -->
-      <article class="alt-card" id="alternatief-1">
-        <div class="alt-header">
+    <section class="photos-grid">
+      <!-- Impressie 1: keukendeur -->
+      <article class="card">
+        <div class="card-head">
           <div>
-            <span class="alt-badge badge-1">Fase 3 &middot; Alternatief 1</span>
-            <h3>Silver Blue &amp; Atlas Oak</h3>
-            <p class="alt-subtitle">Basis Fase 2 Alt 1 &middot; 3&times;45 (60d) &middot; medicijnkast <strong>20d &times; 50h</strong> (H&nbsp;145–195)</p>
+            <h3>Impressie 1 — Zicht vanuit de keukendeur</h3>
+            <p>80 cm kasten (Pure messing) &middot; open L-hoekkast (2 schappen) &middot; 124&times;50 medicijnkast</p>
           </div>
-          <a class="btn-fiche" href="fase-3/alternatief-1/fiche.md">Fiche &rarr;</a>
+          <span class="status-pill">Keukendeur</span>
         </div>
-
-        <div class="gallery-box">
-          <div class="hero-frame" data-alt="1" role="button" tabindex="0" aria-label="Open afbeelding op volledig scherm">
-            <img src="fase-3/alternatief-1/impressie-1.png" alt="Fase 3 Alternatief 1 — Silver Blue & Atlas Oak">
-            <div class="hero-caption">
-              <span>Silver Blue + Atlas Oak &middot; 3 draaideuren (50h) &amp; 16 cm hoekpaneel</span>
-              <span class="zoom-hint">Grootbeeld</span>
-            </div>
+        <div class="media-frame" data-lb="0" role="button" tabindex="0" aria-label="Open impressie 1 op volledig scherm">
+          <img src="finaal/impressie-1.jpg" alt="Finale versie — zicht vanuit de keukendeur met Pure messing grepen en open L-hoekkast">
+          <div class="media-caption">
+            <span>Natural Sage + Essential Oak + Pure messing &middot; open L-hoekkast (2 schappen)</span>
+            <span class="zoom-hint">Grootbeeld</span>
           </div>
         </div>
-
-        <div class="alt-body">
-          <p class="summary">
-            De dichtstbijzijnde vertaling van <strong>Fase 2 Alt&nbsp;1 (mistblauw &amp; essen)</strong> in het MKO-gamma:
-            gedempt blauwgrijs <strong>Silver Blue</strong> met licht, rustig <strong>Atlas Oak</strong>.
-            Symmetrisch <code>53&nbsp;cm</code> open kalkzand-muur boven en onder de hogere medicijnkast.
+        <div class="card-body">
+          <p>
+            Hoofdaanzicht vanuit de keukendeur: links de vrijstaande <code>80&times;50</code> kast en op de Blinde muur de <code>80&times;55</code> hoge kast (beide <strong>2 deuren met Pure messing grepen</strong>),
+            centraal de <strong>open L-hoekkast zonder deuren met 2 schappen links &amp; rechts</strong>,
+            droger/wasmachine op vloerniveau (<code>126,4&times;65</code>) en de <strong>greeploze 3-deurs medicijnkast</strong> (<code>124&times;50&times;20</code>, géén LED).
           </p>
-
-          <div class="section-title">Officiële MKO-stalen (klik om hex te kopiëren)</div>
-          <div class="mko-stalen">
-            <button type="button" class="staal-btn" data-copy="#8592A3">
-              <img class="staal-img" src="kleuren/stalen/silver-blue.jpg" alt="Silver Blue">
-              <div>
-                <div class="staal-role">Kasten &amp; paneel</div>
-                <div class="staal-name">Silver Blue</div>
-                <div class="staal-code">S4010-R90B &middot; ~#8592A3</div>
-              </div>
-            </button>
-            <button type="button" class="staal-btn" data-copy="#CBAF91">
-              <img class="staal-img" src="kleuren/stalen/atlas-oak.jpg" alt="Atlas Oak">
-              <div>
-                <div class="staal-role">Blad &amp; hout</div>
-                <div class="staal-name">Atlas Oak</div>
-                <div class="staal-code">Houtdecor &middot; ~#CBAF91</div>
-              </div>
-            </button>
-          </div>
-
-          <div class="section-title">MKO-modules (4 los + extern)</div>
-          <ul class="clean-list">
-            <li><strong>1. Blinde muur:</strong> Draaideurkast <code>138–140 &times; 60 &times; 248</code> (<code>3&times;45</code>, Push-to-open).</li>
-            <li><strong>2. Waszone:</strong> Lage wasmachinekast <code>~134 &times; 65 &times; 86,4/90</code> (zonder eigen blad).</li>
-            <li><strong>3. Medicijnkast:</strong> Plafondkast <code>134 &times; 20 &times; 50</code> (<strong>3 verticale draaideuren</strong>, geen LED).</li>
-            <li><strong>4. Buitenmuur:</strong> Draaideurkast <code>78–80 &times; 50 &times; 248</code> (2 deuren + paslat).</li>
-            <li><strong>Hoek + blad:</strong> Los <code>16&nbsp;cm</code> paneel + doorlopend blad <code>210 &times; 65–71</code>.</li>
-          </ul>
-
-          <div class="card-ctas">
-            <a class="cta-btn" href="https://www.maatkastenonline.be/nl/gratis-kleurstalen?samples=Silver%20Blue,Atlas%20Oak" target="_blank" rel="noopener">Gratis stalen Silver Blue + Atlas Oak &nearr;</a>
-            <a class="cta-btn secondary" href="fase-3/alternatief-1/fiche.md">Volledige fiche &rarr;</a>
-          </div>
         </div>
       </article>
 
-      <!-- FASE 3 - ALT 2 -->
-      <article class="alt-card" id="alternatief-2">
-        <div class="alt-header">
+      <!-- Impressie 2: buitendeur -->
+      <article class="card">
+        <div class="card-head">
           <div>
-            <span class="alt-badge badge-2">Fase 3 &middot; Alternatief 2</span>
-            <h3>Natural Sage &amp; Essential Oak Naturel</h3>
-            <p class="alt-subtitle">Basis Fase 2 Alt 3 &middot; 3&times;45 (60d) &middot; medicijnkast <strong>20d &times; 40h</strong> (H&nbsp;160–200)</p>
+            <h3>Impressie 2 — Extra zicht vanuit de buitendeur</h3>
+            <p>Vanaf de drempel van de glazen buitendeur richting hoek &amp; waszone</p>
           </div>
-          <a class="btn-fiche" href="fase-3/alternatief-2/fiche.md">Fiche &rarr;</a>
+          <span class="status-pill">Buitendeur</span>
         </div>
-
-        <div class="gallery-box">
-          <div class="hero-frame" data-alt="2" role="button" tabindex="0" aria-label="Open afbeelding op volledig scherm">
-            <img src="fase-3/alternatief-2/impressie-1.png" alt="Fase 3 Alternatief 2 — Natural Sage & Essential Oak Naturel">
-            <div class="hero-caption">
-              <span>Natural Sage + Essential Oak Naturel &middot; 3 draaideuren (40h) &amp; 16 cm hoekpaneel</span>
-              <span class="zoom-hint">Grootbeeld</span>
-            </div>
+        <div class="media-frame" data-lb="1" role="button" tabindex="0" aria-label="Open impressie 2 op volledig scherm">
+          <img src="finaal/impressie-2.jpg" alt="Finale versie — extra foto-impressie vanuit de glazen buitendeur">
+          <div class="media-caption">
+            <span>Vanuit de buitendeur &middot; 2-deurs kast met Pure messing &amp; open L-hoekkast</span>
+            <span class="zoom-hint">Grootbeeld</span>
           </div>
         </div>
-
-        <div class="alt-body">
-          <p class="summary">
-            De dichtstbijzijnde warme match voor <strong>Fase 2 Alt&nbsp;3 (licht saliegroen &amp; eik)</strong>:
-            zacht licht <strong>Natural Sage</strong> (<em>Nieuw</em> bij MKO) met warm <strong>Essential Oak Naturel</strong>.
-            Extra slanke medicijnkast op exact de <strong>minimumhoogte van <code>40&nbsp;cm</code></strong> bij MKO.
+        <div class="card-body">
+          <p>
+            Extra perspectief vanaf de glazen buitendeur met tuindaglicht in de rug:
+            links de <code>80&times;55</code> Natural Sage kast (<strong>2 deuren, Pure messing grepen</strong>),
+            centraal de <strong>open L-hoekkast zonder deuren (2 schappen aan beide zijden)</strong>,
+            2 zwevende planken (<code>105&nbsp;cm</code>), messing handdoekstang (<code>60&nbsp;cm</code>) en pegboard, en rechts de waszone met <strong>greeploze 3-deurs medicijnkast (<code>H&nbsp;50</code>)</strong>.
           </p>
-
-          <div class="section-title">Officiële MKO-stalen (klik om hex te kopiëren)</div>
-          <div class="mko-stalen">
-            <button type="button" class="staal-btn" data-copy="#ABA895">
-              <img class="staal-img" src="kleuren/stalen/natural-sage.jpg" alt="Natural Sage">
-              <div>
-                <div class="staal-role">Kasten &amp; paneel</div>
-                <div class="staal-name">Natural Sage</div>
-                <div class="staal-code">S3005-G80Y &middot; ~#ABA895</div>
-              </div>
-            </button>
-            <button type="button" class="staal-btn" data-copy="#C5A27A">
-              <img class="staal-img" src="kleuren/stalen/essential-oak-naturel.jpg" alt="Essential Oak Naturel">
-              <div>
-                <div class="staal-role">Blad &amp; hout</div>
-                <div class="staal-name">Essential Oak Naturel</div>
-                <div class="staal-code">Houtdecor &middot; ~#C5A27A</div>
-              </div>
-            </button>
-          </div>
-
-          <div class="section-title">MKO-modules (4 los + extern)</div>
-          <ul class="clean-list">
-            <li><strong>1. Blinde muur:</strong> Draaideurkast <code>138–140 &times; 60 &times; 248</code> (<code>3&times;45</code>, Push-to-open).</li>
-            <li><strong>2. Waszone:</strong> Lage wasmachinekast <code>~134 &times; 65 &times; 86,4/90</code> (zonder eigen blad).</li>
-            <li><strong>3. Medicijnkast:</strong> Plafondkast <code>134 &times; 20 &times; 40</code> (<strong>3 verticale draaideuren</strong>, min. hoogte).</li>
-            <li><strong>4. Buitenmuur:</strong> Draaideurkast <code>78–80 &times; 50 &times; 248</code> (2 deuren + paslat).</li>
-            <li><strong>Hoek + blad:</strong> Los <code>16&nbsp;cm</code> paneel + doorlopend blad <code>210 &times; 65–71</code>.</li>
-          </ul>
-
-          <div class="card-ctas">
-            <a class="cta-btn" href="https://www.maatkastenonline.be/nl/gratis-kleurstalen?samples=Natural%20Sage,Essential%20Oak%20Naturel" target="_blank" rel="noopener">Gratis stalen Natural Sage + Essential Oak &nearr;</a>
-            <a class="cta-btn secondary" href="fase-3/alternatief-2/fiche.md">Volledige fiche &rarr;</a>
-          </div>
         </div>
       </article>
-
     </section>
 
-    <!-- GROEP B: TWEEDE KLEURVARIANT -->
-    <div class="group-head second">
-      <h2><span class="group-tag alt-b">Groep B</span> Tweede kleurvariant (andere Maatkasten Online kleuren)</h2>
-      <p>Alternatieve combinaties met dezelfde uitvoerbare modules: koeler grijsgroen en dieper olijfgroen.</p>
+    <!-- SECTIE 2: 4 SVG-PLANNEN -->
+    <div class="sec-head" id="plannen">
+      <h2><span class="sec-tag">02</span> Alle 4 schaalgetrouwe plannen in SVG (<code>1 cm = 2 px</code>)</h2>
+      <p>Volledig bijgewerkt naar 208,5&times;325&nbsp;cm, Pure messing grepen, open L-hoekkast (2 schappen) en 124&times;50&times;20 medicijnkast.</p>
     </div>
 
-    <section class="alternatives-grid">
-
-      <!-- FASE 3 - ALT 3 -->
-      <article class="alt-card" id="alternatief-3">
-        <div class="alt-header">
+    <section class="plans-grid">
+      <article class="card">
+        <div class="card-head">
           <div>
-            <span class="alt-badge badge-3">Fase 3 &middot; Alternatief 3</span>
-            <h3>Industrial Green &amp; Essential Oak Naturel</h3>
-            <p class="alt-subtitle">Basis Fase 2 Alt 1 &middot; 3&times;45 (60d) &middot; medicijnkast <strong>20d &times; 50h</strong> (H&nbsp;145–195)</p>
-          </div>
-          <a class="btn-fiche" href="fase-3/alternatief-3/fiche.md">Fiche &rarr;</a>
-        </div>
-
-        <div class="gallery-box">
-          <div class="hero-frame" data-alt="3" role="button" tabindex="0" aria-label="Open afbeelding op volledig scherm">
-            <img src="fase-3/alternatief-3/impressie-1.png" alt="Fase 3 Alternatief 3 — Industrial Green & Essential Oak Naturel">
-            <div class="hero-caption">
-              <span>Industrial Green + Essential Oak Naturel &middot; 3 draaideuren (50h) &amp; 16 cm hoekpaneel</span>
-              <span class="zoom-hint">Grootbeeld</span>
-            </div>
+            <h3>Plattegrond (bovenaanzicht)</h3>
+            <p>208,5 &times; 325 cm &middot; 143,5 cm vrije breedte &middot; 93,5 cm doorgang</p>
           </div>
         </div>
-
-        <div class="alt-body">
-          <p class="summary">
-            Tweede kleurvariant op <strong>Fase 2 Alt&nbsp;1 (medicijnkast <code>50h</code>)</strong>:
-            zacht koel grijsgroen <strong>Industrial Green</strong> gecombineerd met het iets warmere
-            <strong>Essential Oak Naturel</strong> voor een rustige, evenwichtige uitstraling bij daglicht.
-          </p>
-
-          <div class="section-title">Officiële MKO-stalen (klik om hex te kopiëren)</div>
-          <div class="mko-stalen">
-            <button type="button" class="staal-btn" data-copy="#909A8F">
-              <img class="staal-img" src="kleuren/stalen/industrial-green.jpg" alt="Industrial Green">
-              <div>
-                <div class="staal-role">Kasten &amp; paneel</div>
-                <div class="staal-name">Industrial Green</div>
-                <div class="staal-code">S3010-G10Y &middot; ~#909A8F</div>
-              </div>
-            </button>
-            <button type="button" class="staal-btn" data-copy="#C5A27A">
-              <img class="staal-img" src="kleuren/stalen/essential-oak-naturel.jpg" alt="Essential Oak Naturel">
-              <div>
-                <div class="staal-role">Blad &amp; hout</div>
-                <div class="staal-name">Essential Oak Naturel</div>
-                <div class="staal-code">Houtdecor &middot; ~#C5A27A</div>
-              </div>
-            </button>
-          </div>
-
-          <div class="section-title">MKO-modules (4 los + extern)</div>
-          <ul class="clean-list">
-            <li><strong>1. Blinde muur:</strong> Draaideurkast <code>138–140 &times; 60 &times; 248</code> (<code>3&times;45</code>, Push-to-open).</li>
-            <li><strong>2. Waszone:</strong> Lage wasmachinekast <code>~134 &times; 65 &times; 86,4/90</code> (zonder eigen blad).</li>
-            <li><strong>3. Medicijnkast:</strong> Plafondkast <code>134 &times; 20 &times; 50</code> (<strong>3 verticale draaideuren</strong>, geen LED).</li>
-            <li><strong>4. Buitenmuur:</strong> Draaideurkast <code>78–80 &times; 50 &times; 248</code> (2 deuren + paslat).</li>
-            <li><strong>Hoek + blad:</strong> Los <code>16&nbsp;cm</code> paneel + doorlopend blad <code>210 &times; 65–71</code>.</li>
-          </ul>
-
-          <div class="card-ctas">
-            <a class="cta-btn" href="https://www.maatkastenonline.be/nl/gratis-kleurstalen?samples=Industrial%20Green,Essential%20Oak%20Naturel" target="_blank" rel="noopener">Gratis stalen Industrial Green + Essential Oak &nearr;</a>
-            <a class="cta-btn secondary" href="fase-3/alternatief-3/fiche.md">Volledige fiche &rarr;</a>
+        <div class="plan-frame" data-lb="2" role="button" tabindex="0" aria-label="Open plattegrond SVG op volledig scherm">
+          <img src="finaal/plattegrond.svg" alt="Plattegrond Finale Versie">
+        </div>
+        <div class="card-body">
+          <p>Toont <code>80&times;55</code> hoge kast (2 deuren, Pure messing), <strong>open L-hoekkast</strong> (<code>128,5&times;55</code> / <code>95&times;65</code>, 2 schappen), waskast (<code>126,4&times;65</code>), gestippelde <code>124&times;20&times;50</code> medicijnkast en vrijstaande kast (<code>80&times;50</code>).</p>
+          <div class="plan-actions">
+            <button type="button" class="btn btn-sm" data-lb-btn="2">Grootbeeld</button>
+            <a class="btn btn-sm secondary" href="finaal/plattegrond.svg" target="_blank" rel="noopener">Open SVG &nearr;</a>
           </div>
         </div>
       </article>
 
-      <!-- FASE 3 - ALT 4 -->
-      <article class="alt-card" id="alternatief-4">
-        <div class="alt-header">
+      <article class="card">
+        <div class="card-head">
           <div>
-            <span class="alt-badge badge-4">Fase 3 &middot; Alternatief 4</span>
-            <h3>Green Shadow &amp; Atlas Oak</h3>
-            <p class="alt-subtitle">Basis Fase 2 Alt 3 &middot; 3&times;45 (60d) &middot; medicijnkast <strong>20d &times; 40h</strong> (H&nbsp;160–200)</p>
-          </div>
-          <a class="btn-fiche" href="fase-3/alternatief-4/fiche.md">Fiche &rarr;</a>
-        </div>
-
-        <div class="gallery-box">
-          <div class="hero-frame" data-alt="4" role="button" tabindex="0" aria-label="Open afbeelding op volledig scherm">
-            <img src="fase-3/alternatief-4/impressie-1.png" alt="Fase 3 Alternatief 4 — Green Shadow & Atlas Oak">
-            <div class="hero-caption">
-              <span>Green Shadow + Atlas Oak &middot; 3 draaideuren (40h) &amp; 16 cm hoekpaneel</span>
-              <span class="zoom-hint">Grootbeeld</span>
-            </div>
+            <h3>Vooraanzicht Garagemuur</h3>
+            <p>325 &times; 248 cm &middot; open hoek rechts (95&times;65) &amp; 124&times;50&times;20 medicijnkast</p>
           </div>
         </div>
-
-        <div class="alt-body">
-          <p class="summary">
-            Tweede kleurvariant op <strong>Fase 2 Alt&nbsp;3 (medicijnkast <code>40h</code>)</strong>:
-            diep warm olijfgroen <strong>Green Shadow</strong> in mooi contrast met helder licht
-            <strong>Atlas Oak</strong> zodat de ruimte fris en licht blijft.
-          </p>
-
-          <div class="section-title">Officiële MKO-stalen (klik om hex te kopiëren)</div>
-          <div class="mko-stalen">
-            <button type="button" class="staal-btn" data-copy="#51503E">
-              <img class="staal-img" src="kleuren/stalen/green-shadow.jpg" alt="Green Shadow">
-              <div>
-                <div class="staal-role">Kasten &amp; paneel</div>
-                <div class="staal-name">Green Shadow</div>
-                <div class="staal-code">S 6010-G70Y &middot; ~#51503E</div>
-              </div>
-            </button>
-            <button type="button" class="staal-btn" data-copy="#CBAF91">
-              <img class="staal-img" src="kleuren/stalen/atlas-oak.jpg" alt="Atlas Oak">
-              <div>
-                <div class="staal-role">Blad &amp; hout</div>
-                <div class="staal-name">Atlas Oak</div>
-                <div class="staal-code">Houtdecor &middot; ~#CBAF91</div>
-              </div>
-            </button>
-          </div>
-
-          <div class="section-title">MKO-modules (4 los + extern)</div>
-          <ul class="clean-list">
-            <li><strong>1. Blinde muur:</strong> Draaideurkast <code>138–140 &times; 60 &times; 248</code> (<code>3&times;45</code>, Push-to-open).</li>
-            <li><strong>2. Waszone:</strong> Lage wasmachinekast <code>~134 &times; 65 &times; 86,4/90</code> (zonder eigen blad).</li>
-            <li><strong>3. Medicijnkast:</strong> Plafondkast <code>134 &times; 20 &times; 40</code> (<strong>3 verticale draaideuren</strong>, min. hoogte).</li>
-            <li><strong>4. Buitenmuur:</strong> Draaideurkast <code>78–80 &times; 50 &times; 248</code> (2 deuren + paslat).</li>
-            <li><strong>Hoek + blad:</strong> Los <code>16&nbsp;cm</code> paneel + doorlopend blad <code>210 &times; 65–71</code>.</li>
-          </ul>
-
-          <div class="card-ctas">
-            <a class="cta-btn" href="https://www.maatkastenonline.be/nl/gratis-kleurstalen?samples=Green%20Shadow,Atlas%20Oak" target="_blank" rel="noopener">Gratis stalen Green Shadow + Atlas Oak &nearr;</a>
-            <a class="cta-btn secondary" href="fase-3/alternatief-4/fiche.md">Volledige fiche &rarr;</a>
+        <div class="plan-frame" data-lb="3" role="button" tabindex="0" aria-label="Open aanzicht garagemuur SVG op volledig scherm">
+          <img src="finaal/aanzicht-garagemuur.svg" alt="Vooraanzicht Garagemuur Finale Versie">
+        </div>
+        <div class="card-body">
+          <p>Open hoek rechts (<code>40&nbsp;cm</code> open, <strong>2 schappen</strong>, géén deur), waskast op vloerniveau (<code>126,4&times;90</code>), <code>55&nbsp;cm</code> open muur, <strong>greeploze 3-deurs medicijnkast (<code>124&times;50&times;20</code>, géén LED)</strong>, <code>53&nbsp;cm</code> vrij, <code>3,6&nbsp;cm</code> strook en garagedeur.</p>
+          <div class="plan-actions">
+            <button type="button" class="btn btn-sm" data-lb-btn="3">Grootbeeld</button>
+            <a class="btn btn-sm secondary" href="finaal/aanzicht-garagemuur.svg" target="_blank" rel="noopener">Open SVG &nearr;</a>
           </div>
         </div>
       </article>
 
+      <article class="card">
+        <div class="card-head">
+          <div>
+            <h3>Vooraanzicht Blinde muur</h3>
+            <p>208,5 &times; 248 cm &middot; doorsnede op y = 95 cm &middot; 80 + 128,5 cm</p>
+          </div>
+        </div>
+        <div class="plan-frame" data-lb="4" role="button" tabindex="0" aria-label="Open aanzicht blinde muur SVG op volledig scherm">
+          <img src="finaal/aanzicht-blinde-muur.svg" alt="Vooraanzicht Blinde muur Finale Versie">
+        </div>
+        <div class="card-body">
+          <p>Hoge kast <code>80&times;55&times;248</code> (<strong>2 deuren, Pure messing grepen 20 cm</strong>), open hoekkast links (<code>128,5&times;55</code>, <code>63,5&nbsp;cm</code> open met <strong>2 schappen</strong>), 2 planken (<code>105&nbsp;cm</code>), messing stang (<code>60&nbsp;cm</code>) en voorgrond <code>65d / 20d</code>.</p>
+          <div class="plan-actions">
+            <button type="button" class="btn btn-sm" data-lb-btn="4">Grootbeeld</button>
+            <a class="btn btn-sm secondary" href="finaal/aanzicht-blinde-muur.svg" target="_blank" rel="noopener">Open SVG &nearr;</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <div>
+            <h3>Vooraanzicht Buitenmuur</h3>
+            <p>325 &times; 248 cm &middot; vrijstaande kast 80&times;50 (Pure messing)</p>
+          </div>
+        </div>
+        <div class="plan-frame" data-lb="5" role="button" tabindex="0" aria-label="Open aanzicht buitenmuur SVG op volledig scherm">
+          <img src="finaal/aanzicht-buitenmuur.svg" alt="Vooraanzicht Buitenmuur Finale Versie">
+        </div>
+        <div class="card-body">
+          <p>Behouden open kast (<code>40&times;60</code>), vrijstaande Natural Sage kast (<code>80&times;50</code>, <strong>2 deuren, Pure messing grepen</strong>), <code>38&nbsp;cm</code> vrij met schakelaar, buitendeur (<code>104&nbsp;cm</code>), <code>8&nbsp;cm</code> vrij en <code>55d</code> zijpaneel hoge kast.</p>
+          <div class="plan-actions">
+            <button type="button" class="btn btn-sm" data-lb-btn="5">Grootbeeld</button>
+            <a class="btn btn-sm secondary" href="finaal/aanzicht-buitenmuur.svg" target="_blank" rel="noopener">Open SVG &nearr;</a>
+          </div>
+        </div>
+      </article>
     </section>
 
-    <!-- VERGELIJKINGSTABEL -->
-    <section class="comparison-section">
-      <div class="comparison-head">
-        <h2>Overzicht &amp; vergelijking van de 4 Fase 3 varianten</h2>
-        <p>Identieke uitvoerbare Maatkasten Online module-opbouw; enkel de kleurcombinatie en medicijnkasthoogte verschillen.</p>
+    <!-- SECTIE 3: KLEUREN & MATERIALEN -->
+    <div class="sec-head" id="kleuren">
+      <h2><span class="sec-tag">03</span> Definitief Maatkasten Online kleurenpalet</h2>
+      <p>Klik op een staal of kleurblok om de hexcode te kopiëren.</p>
+    </div>
+
+    <section class="colors-layout">
+      <div class="hero-stalen">
+        <button type="button" class="staal-card" data-copy="#ABA895">
+          <img src="kleuren/stalen/natural-sage.jpg" alt="Officiële MKO-staal Natural Sage">
+          <div class="staal-card-body">
+            <div class="staal-role">Alle kasten &amp; open hoekinterieur</div>
+            <div class="staal-title">Natural Sage</div>
+            <div class="staal-code">NCS S3005-G80Y &middot; ~#ABA895 &middot; Nieuw</div>
+            <div class="staal-desc">Effen mat (soft pearl). Rustig, warm vergrijsd saliegroen dat zacht oogt bij noorder- en tuindaglicht.</div>
+          </div>
+        </button>
+
+        <button type="button" class="staal-card" data-copy="#C5A27A">
+          <img src="kleuren/stalen/essential-oak-naturel.jpg" alt="Officiële MKO-staal Essential Oak Naturel">
+          <div class="staal-card-body">
+            <div class="staal-role">Werkblad, planken, pegboard &amp; kader</div>
+            <div class="staal-title">Essential Oak Naturel</div>
+            <div class="staal-code">Houtdecor &middot; ~#C5A27A</div>
+            <div class="staal-desc">Natuurlijk warm eikdecor met voelbare nerfstructuur; geeft contrast en warmte tegen het matte sage.</div>
+          </div>
+        </button>
       </div>
+
+      <div class="swatches-box">
+        <h3>Ondersteunende ruimte- &amp; accentkleuren</h3>
+        <div class="swatches-grid">
+          <button type="button" class="swatch-btn" data-copy="#E6DCCB">
+            <span class="swatch-chip" style="background:#E6DCCB;"></span>
+            <span><span class="swatch-name">Warm zandbeige</span><br><span class="swatch-hex">Muren &middot; #E6DCCB</span></span>
+          </button>
+          <button type="button" class="swatch-btn" data-copy="#C6A45B">
+            <span class="swatch-chip" style="background:#C6A45B;"></span>
+            <span><span class="swatch-name">Pure messing</span><br><span class="swatch-hex">Grepen &middot; #C6A45B</span></span>
+          </button>
+          <button type="button" class="swatch-btn" data-copy="#C47A5A">
+            <span class="swatch-chip" style="background:#C47A5A;"></span>
+            <span><span class="swatch-name">Terracotta</span><br><span class="swatch-hex">Accent &middot; #C47A5A</span></span>
+          </button>
+          <button type="button" class="swatch-btn" data-copy="#CFC6B8">
+            <span class="swatch-chip" style="background:#CFC6B8;"></span>
+            <span><span class="swatch-name">Matte greige</span><br><span class="swatch-hex">Vloer &middot; #CFC6B8</span></span>
+          </button>
+          <button type="button" class="swatch-btn" data-copy="#F5F1E8">
+            <span class="swatch-chip" style="background:#F5F1E8;"></span>
+            <span><span class="swatch-name">Warm off-white</span><br><span class="swatch-hex">Plafond &middot; #F5F1E8</span></span>
+          </button>
+        </div>
+        <div class="btn-row">
+          <a class="btn" href="https://www.maatkastenonline.be/nl/gratis-kleurstalen?samples=Natural%20Sage,Essential%20Oak%20Naturel" target="_blank" rel="noopener">Gratis stalen aanvragen bij MKO &nearr;</a>
+          <a class="btn secondary" href="kleuren.html#match-alt-23">Alle 24 MKO-decors &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTIE 4: MKO MODULES -->
+    <div class="sec-head" id="modules">
+      <h2><span class="sec-tag">04</span> Definitieve kasten- &amp; modulelijst (Maatkasten Online + extern)</h2>
+      <p>Exacte eindmaten met Pure messing grepen, open L-hoekkast (2 schappen) en greeploze medicijnkast. Zie ook <a href="maadkastenonline.md"><strong>maadkastenonline.md</strong></a>.</p>
+    </div>
+
+    <section class="table-card">
       <div class="table-wrap">
         <table>
           <thead>
             <tr>
-              <th>Kenmerk</th>
-              <th>Alt 1 (Groep A)</th>
-              <th>Alt 2 (Groep A)</th>
-              <th>Alt 3 (Groep B)</th>
-              <th>Alt 4 (Groep B)</th>
+              <th>#</th>
+              <th>Onderdeel</th>
+              <th>Configurator / leverancier</th>
+              <th>Definitieve maten (B &times; D &times; H)</th>
+              <th>Indeling &amp; grepen</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td class="crit">Basisontwerp</td>
-              <td>Fase 2 &middot; Alt 1</td>
-              <td>Fase 2 &middot; Alt 3</td>
-              <td>Fase 2 &middot; Alt 1</td>
-              <td>Fase 2 &middot; Alt 3</td>
+              <td><strong>1</strong></td>
+              <td><strong>Hoge kast naast hoekkast (Blinde muur)</strong></td>
+              <td>MKO: <em>Draaideurkast</em></td>
+              <td><code>80 &times; 55 &times; 248 cm</code></td>
+              <td><strong>2 deuren</strong> (2&times;40&nbsp;cm), <strong>Pure handgrepen in messing</strong> (20&nbsp;cm verticaal). <code>8&nbsp;cm</code> vrij tot buitendeur.</td>
+            </tr>
+            <tr class="highlight-row">
+              <td><strong>2</strong></td>
+              <td><strong>Open L-hoekkast — Links (Blinde muur)</strong></td>
+              <td>Open maatwerkpanelen Natural Sage</td>
+              <td><code>128,5 &times; 55 &times; 90 cm</code></td>
+              <td><strong>Zonder deuren</strong>, open met <strong>2 schappen</strong> (= 3 vakken). Zichtbare open breedte: <code>63,5&nbsp;cm</code>.</td>
+            </tr>
+            <tr class="highlight-row">
+              <td><strong>3</strong></td>
+              <td><strong>Open L-hoekkast — Rechts (Garagemuur)</strong></td>
+              <td>Open maatwerkpanelen Natural Sage</td>
+              <td><code>95 &times; 65 &times; 90 cm</code></td>
+              <td><strong>Zonder deuren</strong>, open met <strong>2 schappen</strong> (= 3 vakken). Zichtbare open breedte: <code>40&nbsp;cm</code>.</td>
             </tr>
             <tr>
-              <td class="crit">Kastkleur (MKO)</td>
-              <td><span class="chip-dot" style="background:#8592A3;"></span><strong>Silver Blue</strong><br><code>NCS S4010-R90B</code></td>
-              <td><span class="chip-dot" style="background:#ABA895;"></span><strong>Natural Sage</strong><br><code>NCS S3005-G80Y</code></td>
-              <td><span class="chip-dot" style="background:#909A8F;"></span><strong>Industrial Green</strong><br><code>NCS S3010-G10Y</code></td>
-              <td><span class="chip-dot" style="background:#51503E;"></span><strong>Green Shadow</strong><br><code>NCS S 6010-G70Y</code></td>
+              <td><strong>4</strong></td>
+              <td><strong>Lage waskast (Garagemuur)</strong></td>
+              <td>MKO: <em>Lage wasmachinekast</em></td>
+              <td><code>126,4 &times; 65 &times; 90 cm</code></td>
+              <td>Droogkast + wasmachine op vloerniveau, <strong>zonder eigen boventablet</strong> (doorlopend L-werkblad).</td>
             </tr>
             <tr>
-              <td class="crit">Houtdecor / blad</td>
-              <td><span class="chip-dot" style="background:#CBAF91;"></span><strong>Atlas Oak</strong></td>
-              <td><span class="chip-dot" style="background:#C5A27A;"></span><strong>Essential Oak Naturel</strong></td>
-              <td><span class="chip-dot" style="background:#C5A27A;"></span><strong>Essential Oak Naturel</strong></td>
-              <td><span class="chip-dot" style="background:#CBAF91;"></span><strong>Atlas Oak</strong></td>
+              <td><strong>5</strong></td>
+              <td><strong>Hangende medicijnkast (Garagemuur)</strong></td>
+              <td>MKO: <em>Plafondkast / Hangkast</em></td>
+              <td><code>124 &times; 20 &times; 50 cm</code></td>
+              <td><strong>3 verticale deuren</strong> (&agrave; ~41,3&nbsp;cm), <strong>greeploos (ingewerkte grepen)</strong>, <code>H&nbsp;145–195&nbsp;cm</code>, géén LED.</td>
             </tr>
             <tr>
-              <td class="crit">Medicijnkast</td>
-              <td><code>134 &times; 20 &times; 50 cm</code><br>H 145–195 (<code>53/53</code> vrij)</td>
-              <td><code>134 &times; 20 &times; 40 cm</code><br>H 160–200 (<code>68/48</code> vrij)</td>
-              <td><code>134 &times; 20 &times; 50 cm</code><br>H 145–195 (<code>53/53</code> vrij)</td>
-              <td><code>134 &times; 20 &times; 40 cm</code><br>H 160–200 (<code>68/48</code> vrij)</td>
+              <td><strong>6</strong></td>
+              <td><strong>Vrijstaande kast (Buitenmuur)</strong></td>
+              <td>MKO: <em>Draaideurkast</em></td>
+              <td><code>80 &times; 50 &times; 248 cm</code></td>
+              <td><strong>2 deuren</strong> (2&times;40&nbsp;cm), <strong>Pure handgrepen in messing</strong> (20&nbsp;cm verticaal), direct tegen Open kast.</td>
             </tr>
             <tr>
-              <td class="crit">Deuren medicijnkast</td>
-              <td colspan="4">3 verticale greeploze Push-to-open draaideuren (&agrave; ~<code>44,7 cm</code>), géén klepdeuren, géén LED</td>
-            </tr>
-            <tr>
-              <td class="crit">Hoek &amp; werkblad</td>
-              <td colspan="4">Gesloten <code>16 cm</code> hoekpaneel in kastkleur (of los <code>15 cm</code> uittrekrekje) + doorlopend blad <code>210 &times; 65–71 cm</code> (extern of losse MKO-offerte <code>36 mm</code>)</td>
+              <td><strong>&mdash;</strong></td>
+              <td><strong>Doorlopend L-werkblad &amp; accessoires</strong></td>
+              <td>Extern <em>(of losse MKO-offerte 36 mm)</em></td>
+              <td>L-blad <code>H 90 cm</code></td>
+              <td><strong>Essential Oak Naturel</strong>: L-blad (<code>221,4&times;65</code> + <code>128,5&times;55</code>), 2 planken (<code>105&nbsp;cm</code>), pegboard (<code>44&times;56</code>), messing handdoekstang (<code>60&nbsp;cm</code>), vloerstopper.</td>
             </tr>
           </tbody>
         </table>
       </div>
     </section>
 
+    <!-- SECTIE 5: MAATVOERING & CHECKLIST -->
+    <div class="sec-head" id="maatvoering">
+      <h2><span class="sec-tag">05</span> Maatcontrole per wand &amp; aandachtspunten</h2>
+      <p>Alle exacte sommen en technische checks vóór het definitief plaatsen van de bestelling.</p>
+    </div>
+
+    <section class="walls-grid">
+      <div class="wall-card">
+        <h3>Blinde muur <span class="wall-dim">208,5 cm</span></h3>
+        <ul>
+          <li><code>0–80 cm</code>: hoge kast (<code>80 &times; 55 &times; 248 cm</code>, 2 deuren, Pure messing grepen).</li>
+          <li><code>80–208,5 cm</code>: <strong>open hoekkast links zonder deuren</strong> (<code>128,5 &times; 55 &times; 90 cm</code>, 2 schappen, <code>63,5 cm</code> zichtbaar open).</li>
+          <li>Boven hoekblad: 2 zwevende planken (<code>105 cm</code>, <code>H 150/185</code>) &amp; messing stang (<code>60 cm</code>, <code>H 142</code>).</li>
+          <li><em>Som:</em> <code>80 + 128,5 = 208,5 cm</code> (exact, 0 cm losse paslat).</li>
+        </ul>
+      </div>
+
+      <div class="wall-card">
+        <h3>Garagemuur <span class="wall-dim">325 cm*</span></h3>
+        <ul>
+          <li><code>0–95 cm</code>: <strong>open hoekkast rechts zonder deuren</strong> (<code>95 &times; 65 &times; 90 cm</code>, 2 schappen, <code>40 cm</code> open) + pegboard (<code>44&times;56</code>).</li>
+          <li><code>95–221,4 cm</code>: lage waskast (<code>126,4 &times; 65 &times; 90 cm</code>, vloerniveau, <code>5 cm</code> leidingruimte).</li>
+          <li><code>96,2–220,2 cm</code> boven: <strong>medicijnkast</strong> <code>124 &times; 20 &times; 50 cm</code> (<code>H 145–195</code>, 3 deuren, ingewerkte grepen, geen LED).</li>
+          <li><code>221,4–225 cm</code>: <code>3,6 cm</code> vrije wand &middot; <code>225–322 cm</code>: garagedeur &middot; <code>322–325 cm</code>: <code>3 cm*</code> eindstrook.</li>
+        </ul>
+      </div>
+
+      <div class="wall-card">
+        <h3>Buitenmuur <span class="wall-dim">325 cm</span></h3>
+        <ul>
+          <li><code>0–55 cm</code>: zijpaneel hoge kast (<code>55 cm</code> diep).</li>
+          <li><code>55–63 cm</code>: <code>8 cm</code> vrije ruimte (discrete vloerstopper aanbevolen voor de greep/deurklink).</li>
+          <li><code>63–167 cm</code>: glazen buitendeur (<code>104 cm</code>, Essential Oak Naturel kader).</li>
+          <li><code>167–205 cm</code>: <code>38 cm</code> vrije wand met schakelaar (<code>H 105</code>).</li>
+          <li><code>205–285 cm</code>: vrijstaande kast (<code>80 &times; 50 &times; 248 cm</code>, 2 deuren, Pure messing) + <code>40 cm</code> behouden Open kast.</li>
+        </ul>
+      </div>
+
+      <div class="wall-card">
+        <h3>Keukenmuur <span class="wall-dim">208,5 cm</span></h3>
+        <ul>
+          <li><code>0–60 cm</code>: diepte te behouden Open kast (<code>40 &times; 60 cm</code>).</li>
+          <li><code>60–157 cm</code>: keukendeur (<code>82 cm</code> opening, <code>97 cm</code> incl. stijl, <code>17 cm</code> vrij tot vrijstaande kast bij 90&deg;).</li>
+          <li><code>157–208,5 cm</code>: vrije zandbeige wand (<code>51,5 cm</code>).</li>
+        </ul>
+      </div>
+    </section>
+
     <div class="info-box">
-      <strong>Aandachtspunten vóór bestelling bij Maatkasten Online:</strong>
-      Lees <a href="maadkastenonline.md"><strong>maadkastenonline.md</strong></a> voor het volledige technische overzicht:
-      vaste diepte <code>65 cm</code> van de MKO-wasmodule, standaard <code>5 cm</code> zijpaslat, krappe binnendiepte bij <code>18 cm</code> (vandaar aanbeveling <code>20 cm</code>),
-      optie <strong>overschilderbaar MDF</strong> (enige optie voor ingefreesde grepen of exacte eigen lakkleur), en de <strong>4 concrete vragen</strong> om vooraf naar <code>info@maatkastenonline.be</code> te mailen.
+      <strong>4 belangrijke afmeting- &amp; bestelchecks vóór definitieve order bij Maatkasten Online:</strong>
+      <ul>
+        <li><strong>Waskast <code>B 126,4 cm</code> (krappe speling!):</strong> met 3 verticale wanden van <code>18 mm</code> (<code>5,4 cm</code>) blijft netto <code>121,0 cm</code> over = <code>60,5 cm</code> per toestel (<strong><code>2,5 mm</code> per kant</strong>). Controleer exact de breedte van wasmachine &amp; droogkast en vraag bij MKO na of dit trillingsvrij past.</li>
+        <li><strong>Blinde muur <code>80 + 128,5 = 208,5 cm</code> &amp; Garagemuur <code>3,6 cm</code>:</strong> geen paslat links → check of de linkerdeur + messing greep vlot opent naast de muur; check ook of het garagedeur-chambrant binnen de <code>3,6 cm</code> blijft.</li>
+        <li><strong>Kasthoogte <code>H 248 cm</code> bij plafond <code>248 cm</code>:</strong> meet op 3 plaatsen (<em>Regel van 3</em>) en controleer of staand monteren mogelijk is (vaak <code>245–246 cm</code> + bovenpaslat).</li>
+        <li><strong>Medicijnkast <code>124 &times; 50 &times; 20 cm</code> met ingewerkte grepen:</strong> bij MKO zijn ingefreesde grepen standaard enkel op overschilderbaar MDF; vraag na welke ingewerkte greep mogelijk is op <strong>Natural Sage</strong> melamine (of kies tip-on / greeplijst).</li>
+      </ul>
     </div>
 
     <div class="note-box">
-      <strong>Maatvoering &amp; proefstalen:</strong>
-      Meet vóór bestelling elke wand op 3 plaatsen (Regel van 3) en los het verschil tussen <strong>325&nbsp;cm en 328&nbsp;cm</strong> op met een lasermeter.
-      Beoordeel gratis fysieke stalen altijd in het daglicht van de glazen buitendeur — zie ook de <a href="kleuren.html"><strong>24 officiële decors</strong></a> en de eerdere <a href="fase-2.html"><strong>Fase 2-selectie</strong></a>.
+      <strong>Laatste meetcontrole:</strong> Los met een lasermeter het kleine verschil tussen <strong>325&nbsp;cm en 328&nbsp;cm</strong> op (aangeduid met <code>3*</code> naast de garagedeur),
+      en meet hoever kraan, afvoer en stopcontacten op de Garagemuur uitsteken (max. <code>5 cm</code> bij <code>D 65 cm</code> waskast). Bestel een discrete <strong>vloerstopper</strong> voor de buitendeur.
     </div>
 
     <footer>
@@ -1103,10 +1273,11 @@
     </footer>
   </main>
 
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Afbeelding op volledig scherm">
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Beeld op volledig scherm">
     <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Sluiten">&times;</button>
-    <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="Vorige afbeelding">&#8249;</button>
-    <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Volgende afbeelding">&#8250;</button>
+    <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="Vorige">&lsaquo;</button>
+    <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Volgende">&rsaquo;</button>
     <div class="lb-inner">
       <img class="lb-media" id="lb-img" src="" alt="">
       <div class="lb-caption">
@@ -1120,10 +1291,36 @@
 
   <script>
     const LB_ITEMS = [
-      { alt: "1", src: "fase-3/alternatief-1/impressie-1.png", caption: "Fase 3 · Alternatief 1 — Silver Blue (NCS S4010-R90B) & Atlas Oak · basis F2 Alt 1 (medicijnkast 20d×50h, 3 draaideuren)" },
-      { alt: "2", src: "fase-3/alternatief-2/impressie-1.png", caption: "Fase 3 · Alternatief 2 — Natural Sage (NCS S3005-G80Y) & Essential Oak Naturel · basis F2 Alt 3 (medicijnkast 20d×40h, 3 draaideuren)" },
-      { alt: "3", src: "fase-3/alternatief-3/impressie-1.png", caption: "Fase 3 · Alternatief 3 — Industrial Green (NCS S3010-G10Y) & Essential Oak Naturel · basis F2 Alt 1 (medicijnkast 20d×50h, 3 draaideuren)" },
-      { alt: "4", src: "fase-3/alternatief-4/impressie-1.png", caption: "Fase 3 · Alternatief 4 — Green Shadow (NCS S 6010-G70Y) & Atlas Oak · basis F2 Alt 3 (medicijnkast 20d×40h, 3 draaideuren)" }
+      {
+        src: "finaal/impressie-1.jpg",
+        svg: false,
+        caption: "Impressie 1 — Zicht vanuit de keukendeur (Natural Sage, Essential Oak, Pure messing grepen, open L-hoekkast met 2 schappen & 124×50×20 medicijnkast)"
+      },
+      {
+        src: "finaal/impressie-2.jpg",
+        svg: false,
+        caption: "Impressie 2 — Extra zicht vanuit de buitendeur (2-deurs 80×55 kast met Pure messing grepen, open L-hoekkast met 2 schappen & greeploze medicijnkast)"
+      },
+      {
+        src: "finaal/plattegrond.svg",
+        svg: true,
+        caption: "Plattegrond Finale Versie (1 cm = 2 px) — 208,5 × 325 cm, Pure messing grepen, open L-hoekkast (2 schappen) en 124×20×50 medicijnkast"
+      },
+      {
+        src: "finaal/aanzicht-garagemuur.svg",
+        svg: true,
+        caption: "Vooraanzicht Garagemuur Finale Versie — open hoek rechts (95×65, 2 schappen), waskast 126,4×90 en greeploze 124×50×20 medicijnkast"
+      },
+      {
+        src: "finaal/aanzicht-blinde-muur.svg",
+        svg: true,
+        caption: "Vooraanzicht Blinde muur Finale Versie — 80×55 hoge kast (Pure messing), open hoekkast 128,5×55 (2 schappen) en voorgrond 65d/20d"
+      },
+      {
+        src: "finaal/aanzicht-buitenmuur.svg",
+        svg: true,
+        caption: "Vooraanzicht Buitenmuur Finale Versie — behouden open kast (40×60), vrijstaande kast 80×50 (Pure messing) en Essential Oak buitendeurkader"
+      }
     ];
 
     const lightbox = document.getElementById("lightbox");
@@ -1146,6 +1343,7 @@
       lbImg.alt = item.caption;
       lbText.textContent = item.caption;
       lbCounter.textContent = "(" + (lbIdx + 1) + " / " + LB_ITEMS.length + ")";
+      lightbox.classList.toggle("is-svg", item.svg);
     }
 
     function stepLightbox(delta) {
@@ -1153,15 +1351,18 @@
       updateLightbox();
     }
 
-    document.querySelectorAll(".hero-frame").forEach((frame) => {
-      const idx = LB_ITEMS.findIndex((it) => it.alt === frame.dataset.alt);
-      frame.addEventListener("click", () => openLightbox(idx >= 0 ? idx : 0));
-      frame.addEventListener("keydown", (e) => {
+    document.querySelectorAll("[data-lb]").forEach((el) => {
+      el.addEventListener("click", () => openLightbox(Number(el.dataset.lb)));
+      el.addEventListener("keydown", (e) => {
         if (e.key === "Enter" || e.key === " ") {
           e.preventDefault();
-          openLightbox(idx >= 0 ? idx : 0);
+          openLightbox(Number(el.dataset.lb));
         }
       });
+    });
+
+    document.querySelectorAll("[data-lb-btn]").forEach((btn) => {
+      btn.addEventListener("click", () => openLightbox(Number(btn.dataset.lbBtn)));
     });
 
     document.getElementById("lb-close").addEventListener("click", closeLightbox);
@@ -1183,17 +1384,21 @@
       toast.textContent = msg;
       toast.classList.add("show");
       clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => toast.classList.remove("show"), 1800);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 2000);
+    }
+
+    function copyText(val, label) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(val).then(() => showToast(label)).catch(() => showToast("Kopieer handmatig: " + val.slice(0, 40)));
+      } else {
+        showToast("Kopieer handmatig");
+      }
     }
 
     document.querySelectorAll("[data-copy]").forEach((btn) => {
       btn.addEventListener("click", () => {
         const val = btn.dataset.copy;
-        if (navigator.clipboard && navigator.clipboard.writeText) {
-          navigator.clipboard.writeText(val).then(() => showToast("Gekopieerd: " + val)).catch(() => showToast("Kleurcode: " + val));
-        } else {
-          showToast("Kleurcode: " + val);
-        }
+        copyText(val, "Gekopieerd: " + val);
       });
     });
   </script>
