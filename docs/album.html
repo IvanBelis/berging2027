@@ -2,7 +2,7 @@
 <html lang="nl">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Foto- &amp; Planalbum — Berging &amp; Wasplaats 2027</title>
   <style>
     :root {
@@ -471,6 +471,41 @@
     .stage-prev { left: 14px; }
     .stage-next { right: 14px; }
 
+    .slide-fs-bar { display: none; }
+
+    .fs-btn,
+    .fs-counter {
+      background: rgba(20, 17, 14, 0.62);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .fs-btn {
+      padding: 6px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .fs-btn:hover { background: rgba(20, 17, 14, 0.82); }
+
+    .fs-btn.active {
+      background: #FFFFFF;
+      color: #2F2923;
+      border-color: #FFFFFF;
+    }
+
+    .fs-counter {
+      padding: 6px 11px;
+      font-size: 12.5px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+
     .filmstrip {
       display: flex;
       gap: 10px;
@@ -564,62 +599,105 @@
     .lightbox {
       position: fixed;
       inset: 0;
-      background: rgba(20, 17, 14, 0.94);
+      width: 100vw;
+      height: 100vh;
+      height: 100dvh;
+      background: #14110E;
       display: none;
-      flex-direction: column;
       z-index: 1000;
     }
 
-    .lightbox.open { display: flex; }
+    .lightbox.open { display: block; }
+    .lightbox.is-plan { background: #FFFFFF; }
 
     .lb-topbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 1020;
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding: 12px 18px;
+      gap: 8px;
+      padding: max(10px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) 14px max(12px, env(safe-area-inset-left));
+      background: linear-gradient(to bottom, rgba(20, 17, 14, 0.55) 0%, rgba(20, 17, 14, 0) 100%);
       color: #F3ECE2;
-      flex-shrink: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
     }
 
-    .lb-meta { display: flex; align-items: center; gap: 10px; }
-    .lb-counter { font-weight: 700; font-size: 13.5px; font-variant-numeric: tabular-nums; }
-    .lb-controls { display: flex; gap: 8px; }
+    .lightbox.is-plan .lb-topbar {
+      background: linear-gradient(to bottom, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0) 100%);
+    }
+
+    .lb-meta { display: flex; align-items: center; gap: 8px; pointer-events: auto; }
+    .lb-counter {
+      background: rgba(20, 17, 14, 0.62);
+      color: #FFFFFF;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 12.5px;
+      font-variant-numeric: tabular-nums;
+      white-space: nowrap;
+    }
+    .lb-controls { display: flex; align-items: center; gap: 8px; pointer-events: auto; }
 
     .lb-action {
-      border: 1px solid rgba(255, 255, 255, 0.28);
-      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(20, 17, 14, 0.62);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
       color: #FFFFFF;
       padding: 6px 12px;
       border-radius: 999px;
       font-size: 12.5px;
       font-weight: 600;
       cursor: pointer;
+      white-space: nowrap;
     }
 
-    .lb-action:hover { background: rgba(255, 255, 255, 0.26); }
+    .lb-action:hover { background: rgba(20, 17, 14, 0.82); }
+
+    .lb-action.active {
+      background: #FFFFFF;
+      color: #2F2923;
+      border-color: #FFFFFF;
+    }
 
     .lb-stage {
-      flex: 1;
-      overflow: auto;
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
       display: flex;
       align-items: center;
       justify-content: center;
-      padding: 12px 64px;
+      padding: 0;
       touch-action: pan-x pan-y;
     }
 
     .lb-stage.zoomed {
+      overflow: auto;
       align-items: flex-start;
       justify-content: flex-start;
-      padding: 24px;
+      padding: 0;
     }
 
     .lb-media {
+      width: 100%;
+      height: 100%;
       max-width: 100%;
       max-height: 100%;
-      border-radius: 8px;
-      background: #FFFFFF;
-      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+      object-fit: contain;
+      border-radius: 0;
+      background: transparent;
+      box-shadow: none;
       cursor: zoom-in;
       display: block;
     }
@@ -628,6 +706,8 @@
       max-width: none;
       max-height: none;
       width: 175%;
+      height: auto;
+      object-fit: initial;
       cursor: zoom-out;
       margin: auto;
     }
@@ -639,8 +719,10 @@
       width: 46px;
       height: 46px;
       border-radius: 50%;
-      border: 1px solid rgba(255, 255, 255, 0.3);
-      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      background: rgba(20, 17, 14, 0.5);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
       color: #FFFFFF;
       font-size: 24px;
       line-height: 1;
@@ -649,32 +731,228 @@
       justify-content: center;
       cursor: pointer;
       z-index: 1010;
+      transition: opacity 0.2s ease;
     }
 
-    .lb-nav:hover { background: rgba(255, 255, 255, 0.28); }
+    .lb-nav:hover { background: rgba(20, 17, 14, 0.78); }
     .lb-prev { left: 14px; }
     .lb-next { right: 14px; }
 
     .lb-bottom {
-      padding: 10px 20px 16px;
-      text-align: center;
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 1020;
+      max-height: 45dvh;
+      overflow-y: auto;
+      padding: 12px 16px max(14px, env(safe-area-inset-bottom));
+      background: rgba(20, 17, 14, 0.9);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      text-align: left;
       color: #F3ECE2;
-      font-size: 13.5px;
-      flex-shrink: 0;
+      font-size: 13px;
+    }
+
+    .lightbox.info-open .lb-bottom { display: block; }
+    .lightbox.ui-hidden .lb-topbar {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(-10px);
+    }
+    .lightbox.ui-hidden .lb-meta,
+    .lightbox.ui-hidden .lb-controls { pointer-events: none; }
+    .lightbox.ui-hidden .lb-nav,
+    .lightbox.is-zoomed .lb-nav {
+      opacity: 0;
+      pointer-events: none;
     }
 
     .lb-bottom strong { display: block; margin-bottom: 2px; font-size: 14.5px; }
     .lb-bottom span { color: #CFC2AF; font-size: 12.5px; }
+
+    @media (max-width: 1024px), (max-height: 640px) {
+      body.mode-slide { overflow: hidden; }
+      body.mode-slide .topbar,
+      body.mode-slide .keyboard-hint,
+      body.mode-slide .filmstrip,
+      body.mode-slide #slide-open-lb { display: none; }
+      body.mode-slide main { padding: 0; max-width: none; }
+
+      body.mode-slide .slide-viewer {
+        position: fixed;
+        inset: 0;
+        width: 100vw;
+        height: 100vh;
+        height: 100dvh;
+        z-index: 600;
+        background: #14110E;
+        gap: 0;
+      }
+
+      body.mode-slide .slide-stage {
+        width: 100%;
+        height: 100%;
+        border: none;
+        border-radius: 0;
+        box-shadow: none;
+        background: #14110E;
+        position: relative;
+        overflow: hidden;
+      }
+
+      body.mode-slide .slide-stage.is-plan { background: #FFFFFF; }
+
+      body.mode-slide .slide-media-wrap {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        min-height: 0;
+        max-height: none;
+        padding: 0;
+        background: #14110E;
+        cursor: pointer;
+        overflow: hidden;
+        touch-action: pan-x pan-y;
+      }
+
+      body.mode-slide .slide-stage.is-plan .slide-media-wrap {
+        background: #FFFFFF;
+        padding: 0;
+        border-bottom: none;
+      }
+
+      body.mode-slide .slide-media-wrap img {
+        width: 100%;
+        height: 100%;
+        max-width: 100%;
+        max-height: 100%;
+        object-fit: contain;
+        display: block;
+      }
+
+      body.mode-slide .slide-media-wrap.zoomed {
+        overflow: auto;
+        align-items: flex-start;
+        justify-content: flex-start;
+      }
+
+      body.mode-slide .slide-media-wrap.zoomed img {
+        width: 185%;
+        height: auto;
+        max-width: none;
+        max-height: none;
+        object-fit: initial;
+        margin: auto;
+      }
+
+      body.mode-slide .slide-fs-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 8px;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 620;
+        padding: max(10px, env(safe-area-inset-top)) max(12px, env(safe-area-inset-right)) 14px max(12px, env(safe-area-inset-left));
+        background: linear-gradient(to bottom, rgba(20, 17, 14, 0.55) 0%, rgba(20, 17, 14, 0) 100%);
+        pointer-events: none;
+        transition: opacity 0.2s ease, transform 0.2s ease;
+      }
+
+      body.mode-slide .slide-stage.is-plan .slide-fs-bar {
+        background: linear-gradient(to bottom, rgba(255, 255, 255, 0.72) 0%, rgba(255, 255, 255, 0) 100%);
+      }
+
+      body.mode-slide .slide-fs-left,
+      body.mode-slide .slide-fs-right {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        pointer-events: auto;
+      }
+
+      body.mode-slide .slide-stage.ui-hidden .slide-fs-bar {
+        opacity: 0;
+        pointer-events: none;
+        transform: translateY(-10px);
+      }
+
+      body.mode-slide .slide-stage.ui-hidden .slide-fs-left,
+      body.mode-slide .slide-stage.ui-hidden .slide-fs-right { pointer-events: none; }
+
+      body.mode-slide .stage-nav {
+        position: fixed;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 615;
+        width: 40px;
+        height: 40px;
+        font-size: 22px;
+        background: rgba(20, 17, 14, 0.5);
+        color: #FFFFFF;
+        border: 1px solid rgba(255, 255, 255, 0.24);
+        backdrop-filter: blur(6px);
+        -webkit-backdrop-filter: blur(6px);
+        box-shadow: none;
+        transition: opacity 0.2s ease;
+      }
+
+      body.mode-slide .stage-prev { left: max(8px, env(safe-area-inset-left)); }
+      body.mode-slide .stage-next { right: max(8px, env(safe-area-inset-right)); }
+
+      body.mode-slide .slide-stage.ui-hidden .stage-nav,
+      body.mode-slide .slide-stage.is-zoomed .stage-nav {
+        opacity: 0;
+        pointer-events: none;
+      }
+
+      body.mode-slide .slide-stage .plate-footer {
+        display: none;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 625;
+        max-height: 55dvh;
+        overflow-y: auto;
+        padding: 14px 16px max(16px, env(safe-area-inset-bottom));
+        background: rgba(20, 17, 14, 0.9);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        color: #FBF8F3;
+        border-top: 1px solid rgba(255, 255, 255, 0.16);
+      }
+
+      body.mode-slide .slide-stage.info-open .plate-footer { display: flex; }
+      body.mode-slide .slide-stage .plate-title { color: #FFFFFF; font-size: 15px; }
+      body.mode-slide .slide-stage .plate-caption { color: #DDD2C2; font-size: 12.8px; }
+      body.mode-slide .slide-stage .plate-num { color: #CBBFA9; }
+      body.mode-slide .slide-stage .plate-actions .btn-subtle {
+        background: rgba(255, 255, 255, 0.14);
+        border-color: rgba(255, 255, 255, 0.28);
+        color: #FFFFFF;
+      }
+
+      #lb-badge { display: none; }
+      .lb-action { padding: 6px 10px; font-size: 12px; }
+      .lb-media { cursor: pointer; }
+      .lb-nav { width: 40px; height: 40px; font-size: 22px; }
+      .lb-prev { left: max(8px, env(safe-area-inset-left)); }
+      .lb-next { right: max(8px, env(safe-area-inset-right)); }
+    }
 
     @media (max-width: 640px) {
       .topbar { padding: 9px 12px; }
       main { padding: 14px 12px 56px; }
       .plate.is-plan .plate-media-btn { padding: 8px; }
       .plate-footer { padding: 12px 14px 14px; }
-      .lb-stage { padding: 10px 14px; }
-      .lb-nav { width: 38px; height: 38px; font-size: 20px; }
-      .lb-prev { left: 8px; }
-      .lb-next { right: 8px; }
       .strip-thumb { flex-basis: 96px; }
       .keyboard-hint { display: none; }
     }
@@ -734,8 +1012,9 @@
         <span class="badge badge-foto" id="lb-badge">Foto</span>
       </div>
       <div class="lb-controls">
+        <button type="button" class="lb-action" id="lb-info" aria-expanded="false">Info</button>
         <button type="button" class="lb-action" id="lb-zoom">Zoom 175%</button>
-        <button type="button" class="lb-action" id="lb-close" aria-label="Sluiten">Sluiten &times;</button>
+        <button type="button" class="lb-action" id="lb-close" aria-label="Sluiten">&times;</button>
       </div>
     </div>
 
@@ -1001,11 +1280,21 @@
       alt: initialAlt,
       type: initialType,
       mode: initialMode,
+      prevMode: initialMode === "slide" ? "scroll" : initialMode,
       activeIdx: 0,
+      slideZoomed: false,
+      slideInfoOpen: false,
+      slideUiHidden: false,
       lbOpen: false,
       lbIdx: 0,
-      lbZoomed: false
+      lbZoomed: false,
+      lbInfoOpen: false,
+      lbUiHidden: false
     };
+
+    function isCompactViewport() {
+      return window.matchMedia("(max-width: 1024px), (max-height: 640px)").matches;
+    }
 
     let filtered = [];
     let plateObserver = null;
@@ -1022,6 +1311,7 @@
     const lbBadge = document.getElementById("lb-badge");
     const lbTitle = document.getElementById("lb-title");
     const lbCaption = document.getElementById("lb-caption");
+    const lbInfoBtn = document.getElementById("lb-info");
     const lbZoomBtn = document.getElementById("lb-zoom");
 
     function itemsInFase() {
@@ -1184,6 +1474,16 @@
       const badgeClass = item.type === "plan" ? "badge-plan" : "badge-foto";
 
       stage.innerHTML =
+        '<div class="slide-fs-bar" id="slide-fs-bar">' +
+          '<div class="slide-fs-left">' +
+            '<button type="button" class="fs-btn" id="slide-fs-exit" aria-label="Terug naar album">&larr; Terug</button>' +
+            '<span class="fs-counter" id="slide-fs-counter">' + (state.activeIdx + 1) + ' / ' + filtered.length + '</span>' +
+          '</div>' +
+          '<div class="slide-fs-right">' +
+            '<button type="button" class="fs-btn" id="slide-fs-info" aria-expanded="false">Info</button>' +
+            '<button type="button" class="fs-btn" id="slide-fs-zoom">Zoom</button>' +
+          '</div>' +
+        '</div>' +
         '<div class="slide-media-wrap" id="slide-media-wrap">' +
           '<button type="button" class="stage-nav stage-prev" id="slide-prev" aria-label="Vorige">&#8249;</button>' +
           '<img id="slide-img" src="' + item.src + '" alt="' + escapeHtml(item.altName + " — " + item.title) + '">' +
@@ -1223,12 +1523,68 @@
       wrap.appendChild(strip);
       root.appendChild(wrap);
 
+      const mediaWrap = document.getElementById("slide-media-wrap");
       document.getElementById("slide-prev").addEventListener("click", (e) => { e.stopPropagation(); stepSlide(-1); });
       document.getElementById("slide-next").addEventListener("click", (e) => { e.stopPropagation(); stepSlide(1); });
-      document.getElementById("slide-media-wrap").addEventListener("click", () => openLightbox(state.activeIdx));
+      document.getElementById("slide-fs-exit").addEventListener("click", (e) => {
+        e.stopPropagation();
+        state.mode = state.prevMode || "scroll";
+        render();
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+      document.getElementById("slide-fs-info").addEventListener("click", (e) => {
+        e.stopPropagation();
+        toggleSlideInfo();
+      });
+      document.getElementById("slide-fs-zoom").addEventListener("click", (e) => {
+        e.stopPropagation();
+        toggleSlideZoom();
+      });
+      mediaWrap.addEventListener("click", () => {
+        if (isCompactViewport()) {
+          if (state.slideInfoOpen) {
+            toggleSlideInfo();
+          } else if (!state.slideZoomed) {
+            state.slideUiHidden = !state.slideUiHidden;
+            stage.classList.toggle("ui-hidden", state.slideUiHidden);
+          }
+        } else {
+          openLightbox(state.activeIdx);
+        }
+      });
       document.getElementById("slide-open-lb").addEventListener("click", () => openLightbox(state.activeIdx));
-      attachSwipe(document.getElementById("slide-media-wrap"), (dir) => stepSlide(dir));
+      attachSwipe(mediaWrap, (dir) => stepSlide(dir));
       scrollActiveThumbIntoView();
+    }
+
+    function toggleSlideInfo() {
+      const stage = document.getElementById("slide-stage");
+      const btn = document.getElementById("slide-fs-info");
+      if (!stage || !btn) return;
+      state.slideInfoOpen = !state.slideInfoOpen;
+      if (state.slideInfoOpen) {
+        state.slideUiHidden = false;
+        stage.classList.remove("ui-hidden");
+      }
+      stage.classList.toggle("info-open", state.slideInfoOpen);
+      btn.classList.toggle("active", state.slideInfoOpen);
+      btn.setAttribute("aria-expanded", String(state.slideInfoOpen));
+    }
+
+    function toggleSlideZoom() {
+      const stage = document.getElementById("slide-stage");
+      const mediaWrap = document.getElementById("slide-media-wrap");
+      const btn = document.getElementById("slide-fs-zoom");
+      if (!stage || !mediaWrap || !btn) return;
+      state.slideZoomed = !state.slideZoomed;
+      stage.classList.toggle("is-zoomed", state.slideZoomed);
+      mediaWrap.classList.toggle("zoomed", state.slideZoomed);
+      btn.classList.toggle("active", state.slideZoomed);
+      btn.textContent = state.slideZoomed ? "100%" : "Zoom";
+      if (!state.slideZoomed) {
+        mediaWrap.scrollTop = 0;
+        mediaWrap.scrollLeft = 0;
+      }
     }
 
     function setSlide(idx) {
@@ -1239,6 +1595,21 @@
       if (!stage) return;
       stage.classList.toggle("is-plan", item.type === "plan");
       stage.classList.toggle("is-foto", item.type !== "plan");
+      state.slideZoomed = false;
+      stage.classList.remove("is-zoomed");
+      const mediaWrap = document.getElementById("slide-media-wrap");
+      if (mediaWrap) {
+        mediaWrap.classList.remove("zoomed");
+        mediaWrap.scrollTop = 0;
+        mediaWrap.scrollLeft = 0;
+      }
+      const zoomBtn = document.getElementById("slide-fs-zoom");
+      if (zoomBtn) {
+        zoomBtn.classList.remove("active");
+        zoomBtn.textContent = "Zoom";
+      }
+      const fsCounter = document.getElementById("slide-fs-counter");
+      if (fsCounter) fsCounter.textContent = (state.activeIdx + 1) + " / " + filtered.length;
       document.getElementById("slide-img").src = item.src;
       document.getElementById("slide-img").alt = item.altName + " — " + item.title;
       document.getElementById("slide-fase").textContent = "Fase " + item.fase;
@@ -1289,6 +1660,10 @@
       computeFiltered();
       syncControlsUI();
       root.innerHTML = "";
+      state.slideZoomed = false;
+      state.slideInfoOpen = false;
+      state.slideUiHidden = false;
+      document.body.classList.toggle("mode-slide", state.mode === "slide" && filtered.length > 0);
       updateCounter(state.activeIdx);
       keyboardHint.innerHTML =
         state.mode === "scroll"
@@ -1319,6 +1694,8 @@
       state.lbOpen = true;
       state.lbIdx = idx;
       state.lbZoomed = false;
+      state.lbInfoOpen = false;
+      state.lbUiHidden = false;
       updateLightbox();
       lightbox.classList.add("open");
       document.body.style.overflow = "hidden";
@@ -1327,8 +1704,12 @@
     function closeLightbox() {
       state.lbOpen = false;
       state.lbZoomed = false;
+      state.lbInfoOpen = false;
+      state.lbUiHidden = false;
       lbStage.classList.remove("zoomed");
-      lightbox.classList.remove("open");
+      lightbox.classList.remove("open", "is-zoomed", "info-open", "ui-hidden");
+      lbInfoBtn.classList.remove("active");
+      lbInfoBtn.setAttribute("aria-expanded", "false");
       document.body.style.overflow = "";
     }
 
@@ -1341,12 +1722,30 @@
       lbBadge.className = "badge " + (item.type === "plan" ? "badge-plan" : "badge-foto");
       lbTitle.textContent = item.altName + " — " + item.title;
       lbCaption.textContent = item.caption;
+      lightbox.classList.toggle("is-plan", item.type === "plan");
+      lightbox.classList.toggle("is-zoomed", state.lbZoomed);
+      lightbox.classList.toggle("info-open", state.lbInfoOpen);
+      lightbox.classList.toggle("ui-hidden", state.lbUiHidden);
+      lbInfoBtn.classList.toggle("active", state.lbInfoOpen);
+      lbInfoBtn.setAttribute("aria-expanded", String(state.lbInfoOpen));
       lbStage.classList.toggle("zoomed", state.lbZoomed);
       lbZoomBtn.textContent = state.lbZoomed ? "Passend (100%)" : "Zoom 175%";
+      lbZoomBtn.classList.toggle("active", state.lbZoomed);
       lbStage.scrollTop = 0;
       lbStage.scrollLeft = 0;
       state.activeIdx = state.lbIdx;
       updateCounter(state.lbIdx);
+    }
+
+    function toggleLbInfo() {
+      state.lbInfoOpen = !state.lbInfoOpen;
+      if (state.lbInfoOpen) {
+        state.lbUiHidden = false;
+        lightbox.classList.remove("ui-hidden");
+      }
+      lightbox.classList.toggle("info-open", state.lbInfoOpen);
+      lbInfoBtn.classList.toggle("active", state.lbInfoOpen);
+      lbInfoBtn.setAttribute("aria-expanded", String(state.lbInfoOpen));
     }
 
     function stepLightbox(delta) {
@@ -1360,7 +1759,13 @@
     function toggleZoom() {
       state.lbZoomed = !state.lbZoomed;
       lbStage.classList.toggle("zoomed", state.lbZoomed);
+      lightbox.classList.toggle("is-zoomed", state.lbZoomed);
       lbZoomBtn.textContent = state.lbZoomed ? "Passend (100%)" : "Zoom 175%";
+      lbZoomBtn.classList.toggle("active", state.lbZoomed);
+      if (!state.lbZoomed) {
+        lbStage.scrollTop = 0;
+        lbStage.scrollLeft = 0;
+      }
     }
 
     function attachSwipe(el, onSwipe) {
@@ -1371,7 +1776,7 @@
         startY = e.touches[0].clientY;
       }, { passive: true });
       el.addEventListener("touchend", (e) => {
-        if (state.lbZoomed && el === lbStage) return;
+        if ((state.lbZoomed && el === lbStage) || (state.slideZoomed && el.id === "slide-media-wrap")) return;
         const t = e.changedTouches[0];
         const dx = t.clientX - startX;
         const dy = t.clientY - startY;
@@ -1400,6 +1805,9 @@
 
     document.querySelectorAll(".seg-btn[data-mode]").forEach((btn) => {
       btn.addEventListener("click", () => {
+        if (btn.dataset.mode === "slide" && state.mode !== "slide") {
+          state.prevMode = state.mode;
+        }
         state.mode = btn.dataset.mode;
         render();
         window.scrollTo({ top: 0, behavior: "smooth" });
@@ -1407,10 +1815,25 @@
     });
 
     document.getElementById("lb-close").addEventListener("click", closeLightbox);
+    lbInfoBtn.addEventListener("click", toggleLbInfo);
     document.getElementById("lb-zoom").addEventListener("click", toggleZoom);
     document.getElementById("lb-prev").addEventListener("click", () => stepLightbox(-1));
     document.getElementById("lb-next").addEventListener("click", () => stepLightbox(1));
-    lbImg.addEventListener("click", (e) => { e.stopPropagation(); toggleZoom(); });
+    lbImg.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (isCompactViewport()) {
+        if (state.lbInfoOpen) {
+          toggleLbInfo();
+        } else if (!state.lbZoomed) {
+          state.lbUiHidden = !state.lbUiHidden;
+          lightbox.classList.toggle("ui-hidden", state.lbUiHidden);
+        } else {
+          toggleZoom();
+        }
+      } else {
+        toggleZoom();
+      }
+    });
     lbStage.addEventListener("click", (e) => { if (e.target === lbStage && !state.lbZoomed) closeLightbox(); });
     attachSwipe(lbStage, (dir) => stepLightbox(dir));
 
@@ -1420,6 +1843,7 @@
         else if (e.key === "ArrowLeft") stepLightbox(-1);
         else if (e.key === "ArrowRight") stepLightbox(1);
         else if (e.key === "z" || e.key === "Z" || e.key === "+") toggleZoom();
+        else if (e.key === "i" || e.key === "I") toggleLbInfo();
         return;
       }
       if (e.target && ["INPUT", "TEXTAREA", "SELECT"].includes(e.target.tagName)) return;
@@ -1428,6 +1852,16 @@
         else if (e.key === "ArrowRight") stepSlide(1);
         else if (e.key === "Home") { e.preventDefault(); setSlide(0); }
         else if (e.key === "End") { e.preventDefault(); setSlide(filtered.length - 1); }
+        else if (isCompactViewport() && e.key === "Escape") {
+          if (state.slideInfoOpen) toggleSlideInfo();
+          else if (state.slideZoomed) toggleSlideZoom();
+          else {
+            state.mode = state.prevMode || "scroll";
+            render();
+          }
+        } else if (isCompactViewport() && (e.key === "i" || e.key === "I")) {
+          toggleSlideInfo();
+        }
       } else if (state.mode === "scroll") {
         if (e.key === "ArrowRight" || e.key === "ArrowDown") { e.preventDefault(); scrollToPlate(state.activeIdx + 1); }
         else if (e.key === "ArrowLeft" || e.key === "ArrowUp") { e.preventDefault(); scrollToPlate(state.activeIdx - 1); }
