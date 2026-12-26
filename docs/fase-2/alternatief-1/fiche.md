@@ -6,9 +6,9 @@
 
 ## 1. Foto-impressie
 
-![Alternatief 1: Mistblauw & Essen + Hogere Medicijnkast](impressie-1.png)
+![Alternatief 1: Mistblauw & Essen + Hogere Medicijnkast](impressie-1.jpg)
 
-*Sfeerimpressie (`impressie-1.png`): alle kasten in zacht mat mistblauw-pastel (`#B8C4CC`), gecombineerd met licht naturel essen (`#D4B895`) voor het doorlopende `210 × 70 cm` plateau (`H 92 cm`), de 2 zwevende hoekplankjes, het pegboard en het buitendeurkader. Rechts zweeft de **extra slanke, hogere medicijnkast (`134 × 18 × 50 cm`, `H 145–195 cm`)** met `53 cm` open kalkzand-muur zowel erboven als eronder (2 brede greeploze klepdeuren, géén LED).*
+*Sfeerimpressie (`impressie-1.jpg`): alle kasten in zacht mat mistblauw-pastel (`#B8C4CC`), gecombineerd met licht naturel essen (`#D4B895`) voor het doorlopende `210 × 70 cm` plateau (`H 92 cm`), de 2 zwevende hoekplankjes, het pegboard en het buitendeurkader. Rechts zweeft de **extra slanke, hogere medicijnkast (`134 × 18 × 50 cm`, `H 145–195 cm`)** met `53 cm` open kalkzand-muur zowel erboven als eronder (2 brede greeploze klepdeuren, géén LED).*
 
 ---
 
