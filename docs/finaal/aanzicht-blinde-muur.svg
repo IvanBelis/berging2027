@@ -41,21 +41,13 @@
   <text x="220" y="405" text-anchor="middle" font-size="6.1" fill="#454337">stofzuiger · bezem · voorraad</text>
 
   <!-- ===== 2. OPEN L-HOEKKAST LINKS (B 128,5 × H 90 × D 55 -> X = 300..557, 2 open schappen, géén deuren) ===== -->
-  <!-- Bovenste zwevende Essential Oak Naturel plank (105 cm = 210 px -> X = 324..534, H 185 -> Y = 214) -->
-  <rect x="324" y="206" width="210" height="8" rx="1" fill="url(#oakGrad3)" stroke="#7D5E3C" stroke-width="1"/>
-  <path d="M352,206 L348,186 Q359,179 370,186 L366,206 Z" fill="#C47A5A" stroke="#8C4A30" stroke-width="0.8"/>
-  <rect x="404" y="182" width="18" height="24" rx="2.5" fill="#FBF8F3" fill-opacity="0.85" stroke="#9A7850" stroke-width="0.8"/>
-  <rect x="404" y="178" width="18" height="5" rx="1" fill="#7D5E3C"/>
-  <rect x="454" y="189" width="32" height="17" rx="2" fill="#E6DCCB" stroke="#B6A898" stroke-width="0.8"/>
-  <text x="429" y="171" text-anchor="middle" font-size="6.2" fill="#5A452D">zwevende plank (105 cm, H 185)</text>
-
-  <!-- Onderste zwevende Essential Oak Naturel plank (105 cm = 210 px -> X = 324..534, H 150 -> Y = 284) -->
+  <!-- 1 zwevende Essential Oak Naturel plank (105 cm = 210 px -> X = 324..534, H 150 -> Y = 284; geen bovenste plank!) -->
   <rect x="324" y="276" width="210" height="8" rx="1" fill="url(#oakGrad3)" stroke="#7D5E3C" stroke-width="1"/>
   <rect x="350" y="266" width="44" height="10" rx="2.5" fill="#E6DCCB" stroke="#B6A898" stroke-width="0.7"/>
   <rect x="354" y="257" width="36" height="9" rx="2.5" fill="#C47A5A" stroke="#8C4A30" stroke-width="0.7"/>
   <rect x="476" y="248" width="16" height="28" rx="3" fill="#FBF8F3" fill-opacity="0.82" stroke="#9A7850" stroke-width="0.8"/>
   <rect x="479" y="241" width="10" height="7" rx="1" fill="#C6A45B"/>
-  <text x="429" y="232" text-anchor="middle" font-size="6.2" fill="#5A452D">zwevende plank (105 cm, H 150)</text>
+  <text x="429" y="236" text-anchor="middle" font-size="6.2" fill="#5A452D">1 zwevende plank (105 cm, H 150)</text>
 
   <!-- Enkele messing/bronzen handdoekstang onder onderste plank (60 cm = 120 px -> X = 369..489, H 142 -> Y = 300) -->
   <g>
@@ -120,12 +112,11 @@
   <line x1="517" y1="187" x2="557" y2="187" stroke="#3A5A7A" stroke-width="0.9"/>
   <text x="537" y="184" text-anchor="middle" font-size="6" font-weight="700" fill="#3A5A7A">20 cm</text>
 
-  <!-- ===== HOOGTEMAATLIJNEN LINKS (0, 90, 142, 145, 150, 185, 195, 248 cm) ===== -->
+  <!-- ===== HOOGTEMAATLIJNEN LINKS (0, 90, 142, 145, 150, 195, 248 cm) ===== -->
   <g stroke="#3A5A7A" stroke-width="0.9">
     <line x1="112" y1="88" x2="112" y2="584"/>
     <line x1="106" y1="88" x2="136" y2="88"/>
     <line x1="106" y1="194" x2="136" y2="194" stroke-dasharray="2,2"/>
-    <line x1="106" y1="214" x2="136" y2="214" stroke-dasharray="2,2"/>
     <line x1="106" y1="284" x2="136" y2="284" stroke-dasharray="2,2"/>
     <line x1="106" y1="294" x2="136" y2="294" stroke-dasharray="2,2"/>
     <line x1="106" y1="300" x2="136" y2="300" stroke-dasharray="2,2"/>
@@ -135,7 +126,6 @@
   <g font-size="8.4" font-weight="600" fill="#3A5A7A" text-anchor="end">
     <text x="102" y="92">248</text>
     <text x="102" y="197">195</text>
-    <text x="102" y="218">185</text>
     <text x="102" y="286">150</text>
     <text x="102" y="296">145</text>
     <text x="102" y="305">142</text>

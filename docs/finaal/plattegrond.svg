@@ -46,22 +46,18 @@
   <line x1="280" y1="210" x2="407" y2="210" stroke="#73705E" stroke-width="2.2" stroke-dasharray="4,2.5"/>
   <line x1="407" y1="210" x2="407" y2="290" stroke="#73705E" stroke-width="2.2" stroke-dasharray="4,2.5"/>
   <text x="343.5" y="222" text-anchor="middle" font-size="6.3" font-weight="700" fill="#2E2D24">63,5 open · 2 schappen</text>
-  <text x="398" y="250" text-anchor="middle" font-size="6.1" font-weight="700" fill="#2E2D24" transform="rotate(-90 398 250)">40 open</text>
+  <text x="398" y="250" text-anchor="middle" font-size="5.6" font-weight="700" fill="#2E2D24" transform="rotate(-90 398 250)">~38 open</text>
 
-  <!-- 2 zwevende Essential Oak Naturel planken (105 cm = 210 px -> X=303..513) -->
+  <!-- 1 zwevende Essential Oak Naturel plank (105 cm = 210 px -> X=303..513) -->
   <rect x="303" y="103" width="210" height="14" fill="none" stroke="#FBF8F3" stroke-width="0.9" stroke-dasharray="3,2" opacity="0.92"/>
-  <!-- Enkele bronzen/messing handdoekstang onder onderste plank (60 cm = 120 px -> X=348..468) -->
+  <!-- Enkele bronzen/messing handdoekstang onder de plank (60 cm = 120 px -> X=348..468) -->
   <line x1="348" y1="122" x2="468" y2="122" stroke="#C6A45B" stroke-width="2.6" stroke-linecap="round"/>
 
   <!-- Labels open L-hoekkast -->
   <text x="415" y="155" text-anchor="middle" font-size="8.4" font-weight="700" fill="#FBF8F3">OPEN L-HOEKKAST</text>
   <text x="415" y="167" text-anchor="middle" font-size="7.1" font-weight="600" fill="#F5F1E8">Links 128,5×55 · Rechts 95×65</text>
   <text x="415" y="179" text-anchor="middle" font-size="6.8" fill="#F5F1E8">H 90 · 2 schappen · géén deuren</text>
-  <text x="415" y="191" text-anchor="middle" font-size="6.1" fill="#F5F1E8">planken 105 · stang 60</text>
-
-  <!-- Compact eiken pegboard op Garagemuur (y 26..70 -> Y 152..240) -->
-  <line x1="518" y1="152" x2="518" y2="240" stroke="#7D5E3C" stroke-width="2" stroke-dasharray="3,2"/>
-  <text x="511" y="196" text-anchor="end" font-size="6.1" fill="#FBF8F3" transform="rotate(-90 511 196)">pegboard</text>
+  <text x="415" y="191" text-anchor="middle" font-size="6.1" fill="#F5F1E8">1 plank 105 · stang 60</text>
 
   <!-- ===== 3. LAGE WASKAST GARAGEMUUR (B 126,4 × H 90 × D 65 -> X=407..537, Y=290..542.8) ===== -->
   <rect x="407" y="290" width="130" height="252.8" fill="#ABA895" stroke="#73705E" stroke-width="1.5"/>

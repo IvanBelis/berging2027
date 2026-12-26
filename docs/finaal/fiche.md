@@ -7,9 +7,10 @@
 > - **Blinde muur:** aangepast naar **`208,5 cm`** (`80 + 128,5 = 208,5 cm`).
 > - **Vrijstaande kast Buitenmuur:** `B 80 × H 248 × D 50 cm` (2 deuren, Pure messing grepen).
 > - **Hoge kast naast hoekkast (Blinde muur):** `B 80 × H 248 × D 55 cm` (2 deuren, Pure messing grepen).
-> - **Open L-vormige hoekkast (géén deuren, 2 schappen zowel links als rechts):** Links `B 128,5 × H 90 × D 55 cm` (`63,5 cm` open breedte), Rechts `B 95 × H 90 × D 65 cm` (`40 cm` open breedte).
-> - **Lage waskast:** `B 126,4 × H 90 × D 65 cm` (droogkast & wasmachine op vloerniveau).
+> - **Open L-vormige hoekkast (géén deuren, 2 schappen zowel links als rechts):** Links `B 128,5 × H 90 × D 55 cm` (`63,5 cm` open breedte), Rechts `B 95 × H 90 × D 65 cm` (`~38–40 cm` open breedte naast droogkast).
+> - **Lage waskast:** `B 126,4 × H 90 × D 65 cm` (droogkast & wasmachine op vloerniveau, tegen een **vlakke, egale Garagemuur** zonder uitstulping of prikbord).
 > - **Medicijnkast:** `B 124 × H 50 × D 20 cm` (`H 145–195 cm`, 3 verticale deuren, **greeploos met ingewerkte grepen**, géén LED).
+> - **Boven hoekblad (Blinde muur):** **1 zwevende plank (`105 cm`, `H 150 cm`)** met messing handdoekstang (`60 cm`, `H 142 cm`) — zonder bovenste hangplank.
 
 ---
 
@@ -25,7 +26,7 @@
 
 ![Finale versie — extra zicht vanuit de buitendeur](impressie-2.jpg)
 
-*Extra sfeerimpressie vanaf de glazen buitendeur (`impressie-2.jpg`, gegenereerd met Google Flow): links schuin de 2-deurs `80 × 55` hoge kast met **Pure messing grepen**, centraal de **open L-hoekkast zonder deuren (2 schappen links & rechts)** onder het doorlopende eiken werkblad met 2 zwevende planken (`105 cm`), messing handdoekstang (`60 cm`) en eiken pegboard, en rechts de waszone met de **greeploze `124 × 50 × 20` medicijnkast** (zonder LED) en garagedeur.*
+*Extra sfeerimpressie vanaf de glazen buitendeur (`impressie-2.jpg`, gegenereerd met Google Flow): links schuin de 2-deurs `80 × 55` hoge kast met **Pure messing grepen**, centraal de **open L-hoekkast zonder deuren (2 schappen links & smalle `~38 cm` opening rechts naast droogkast)** onder het doorlopende eiken werkblad met **1 zwevende plank (`105 cm`)** en messing handdoekstang (`60 cm`), zonder bovenste plank of prikbord, en rechts de vlakke, egale Garagemuur met de **greeploze `124 × 50 × 20` medicijnkast** (zonder LED) en garagedeur.*
 
 ---
 
@@ -41,13 +42,13 @@
 
 ![Vooraanzicht Garagemuur Finale Versie](aanzicht-garagemuur.svg)
 
-*Garagemuur (`325 × 248 cm`): open hoekkast rechts (`95 × 65`, `40 cm` open met 2 schappen = 3 vakken, géén deur), doorlopend eiken L-werkblad (`H 90`), waskast (`126,4 × 90 × 65`, droogkast + wasmachine op vloerniveau), `55 cm` open muur (`H 90–145`), **greeploze medicijnkast (`124 × 50 × 20`, 3 verticale deuren, ingewerkte grepen, géén LED)**, `53 cm` vrij erboven (`H 195–248`), `3,6 cm` vrije wand en garagedeur.*
+*Garagemuur (`325 × 248 cm`, volledig vlakke egale muur zonder uitstulping of prikbord): open hoekkast rechts (`95 × 65`, `~38–40 cm` open met 2 schappen = 3 vakken, géén deur), doorlopend eiken L-werkblad (`H 90`), waskast (`126,4 × 90 × 65`, droogkast + wasmachine op vloerniveau), `55 cm` open muur (`H 90–145`), **greeploze medicijnkast (`124 × 50 × 20`, 3 verticale deuren, ingewerkte grepen, géén LED)**, `53 cm` vrij erboven (`H 195–248`), `3,6 cm` vrije wand en garagedeur.*
 
 ### 2.3 Vooraanzicht Blinde muur (`aanzicht-blinde-muur.svg`)
 
 ![Vooraanzicht Blinde muur Finale Versie](aanzicht-blinde-muur.svg)
 
-*Doorsnede op `y = 95 cm` (`208,5 × 248 cm`): hoge kast `80 × 55 × 248` (2 deuren à `40 cm`, **Pure messing grepen 20 cm**), open hoekkast links (`128,5 × 55 × 90`, `63,5 cm` open met 2 schappen = 3 vakken, géén deuren), 2 zwevende planken (`105 cm`, `H 150 & 185`), enkele messing handdoekstang (`60 cm`, `H 142`), en rechts in voorgrond gestippeld de `65d` hoek/waskast en `20d × 50h` medicijnkast.*
+*Doorsnede op `y = 95 cm` (`208,5 × 248 cm`): hoge kast `80 × 55 × 248` (2 deuren à `40 cm`, **Pure messing grepen 20 cm**), open hoekkast links (`128,5 × 55 × 90`, `63,5 cm` open met 2 schappen = 3 vakken, géén deuren), **1 zwevende plank (`105 cm`, `H 150 cm`)**, enkele messing handdoekstang (`60 cm`, `H 142`), en rechts in voorgrond gestippeld de `65d` hoek/waskast en `20d × 50h` medicijnkast.*
 
 ### 2.4 Vooraanzicht Buitenmuur (`aanzicht-buitenmuur.svg`)
 
@@ -63,11 +64,11 @@
 | :---: | :--- | :--- | :---: | :--- |
 | **1** | **Hoge kast naast hoekkast (Blinde muur)** | MKO: *Draaideurkast* | **`80 × 55 × 248 cm`** | **2 deuren** (2×`40 cm`), **Pure handgrepen in messing** (`20 cm` verticaal). |
 | **2** | **Open L-hoekkast — Links (Blinde muur)** | Open maatwerk / panelen Natural Sage | **`128,5 × 55 × 90 cm`** | **Zonder deuren**, open met **2 schappen** (= 3 vakken). Zichtbare open breedte: `63,5 cm`. |
-| **3** | **Open L-hoekkast — Rechts (Garagemuur)** | Open maatwerk / panelen Natural Sage | **`95 × 65 × 90 cm`** | **Zonder deuren**, open met **2 schappen** (= 3 vakken). Zichtbare open breedte: `40 cm`. |
+| **3** | **Open L-hoekkast — Rechts (Garagemuur)** | Open maatwerk / panelen Natural Sage | **`95 × 65 × 90 cm`** | **Zonder deuren**, open met **2 schappen** (= 3 vakken). Zichtbare open breedte: `~38–40 cm` (`40 cm` buitenmaat `95 − 55`). |
 | **4** | **Lage waskast (Garagemuur)** | MKO: *Lage wasmachinekast* | **`126,4 × 65 × 90 cm`** | Droogkast + wasmachine op vloerniveau, **zonder eigen boventablet** (doorlopend L-werkblad). |
 | **5** | **Hangende medicijnkast (Garagemuur)** | MKO: *Plafondkast / Hangkast* | **`124 × 20 × 50 cm`** | **3 verticale deuren** (`~41,3 cm`), **greeploos (ingewerkte grepen)**, `H 145–195 cm`, géén LED. |
 | **6** | **Vrijstaande kast (Buitenmuur)** | MKO: *Draaideurkast* | **`80 × 50 × 248 cm`** | **2 deuren** (2×`40 cm`), **Pure handgrepen in messing** (`20 cm` verticaal), tegen Open kast. |
-| **—** | **Doorlopend L-werkblad & accessoires** | Extern *(of losse MKO-offerte `36 mm`)* | L-blad `H 90 cm` | **Essential Oak Naturel**: L-blad (`221,4 × 65` + `128,5 × 55`), 2 zwevende planken (`105 cm`), pegboard (`44 × 56`), messing handdoekstang (`60 cm`), vloerstopper. |
+| **—** | **Doorlopend L-werkblad & accessoires** | Extern *(of losse MKO-offerte `36 mm`)* | L-blad `H 90 cm` | **Essential Oak Naturel**: L-blad (`221,4 × 65` + `128,5 × 55`), **1 zwevende plank (`105 cm`, `H 150 cm`)**, messing handdoekstang (`60 cm`), vloerstopper. *(Geen bovenste hangplank, geen prikbord.)* |
 
 ---
 
@@ -93,7 +94,7 @@
 | Toepassing | MKO-decor / afwerking | Code | Hex |
 | :--- | :--- | :--- | :---: |
 | **Alle kasten & open L-hoekkast** | **Natural Sage** (effen mat, soft pearl, *Nieuw*) | `NCS S3005-G80Y` | `~#ABA895` |
-| **L-werkblad, planken, pegboard & buitendeurkader** | **Essential Oak Naturel** (voelbare nerfstructuur) | Houtdecor | `~#C5A27A` |
+| **L-werkblad, zwevende plank & buitendeurkader** | **Essential Oak Naturel** (voelbare nerfstructuur) | Houtdecor | `~#C5A27A` |
 | **Handgrepen hoge kasten (4 stuks)** | **Pure handgreep in messing** (`20 cm` verticaal) | MKO Pure | `~#C6A45B` |
 | **Muren** | Warm zandbeige (matte muurverf) | — | `#E6DCCB` |
 | **Handdoekstang & deurbeslag** | Geborsteld messing / brons | — | `#C6A45B` |
