@@ -686,18 +686,20 @@
     <div class="topbar-inner">
       <div class="topbar-row">
         <div class="brand-group">
-          <a class="back-link" href="index.html">&larr; Fase 2</a>
+          <a class="back-link" href="index.html">&larr; Fase 3</a>
+          <a class="back-link" href="fase-2.html">Fase 2</a>
           <a class="back-link" href="fase-1.html">Fase 1</a>
           <a class="back-link" href="kleuren.html">Kleurenkeuze</a>
           <h1 class="album-title">Foto- &amp; Planalbum</h1>
-          <span class="album-counter" id="global-counter">1 / 7</span>
+          <span class="album-counter" id="global-counter">1 / 4</span>
         </div>
 
         <div class="controls-right">
           <div class="seg-group" role="tablist" aria-label="Fase filter">
-            <button type="button" class="seg-btn active" data-fase="2">Fase 2 (7)</button>
+            <button type="button" class="seg-btn active" data-fase="3">Fase 3 (4)</button>
+            <button type="button" class="seg-btn" data-fase="2">Fase 2 (7)</button>
             <button type="button" class="seg-btn" data-fase="1">Fase 1 (17)</button>
-            <button type="button" class="seg-btn" data-fase="all">Alles (24)</button>
+            <button type="button" class="seg-btn" data-fase="all">Alles (28)</button>
           </div>
 
           <div class="seg-group" role="tablist" aria-label="Type filter">
@@ -728,7 +730,7 @@
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Grootbeeld met zoom">
     <div class="lb-topbar">
       <div class="lb-meta">
-        <span class="lb-counter" id="lb-counter">1 / 7</span>
+        <span class="lb-counter" id="lb-counter">1 / 4</span>
         <span class="badge badge-foto" id="lb-badge">Foto</span>
       </div>
       <div class="lb-controls">
@@ -752,6 +754,48 @@
 
   <script>
     const ITEMS = [
+      // ===== FASE 3 (4 items: Maatkasten Online kleuren & modules) =====
+      {
+        fase: "3", alt: "1",
+        altName: "Fase 3 · Alt 1 — Silver Blue & Atlas Oak",
+        altSub: "Groep A (#1 match) · basis F2 Alt 1 · medicijnkast 20d×50h (3 draaideuren)",
+        altColor: "#8592A3", type: "foto",
+        title: "Impressie 1 — Silver Blue & Atlas Oak (MKO #1 match)",
+        caption: "Silver Blue (NCS S4010-R90B) & Atlas Oak, 3×45 (60d), 16 cm gesloten hoekpaneel en medicijnkast 134×20×50 cm met 3 verticale draaideuren (zonder LED).",
+        src: "fase-3/alternatief-1/impressie-1.png",
+        fiche: "fase-3/alternatief-1/fiche.md"
+      },
+      {
+        fase: "3", alt: "2",
+        altName: "Fase 3 · Alt 2 — Natural Sage & Essential Oak Naturel",
+        altSub: "Groep A (#1 match) · basis F2 Alt 3 · medicijnkast 20d×40h (3 draaideuren)",
+        altColor: "#ABA895", type: "foto",
+        title: "Impressie 1 — Natural Sage & Essential Oak Naturel (MKO #1 match)",
+        caption: "Natural Sage (NCS S3005-G80Y) & Essential Oak Naturel, 3×45 (60d), 16 cm gesloten hoekpaneel en medicijnkast 134×20×40 cm met 3 verticale draaideuren (zonder LED).",
+        src: "fase-3/alternatief-2/impressie-1.png",
+        fiche: "fase-3/alternatief-2/fiche.md"
+      },
+      {
+        fase: "3", alt: "3",
+        altName: "Fase 3 · Alt 3 — Industrial Green & Essential Oak Naturel",
+        altSub: "Groep B (2e variant) · basis F2 Alt 1 · medicijnkast 20d×50h (3 draaideuren)",
+        altColor: "#909A8F", type: "foto",
+        title: "Impressie 1 — Industrial Green & Essential Oak Naturel (2e kleurvariant)",
+        caption: "Industrial Green (NCS S3010-G10Y) & Essential Oak Naturel, 3×45 (60d), 16 cm gesloten hoekpaneel en medicijnkast 134×20×50 cm met 3 verticale draaideuren (zonder LED).",
+        src: "fase-3/alternatief-3/impressie-1.png",
+        fiche: "fase-3/alternatief-3/fiche.md"
+      },
+      {
+        fase: "3", alt: "4",
+        altName: "Fase 3 · Alt 4 — Green Shadow & Atlas Oak",
+        altSub: "Groep B (2e variant) · basis F2 Alt 3 · medicijnkast 20d×40h (3 draaideuren)",
+        altColor: "#51503E", type: "foto",
+        title: "Impressie 1 — Green Shadow & Atlas Oak (2e kleurvariant)",
+        caption: "Green Shadow (NCS S 6010-G70Y) & Atlas Oak, 3×45 (60d), 16 cm gesloten hoekpaneel en medicijnkast 134×20×40 cm met 3 verticale draaideuren (zonder LED).",
+        src: "fase-3/alternatief-4/impressie-1.png",
+        fiche: "fase-3/alternatief-4/fiche.md"
+      },
+
       // ===== FASE 2 (7 items: 3 foto's + 4 SVG-plannen) =====
       {
         fase: "2", alt: "1",
@@ -947,7 +991,7 @@
     ];
 
     const params = new URLSearchParams(window.location.search);
-    const initialFase = ["1", "2", "all"].includes(params.get("fase")) ? params.get("fase") : "2";
+    const initialFase = ["1", "2", "3", "all"].includes(params.get("fase")) ? params.get("fase") : "3";
     const initialType = ["foto", "plan"].includes(params.get("type")) ? params.get("type") : "all";
     const initialMode = ["scroll", "slide", "grid"].includes(params.get("mode")) ? params.get("mode") : "scroll";
     const initialAlt = params.get("alt") || "all";

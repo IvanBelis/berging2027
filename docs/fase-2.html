@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Berging &amp; Wasplaats 2027 — Selectie (3 kandidaten)</title>
+  <style>
+    :root {
+      --bg: #F6F1E9;
+      --bg-soft: #EFE8DC;
+      --card: #FFFFFF;
+      --ink: #2F2923;
+      --ink-muted: #6A5F53;
+      --border: #E2D8C8;
+      --accent-olive: #7D8A68;
+      --accent-walnut: #7A5438;
+      --accent-mist: #B8C4CC;
+      --accent-terra: #B96B4B;
+      --accent-oak: #BC8F5F;
+      --shadow: 0 10px 30px rgba(47, 41, 35, 0.08);
+      --radius: 18px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: var(--accent-walnut); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      max-width: 1460px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Shared top navigation bar */
+    .phase-nav {
+      background: rgba(246, 241, 233, 0.94);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 200;
+    }
+
+    .phase-nav-inner {
+      max-width: 1460px;
+      margin: 0 auto;
+      padding: 10px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .brand {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+    }
+
+    .nav-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .nav-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-size: 12.5px;
+      font-weight: 600;
+      transition: background 0.15s ease, transform 0.15s ease;
+    }
+
+    .nav-tab:hover {
+      background: var(--bg-soft);
+      text-decoration: none;
+      transform: translateY(-1px);
+    }
+
+    .nav-tab.active {
+      background: #2F2923;
+      border-color: #2F2923;
+      color: #FBF8F3;
+    }
+
+    header {
+      background: linear-gradient(135deg, #EFE6DA 0%, #FBF8F3 55%, #E7EDF0 100%);
+      border-bottom: 1px solid var(--border);
+      padding: 36px 0 28px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent-terra);
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: clamp(28px, 3.8vw, 42px);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    .subtitle {
+      margin: 0;
+      max-width: 880px;
+      font-size: 15.5px;
+      color: var(--ink-muted);
+    }
+
+    .facts-bar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(185px, 1fr));
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .fact {
+      background: rgba(255, 255, 255, 0.82);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 15px;
+    }
+
+    .fact-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--ink-muted);
+      font-weight: 600;
+    }
+
+    .fact-value {
+      font-size: 15px;
+      font-weight: 700;
+      margin-top: 3px;
+    }
+
+    .fact-note {
+      font-size: 12px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+
+    .quick-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-size: 13px;
+      font-weight: 600;
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .pill:hover {
+      text-decoration: none;
+      transform: translateY(-1px);
+      box-shadow: 0 4px 12px rgba(47, 41, 35, 0.08);
+    }
+
+    .pill-accent {
+      background: #2F2923;
+      border-color: #2F2923;
+      color: #FBF8F3;
+    }
+
+    .pill-accent:hover {
+      background: #463C33;
+      border-color: #463C33;
+      color: #FFFFFF;
+    }
+
+    .dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    main { padding: 34px 0 60px; }
+
+    /* 3-column grid for Fase 2 candidates */
+    .alternatives-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 22px;
+      align-items: start;
+    }
+
+    @media (max-width: 1120px) {
+      .alternatives-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 760px) {
+      .alternatives-grid { grid-template-columns: 1fr; }
+    }
+
+    .alt-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      scroll-margin-top: 80px;
+    }
+
+    .alt-header {
+      padding: 20px 20px 14px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .alt-badge {
+      display: inline-block;
+      font-size: 10.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 4px 9px;
+      border-radius: 999px;
+      margin-bottom: 7px;
+    }
+
+    .badge-1 { background: #E4ECF1; color: #334A59; }
+    .badge-2 { background: #E3E9D9; color: #394626; }
+    .badge-3 { background: #DCE5D1; color: #2E3D1F; }
+
+    .alt-header h2 {
+      margin: 0 0 3px;
+      font-size: 20px;
+      letter-spacing: -0.015em;
+    }
+
+    .alt-subtitle {
+      margin: 0;
+      font-size: 12.8px;
+      color: var(--ink-muted);
+    }
+
+    .btn-fiche {
+      display: inline-flex;
+      align-items: center;
+      padding: 7px 11px;
+      border-radius: 9px;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .btn-fiche:hover { background: #E5DBCB; text-decoration: none; }
+
+    .gallery-box {
+      padding: 15px 20px 12px;
+      background: #FBF8F3;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-frame {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #FBF8F3;
+      aspect-ratio: 3 / 2;
+      cursor: zoom-in;
+      border: 1px solid var(--border);
+    }
+
+    .hero-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.25s ease;
+    }
+
+    .hero-frame.is-svg img {
+      object-fit: contain;
+      padding: 6px;
+      background: #FFFFFF;
+    }
+
+    .hero-frame:hover img { transform: scale(1.015); }
+
+    .hero-caption {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 22px 12px 8px;
+      background: linear-gradient(to top, rgba(32, 26, 20, 0.78), transparent);
+      color: #FFFBF5;
+      font-size: 11.2px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .zoom-hint {
+      font-size: 10px;
+      background: rgba(255, 255, 255, 0.24);
+      padding: 2px 7px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .thumbs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(66px, 1fr));
+      gap: 7px;
+      margin-top: 10px;
+    }
+
+    .thumb-btn {
+      padding: 0;
+      margin: 0;
+      border: 2px solid transparent;
+      border-radius: 9px;
+      overflow: hidden;
+      background: #EFE8DC;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      text-align: left;
+      transition: border-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .thumb-btn:hover { transform: translateY(-1px); }
+    .thumb-btn.active { border-color: var(--accent-walnut); }
+
+    .thumb-btn img {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      object-fit: cover;
+      display: block;
+      background: #FFFFFF;
+    }
+
+    .thumb-btn.is-svg img { object-fit: contain; padding: 3px; }
+
+    .thumb-label {
+      padding: 4px 5px;
+      font-size: 10px;
+      font-weight: 600;
+      color: var(--ink);
+      background: #FFFFFF;
+      border-top: 1px solid var(--border);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .alt-body { padding: 16px 20px 22px; }
+
+    .summary {
+      margin: 0 0 12px;
+      font-size: 13.4px;
+      color: #463D34;
+    }
+
+    .section-title {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.085em;
+      color: var(--ink-muted);
+      font-weight: 700;
+      margin: 15px 0 8px;
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .section-title::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--border);
+    }
+
+    .swatches {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
+      gap: 6px;
+    }
+
+    .swatch {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 6px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      background: #FCF9F5;
+      cursor: pointer;
+    }
+
+    .swatch:hover { background: #F4EDE2; border-color: #CBBBA5; }
+
+    .swatch-color {
+      width: 19px;
+      height: 19px;
+      border-radius: 5px;
+      border: 1px solid rgba(0, 0, 0, 0.12);
+      flex-shrink: 0;
+    }
+
+    .swatch-meta { min-width: 0; }
+
+    .swatch-name {
+      font-size: 9.8px;
+      font-weight: 600;
+      line-height: 1.15;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .swatch-hex {
+      font-size: 9.2px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      color: var(--ink-muted);
+    }
+
+    ul.clean-list {
+      margin: 0;
+      padding-left: 16px;
+      font-size: 12.6px;
+    }
+
+    ul.clean-list li { margin-bottom: 4px; }
+
+    .color-match-cta {
+      margin-top: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: #FCF6EC;
+      border: 1px solid #E8D5B7;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .color-match-cta:hover { background: #F5EBD9; text-decoration: none; }
+
+    .comparison-section {
+      margin-top: 38px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+
+    .comparison-head {
+      padding: 20px 24px 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .comparison-head h2 { margin: 0 0 4px; font-size: 21px; }
+    .comparison-head p { margin: 0; font-size: 13.5px; color: var(--ink-muted); }
+
+    .table-wrap { overflow-x: auto; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      min-width: 860px;
+    }
+
+    th, td {
+      padding: 12px 16px;
+      border-bottom: 1px solid #EDE5D8;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    thead th {
+      background: #FBF8F3;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--ink-muted);
+      font-weight: 700;
+    }
+
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover td { background: #FCF9F4; }
+    td.crit { font-weight: 700; width: 20%; color: var(--ink); }
+
+    .note-box {
+      margin-top: 20px;
+      padding: 15px 20px;
+      background: #FCF6EC;
+      border: 1px solid #E8D5B7;
+      border-left: 4px solid var(--accent-oak);
+      border-radius: 12px;
+      font-size: 13.2px;
+      color: #4F4235;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 20px 0 34px;
+      font-size: 12.2px;
+      color: var(--ink-muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(24, 20, 16, 0.92);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 1000;
+      padding: 24px;
+    }
+
+    .lightbox.open { display: flex; }
+
+    .lb-inner {
+      max-width: min(1240px, 95vw);
+      max-height: 92vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .lb-media {
+      max-width: 100%;
+      max-height: 78vh;
+      border-radius: 10px;
+      background: #FFFFFF;
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+    }
+
+    .lb-caption {
+      color: #F3ECE2;
+      font-size: 13.5px;
+      text-align: center;
+      max-width: 900px;
+    }
+
+    .lb-counter { color: #C7B9A5; font-size: 12px; margin-left: 8px; }
+
+    .lb-btn {
+      position: fixed;
+      background: rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      color: #FFFFFF;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      font-size: 22px;
+      line-height: 1;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .lb-btn:hover { background: rgba(255, 255, 255, 0.28); }
+    .lb-close { top: 20px; right: 20px; font-size: 24px; }
+    .lb-prev { left: 20px; top: 50%; transform: translateY(-50%); }
+    .lb-next { right: 20px; top: 50%; transform: translateY(-50%); }
+
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: #2F2923;
+      color: #FBF8F3;
+      padding: 9px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      z-index: 1200;
+    }
+
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  </style>
+</head>
+<body>
+
+  <nav class="phase-nav" aria-label="Hoofdnavigatie">
+    <div class="phase-nav-inner">
+      <div class="brand">Berging &amp; Wasplaats 2027</div>
+      <div class="nav-tabs">
+        <a class="nav-tab" href="index.html">Fase 3 &middot; Maatkasten Online (4)</a>
+        <a class="nav-tab active" href="fase-2.html">Fase 2 &middot; Selectie (3)</a>
+        <a class="nav-tab" href="fase-1.html">Fase 1 &middot; Brainstorming (8)</a>
+        <a class="nav-tab" href="kleuren.html">Kleurenkeuze &middot; Maatkasten Online (24)</a>
+        <a class="nav-tab" href="album.html">Foto- &amp; planalbum (28)</a>
+      </div>
+    </div>
+  </nav>
+
+  <header>
+    <div class="container">
+      <div class="eyebrow">Berging / Wasplaats 2027 &middot; Fase 2 Selectie</div>
+      <h1>De 3 geselecteerde kandidaten</h1>
+      <p class="subtitle">
+        De 3 actieve ontwerpen: <strong>Mistblauw &amp; Essen + hogere medicijnkast</strong> (Alt&nbsp;1),
+        <strong>Olijfgroen met 2 hoge kasten &amp; zwevende plank</strong> (Alt&nbsp;2) en
+        <strong>Licht Saliegroen + slanke medicijnkast met volledige SVG-plannen</strong> (Alt&nbsp;3).
+      </p>
+
+      <div class="facts-bar">
+        <div class="fact">
+          <div class="fact-label">Binnenmaat ruimte</div>
+          <div class="fact-value">209 &times; 325 cm (6,79 m&sup2;)</div>
+          <div class="fact-note">Plafond 248 cm &middot; 3,5 tegels breed</div>
+        </div>
+        <div class="fact">
+          <div class="fact-label">Fase 2 kandidaten</div>
+          <div class="fact-value">3 voorstellen</div>
+          <div class="fact-note">3 impressies + 4 SVG-plannen (Alt 3)</div>
+        </div>
+        <div class="fact">
+          <div class="fact-label">Vrije breedte</div>
+          <div class="fact-value">139 cm overal</div>
+          <div class="fact-note">~2,3 tegels (60&times;60) langs Buitenmuur</div>
+        </div>
+        <div class="fact">
+          <div class="fact-label">Droogkast</div>
+          <div class="fact-value">Condensatiedroogkast</div>
+          <div class="fact-note">Geen luchtafvoer nodig (reservoir of Y-stuk)</div>
+        </div>
+        <div class="fact">
+          <div class="fact-label">Kleuren leverancier</div>
+          <div class="fact-value">Maatkasten Online</div>
+          <div class="fact-note"><a href="kleuren.html">24 decors &amp; matches bekijken &rarr;</a></div>
+        </div>
+      </div>
+
+      <div class="quick-nav">
+        <a class="pill pill-accent" href="index.html">Naar Fase 3 &middot; Maatkasten Online (4) &rarr;</a>
+        <a class="pill" href="kleuren.html">Kleurenkeuze Maatkasten Online &rarr;</a>
+        <a class="pill" href="album.html?fase=2">Album Fase 2 (7) &rarr;</a>
+        <a class="pill" href="#alternatief-1"><span class="dot" style="background:#B8C4CC;"></span> Alt 1: Mistblauw + Hogere Medicijnkast</a>
+        <a class="pill" href="#alternatief-2"><span class="dot" style="background:#7D8A68;"></span> Alt 2: 2 Kasten + Zwevende Plank</a>
+        <a class="pill" href="#alternatief-3"><span class="dot" style="background:#9BA889;"></span> Alt 3: Licht Saliegroen + Medicijnkast</a>
+        <a class="pill" href="fase-1.html">Archief Fase 1 (8) &rarr;</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="alternatives-grid">
+
+      <!-- ALTERNATIEF 1 -->
+      <article class="alt-card" id="alternatief-1">
+        <div class="alt-header">
+          <div>
+            <span class="alt-badge badge-1">Alternatief 1</span>
+            <h2>Mistblauw &amp; Essen + Hogere Medicijnkast</h2>
+            <p class="alt-subtitle">Indeling Alt 3 (3&times;45, 60d) &middot; medicijnkast 18d &times; 50h (H&nbsp;145–195)</p>
+          </div>
+          <a class="btn-fiche" href="fase-2/alternatief-1/fiche.md">Fiche &rarr;</a>
+        </div>
+
+        <div class="gallery-box">
+          <div class="hero-frame" data-alt="1" role="button" tabindex="0" aria-label="Open afbeelding op volledig scherm">
+            <img id="hero-img-1" src="fase-2/alternatief-1/impressie-1.jpg" alt="Alternatief 1 — Mistblauw & Essen + Hogere Medicijnkast">
+            <div class="hero-caption">
+              <span id="hero-cap-1">Impressie 1 — Mistblauw &amp; essen, 3&times;45 (60d), medicijnkast 18d&times;50h (H&nbsp;145–195)</span>
+              <span class="zoom-hint">Grootbeeld</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="alt-body">
+          <p class="summary">
+            Dezelfde strakke opstelling als Alt&nbsp;3 (<strong>3&times;45&times;60&nbsp;cm hoge kasten</strong> in één vlak),
+            uitgevoerd in <strong>mistblauw-pastel (<code>#B8C4CC</code>) &amp; licht naturel essen (<code>#D4B895</code>)</strong>,
+            met een <strong>slanke, hogere medicijnkast (134&times;18&times;50&nbsp;cm, H&nbsp;145–195)</strong>
+            en symmetrisch <code>53&nbsp;cm</code> open muur erboven én eronder (zonder LED).
+          </p>
+
+          <div class="section-title">Kleurenpalet (klik om te kopiëren)</div>
+          <div class="swatches">
+            <button type="button" class="swatch" data-hex="#B8C4CC"><span class="swatch-color" style="background:#B8C4CC;"></span><span class="swatch-meta"><span class="swatch-name">Mistblauw</span><br><span class="swatch-hex">#B8C4CC</span></span></button>
+            <button type="button" class="swatch" data-hex="#D4B895"><span class="swatch-color" style="background:#D4B895;"></span><span class="swatch-meta"><span class="swatch-name">Essen</span><br><span class="swatch-hex">#D4B895</span></span></button>
+            <button type="button" class="swatch" data-hex="#F0E9DF"><span class="swatch-color" style="background:#F0E9DF;"></span><span class="swatch-meta"><span class="swatch-name">Kalkzand</span><br><span class="swatch-hex">#F0E9DF</span></span></button>
+            <button type="button" class="swatch" data-hex="#8C7355"><span class="swatch-color" style="background:#8C7355;"></span><span class="swatch-meta"><span class="swatch-name">Brons</span><br><span class="swatch-hex">#8C7355</span></span></button>
+            <button type="button" class="swatch" data-hex="#C88D55"><span class="swatch-color" style="background:#C88D55;"></span><span class="swatch-meta"><span class="swatch-name">Kaneel-oker</span><br><span class="swatch-hex">#C88D55</span></span></button>
+            <button type="button" class="swatch" data-hex="#D6CEC2"><span class="swatch-color" style="background:#D6CEC2;"></span><span class="swatch-meta"><span class="swatch-name">Greige tegel</span><br><span class="swatch-hex">#D6CEC2</span></span></button>
+          </div>
+
+          <div class="section-title">Kernpunten</div>
+          <ul class="clean-list">
+            <li><strong>3&times;45&nbsp;cm (alle 60d):</strong> zelfde opstelling als Alt&nbsp;3 (<code>16&nbsp;cm</code> hoekpaneel &amp; vloerstopper).</li>
+            <li><strong>Medicijnkast 18d&times;50h (H&nbsp;145–195):</strong> hoger &amp; lager gemonteerd, <code>53&nbsp;cm</code> vrij boven en onder.</li>
+            <li><strong>Mistblauw &amp; licht essen:</strong> fris, licht en warm in balans.</li>
+          </ul>
+
+          <a class="color-match-cta" href="kleuren.html#match-alt-1">
+            <span>Maatkasten Online: <strong>Silver Blue + Atlas Oak</strong></span>
+            <span>&rarr;</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- ALTERNATIEF 2 -->
+      <article class="alt-card" id="alternatief-2">
+        <div class="alt-header">
+          <div>
+            <span class="alt-badge badge-2">Alternatief 2</span>
+            <h2>Olijfgroen Laag + Zwevende Plank</h2>
+            <p class="alt-subtitle">2 hoge kasten (2&times;50) &middot; ruimere hoek &middot; open wand zonder bovenkasten</p>
+          </div>
+          <a class="btn-fiche" href="fase-2/alternatief-2/fiche.md">Fiche &rarr;</a>
+        </div>
+
+        <div class="gallery-box">
+          <div class="hero-frame" data-alt="2" role="button" tabindex="0" aria-label="Open afbeelding op volledig scherm">
+            <img id="hero-img-2" src="fase-2/alternatief-2/impressie-1.jpg" alt="Alternatief 2 — Olijfgroen Laag (2 Hoge Kasten) + Zwevende Plank">
+            <div class="hero-caption">
+              <span id="hero-cap-2">Impressie 1 — 2 hoge kasten (2&times;50), ruimere hoek &amp; zwevende plank</span>
+              <span class="zoom-hint">Grootbeeld</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="alt-body">
+          <p class="summary">
+            Droger en wasmachine op <strong>vloerniveau</strong> onder één doorlopend
+            <strong>210&times;70&nbsp;cm eiken plateau (H&nbsp;92&nbsp;cm)</strong>,
+            <strong>2&times;50&nbsp;=&nbsp;100&nbsp;cm hoge kasten (60d)</strong> aan de Blinde muur voor een
+            <strong>ruimere <code>106&times;76&nbsp;cm</code> hoek</strong>, en een open wand met enkel een zwevende eiken plank.
+          </p>
+
+          <div class="section-title">Kleurenpalet (klik om te kopiëren)</div>
+          <div class="swatches">
+            <button type="button" class="swatch" data-hex="#7D8A68"><span class="swatch-color" style="background:#7D8A68;"></span><span class="swatch-meta"><span class="swatch-name">Olijfgroen</span><br><span class="swatch-hex">#7D8A68</span></span></button>
+            <button type="button" class="swatch" data-hex="#BC8F5F"><span class="swatch-color" style="background:#BC8F5F;"></span><span class="swatch-meta"><span class="swatch-name">Eik</span><br><span class="swatch-hex">#BC8F5F</span></span></button>
+            <button type="button" class="swatch" data-hex="#E6DCCB"><span class="swatch-color" style="background:#E6DCCB;"></span><span class="swatch-meta"><span class="swatch-name">Zandbeige</span><br><span class="swatch-hex">#E6DCCB</span></span></button>
+            <button type="button" class="swatch" data-hex="#9C7A4E"><span class="swatch-color" style="background:#9C7A4E;"></span><span class="swatch-meta"><span class="swatch-name">Brons</span><br><span class="swatch-hex">#9C7A4E</span></span></button>
+            <button type="button" class="swatch" data-hex="#C47A5A"><span class="swatch-color" style="background:#C47A5A;"></span><span class="swatch-meta"><span class="swatch-name">Terracotta</span><br><span class="swatch-hex">#C47A5A</span></span></button>
+            <button type="button" class="swatch" data-hex="#CFC6B8"><span class="swatch-color" style="background:#CFC6B8;"></span><span class="swatch-meta"><span class="swatch-name">Greige tegel</span><br><span class="swatch-hex">#CFC6B8</span></span></button>
+          </div>
+
+          <div class="section-title">Kernpunten</div>
+          <ul class="clean-list">
+            <li><strong>2&times;50 = 100&nbsp;cm hoge kasten (60d):</strong> bredere deuren, ruimere hoek van <code>106&times;76&nbsp;cm</code>.</li>
+            <li><strong>Volwaardige <code>36&nbsp;cm</code> hoekdeur</strong> &amp; bredere planken (<code>~85&nbsp;cm</code>) boven het werkblad.</li>
+            <li><strong>Maximaal licht &amp; open gevoel:</strong> géén hangkasten, enkel één zwevende plank.</li>
+          </ul>
+
+          <a class="color-match-cta" href="kleuren.html#match-alt-23">
+            <span>Maatkasten Online: <strong>Natural Sage / Green Shadow + Essential Oak</strong></span>
+            <span>&rarr;</span>
+          </a>
+        </div>
+      </article>
+
+      <!-- ALTERNATIEF 3 -->
+      <article class="alt-card" id="alternatief-3">
+        <div class="alt-header">
+          <div>
+            <span class="alt-badge badge-3">Alternatief 3</span>
+            <h2>Licht Saliegroen Laag + Medicijnkast</h2>
+            <p class="alt-subtitle">3&times;45 (60d) &middot; medicijnkast 18d &times; 40h (H&nbsp;160–200) &middot; <strong>met 4 SVG-plannen</strong></p>
+          </div>
+          <a class="btn-fiche" href="fase-2/alternatief-3/fiche.md">Fiche &rarr;</a>
+        </div>
+
+        <div class="gallery-box">
+          <div class="hero-frame" data-alt="3" role="button" tabindex="0" aria-label="Open afbeelding op volledig scherm">
+            <img id="hero-img-3" src="fase-2/alternatief-3/impressie-1.png" alt="Alternatief 3 — Licht Saliegroen Laag + Medicijnkast">
+            <div class="hero-caption">
+              <span id="hero-cap-3">Impressie 1 — 3&times;45 (60d), medicijnkast 18d&times;40h (H&nbsp;160–200) &amp; licht saliegroen</span>
+              <span class="zoom-hint">Grootbeeld</span>
+            </div>
+          </div>
+
+          <div class="thumbs" data-alt="3">
+            <button type="button" class="thumb-btn active" data-index="0">
+              <img src="fase-2/alternatief-3/impressie-1.png" alt="Impressie 1 Alt 3">
+              <span class="thumb-label">Impressie 1</span>
+            </button>
+            <button type="button" class="thumb-btn is-svg" data-index="1">
+              <img src="fase-2/alternatief-3/aanzicht-garagemuur.svg" alt="Garagemuur Alt 3">
+              <span class="thumb-label">Garagemuur</span>
+            </button>
+            <button type="button" class="thumb-btn is-svg" data-index="2">
+              <img src="fase-2/alternatief-3/aanzicht-blinde-muur.svg" alt="Blinde muur Alt 3">
+              <span class="thumb-label">Blinde muur</span>
+            </button>
+            <button type="button" class="thumb-btn is-svg" data-index="3">
+              <img src="fase-2/alternatief-3/aanzicht-buitenmuur.svg" alt="Buitenmuur Alt 3">
+              <span class="thumb-label">Buitenmuur</span>
+            </button>
+            <button type="button" class="thumb-btn is-svg" data-index="4">
+              <img src="fase-2/alternatief-3/plattegrond.svg" alt="Plattegrond Alt 3">
+              <span class="thumb-label">Plattegrond</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="alt-body">
+          <p class="summary">
+            <strong>3 gelijkliggende hoge kasten (3&times;45&times;60&nbsp;cm)</strong> in één strak vlak zoals Alt&nbsp;2,
+            maar uitgevoerd in <strong>zacht licht saliegroen (<code>#9BA889</code>)</strong> en aangevuld met een
+            <strong>slanke medicijnkast (134&times;18&times;40&nbsp;cm, H&nbsp;160–200)</strong> zwevend op oog-/reikhoogte
+            (<code>68&nbsp;cm</code> open muur eronder, <code>48&nbsp;cm</code> erboven, zonder LED). Uitgewerkt met <strong>4 schaalgetrouwe SVG-plannen</strong>.
+          </p>
+
+          <div class="section-title">Kleurenpalet (klik om te kopiëren)</div>
+          <div class="swatches">
+            <button type="button" class="swatch" data-hex="#9BA889"><span class="swatch-color" style="background:#9BA889;"></span><span class="swatch-meta"><span class="swatch-name">Licht saliegroen</span><br><span class="swatch-hex">#9BA889</span></span></button>
+            <button type="button" class="swatch" data-hex="#BC8F5F"><span class="swatch-color" style="background:#BC8F5F;"></span><span class="swatch-meta"><span class="swatch-name">Eik</span><br><span class="swatch-hex">#BC8F5F</span></span></button>
+            <button type="button" class="swatch" data-hex="#E6DCCB"><span class="swatch-color" style="background:#E6DCCB;"></span><span class="swatch-meta"><span class="swatch-name">Zandbeige</span><br><span class="swatch-hex">#E6DCCB</span></span></button>
+            <button type="button" class="swatch" data-hex="#9C7A4E"><span class="swatch-color" style="background:#9C7A4E;"></span><span class="swatch-meta"><span class="swatch-name">Brons</span><br><span class="swatch-hex">#9C7A4E</span></span></button>
+            <button type="button" class="swatch" data-hex="#C47A5A"><span class="swatch-color" style="background:#C47A5A;"></span><span class="swatch-meta"><span class="swatch-name">Terracotta</span><br><span class="swatch-hex">#C47A5A</span></span></button>
+            <button type="button" class="swatch" data-hex="#CFC6B8"><span class="swatch-color" style="background:#CFC6B8;"></span><span class="swatch-meta"><span class="swatch-name">Greige tegel</span><br><span class="swatch-hex">#CFC6B8</span></span></button>
+          </div>
+
+          <div class="section-title">Kernpunten</div>
+          <ul class="clean-list">
+            <li><strong>3&times;45&nbsp;cm (alle 60d):</strong> één rustig, vlak front (met <code>16&nbsp;cm</code> hoekpaneel &amp; vloerstopper).</li>
+            <li><strong>Slanke medicijnkast 18d&times;40h (H&nbsp;160–200):</strong> <code>68&nbsp;cm</code> onder / <code>48&nbsp;cm</code> boven vrij.</li>
+            <li><strong>Licht saliegroen (<code>#9BA889</code>)</strong> &amp; 4 SVG-tekeningen op schaal <code>1 cm = 2 px</code>.</li>
+          </ul>
+
+          <a class="color-match-cta" href="kleuren.html#match-alt-23">
+            <span>Maatkasten Online: <strong>Natural Sage / Industrial Green + Essential Oak</strong></span>
+            <span>&rarr;</span>
+          </a>
+        </div>
+      </article>
+
+    </section>
+
+    <div class="note-box">
+      <strong>Maatvoering &amp; volgende stap:</strong>
+      In <code>Afmetingen.md</code> is de binnenmaat <strong>209 &times; 325&nbsp;cm</strong> terwijl de deursegmenten optellen tot <strong>328&nbsp;cm</strong>;
+      meet vóór bestelling exact na met een lasermeter. Alle 8 eerdere brainstormvoorstellen (zonder SVG-plannen) staan in <a href="fase-1.html"><strong>Fase 1</strong></a>.
+      De 24 officiële decors en proefstalen van Maatkasten Online staan op de <a href="kleuren.html"><strong>kleurenkeuzepagina</strong></a>.
+    </div>
+
+    <footer>
+      <div>Berging / Wasplaats Ontwerp 2027 &middot; Gepubliceerde galerij op GitHub Pages (<code>docs/</code>)</div>
+      <div>Bron: <code>github.com/IvanBelis/berging2027</code> (branch <code>main</code> / <code>/docs</code>)</div>
+    </footer>
+  </main>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Afbeelding op volledig scherm">
+    <button type="button" class="lb-btn lb-close" id="lb-close" aria-label="Sluiten">&times;</button>
+    <button type="button" class="lb-btn lb-prev" id="lb-prev" aria-label="Vorige afbeelding">&#8249;</button>
+    <button type="button" class="lb-btn lb-next" id="lb-next" aria-label="Volgende afbeelding">&#8250;</button>
+    <div class="lb-inner">
+      <img class="lb-media" id="lb-img" src="" alt="">
+      <div class="lb-caption">
+        <span id="lb-text"></span>
+        <span class="lb-counter" id="lb-counter"></span>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    const galleries = {
+      "1": [
+        { src: "fase-2/alternatief-1/impressie-1.jpg", caption: "Alternatief 1 (Mistblauw & Essen + Hogere Medicijnkast): indeling Alt 3 (3×45, 60d), medicijnkast 18d×50h (H 145–195)" }
+      ],
+      "2": [
+        { src: "fase-2/alternatief-2/impressie-1.jpg", caption: "Alternatief 2 (Olijfgroen Laag + Zwevende Plank): 2 hoge kasten (2×50, 60d), ruimere 106×76 cm hoek & zwevende plank" }
+      ],
+      "3": [
+        { src: "fase-2/alternatief-3/impressie-1.png", caption: "Alternatief 3 (Licht Saliegroen Laag + Medicijnkast): 3×45 (60d), medicijnkast 18d×40h (H 160–200) & licht saliegroen #9BA889" },
+        { src: "fase-2/alternatief-3/aanzicht-garagemuur.svg", caption: "Alternatief 3: Vooraanzicht Garagemuur (325 × 248 cm, vloerniveau H 92, medicijnkast 18d×40h op H 160–200, 68 cm onder / 48 cm boven)" },
+        { src: "fase-2/alternatief-3/aanzicht-blinde-muur.svg", caption: "Alternatief 3: Vooraanzicht Blinde muur (3×45 cm alle 60d in één vlak, 16 cm hoekpaneel, 70d vs 18d diepte)" },
+        { src: "fase-2/alternatief-3/aanzicht-buitenmuur.svg", caption: "Alternatief 3: Vooraanzicht Buitenmuur (extra licht saliegroene kast 75×50 cm, enkele glazen buitendeur, open kast)" },
+        { src: "fase-2/alternatief-3/plattegrond.svg", caption: "Alternatief 3: Plattegrond op schaal (1 cm = 2 px, 209 × 325 cm, gestippelde medicijnkast 18d)" }
+      ]
+    };
+
+    const currentIndex = { "1": 0, "2": 0, "3": 0 };
+
+    function selectThumb(altId, index) {
+      const items = galleries[altId];
+      if (!items || !items[index]) return;
+      currentIndex[altId] = index;
+
+      const heroFrame = document.querySelector('.hero-frame[data-alt="' + altId + '"]');
+      const heroImg = document.getElementById("hero-img-" + altId);
+      const heroCap = document.getElementById("hero-cap-" + altId);
+      const isSvg = items[index].src.endsWith(".svg");
+      heroImg.src = items[index].src;
+      heroImg.alt = items[index].caption;
+      heroFrame.classList.toggle("is-svg", isSvg);
+      heroCap.textContent = items[index].caption;
+
+      const thumbContainer = document.querySelector('.thumbs[data-alt="' + altId + '"]');
+      if (thumbContainer) {
+        thumbContainer.querySelectorAll(".thumb-btn").forEach((btn) => {
+          btn.classList.toggle("active", Number(btn.dataset.index) === index);
+        });
+      }
+    }
+
+    document.querySelectorAll(".thumbs").forEach((group) => {
+      const altId = group.dataset.alt;
+      group.querySelectorAll(".thumb-btn").forEach((btn) => {
+        btn.addEventListener("click", () => selectThumb(altId, Number(btn.dataset.index)));
+      });
+    });
+
+    const lightbox = document.getElementById("lightbox");
+    const lbImg = document.getElementById("lb-img");
+    const lbText = document.getElementById("lb-text");
+    const lbCounter = document.getElementById("lb-counter");
+    let lbAlt = "1";
+    let lbIdx = 0;
+
+    function openLightbox(altId, index) {
+      lbAlt = altId;
+      lbIdx = index;
+      updateLightbox();
+      lightbox.classList.add("open");
+    }
+
+    function closeLightbox() { lightbox.classList.remove("open"); }
+
+    function updateLightbox() {
+      const items = galleries[lbAlt];
+      const item = items[lbIdx];
+      lbImg.src = item.src;
+      lbImg.alt = item.caption;
+      lbText.textContent = item.caption;
+      lbCounter.textContent = "(" + (lbIdx + 1) + " / " + items.length + ")";
+    }
+
+    function stepLightbox(delta) {
+      const items = galleries[lbAlt];
+      lbIdx = (lbIdx + delta + items.length) % items.length;
+      updateLightbox();
+    }
+
+    document.querySelectorAll(".hero-frame").forEach((frame) => {
+      frame.addEventListener("click", () => openLightbox(frame.dataset.alt, currentIndex[frame.dataset.alt]));
+      frame.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openLightbox(frame.dataset.alt, currentIndex[frame.dataset.alt]);
+        }
+      });
+    });
+
+    document.getElementById("lb-close").addEventListener("click", closeLightbox);
+    document.getElementById("lb-prev").addEventListener("click", () => stepLightbox(-1));
+    document.getElementById("lb-next").addEventListener("click", () => stepLightbox(1));
+    lightbox.addEventListener("click", (e) => { if (e.target === lightbox) closeLightbox(); });
+
+    document.addEventListener("keydown", (e) => {
+      if (!lightbox.classList.contains("open")) return;
+      if (e.key === "Escape") closeLightbox();
+      if (e.key === "ArrowLeft") stepLightbox(-1);
+      if (e.key === "ArrowRight") stepLightbox(1);
+    });
+
+    const toast = document.getElementById("toast");
+    let toastTimer = null;
+
+    function showToast(msg) {
+      toast.textContent = msg;
+      toast.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 1800);
+    }
+
+    document.querySelectorAll(".swatch").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const hex = btn.dataset.hex;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(hex).then(() => showToast("Gekopieerd: " + hex)).catch(() => showToast("Kleurcode: " + hex));
+        } else {
+          showToast("Kleurcode: " + hex);
+        }
+      });
+    });
+  </script>
+</body>
+</html>
