@@ -28,6 +28,30 @@
 
 *Extra sfeerimpressie vanaf de glazen buitendeur (`impressie-2.jpg`, gegenereerd met Google Flow): links schuin de 2-deurs `80 × 55` hoge kast met **Pure messing grepen**, centraal de **open L-hoekkast zonder deuren (2 schappen links & smalle `~38 cm` opening rechts naast droogkast)** onder het doorlopende eiken werkblad met **1 zwevende plank (`105 cm`)** en messing handdoekstang (`60 cm`), zonder bovenste plank of prikbord, en rechts de vlakke, egale Garagemuur met de **greeploze `124 × 50 × 20` medicijnkast** (zonder LED) en garagedeur.*
 
+### 1.3 Variant: Doorlopende eiken L-plank onder `105 × 40 × 20 cm` 3-deurs hangkast (`impressie-4-l-plank.jpg`)
+
+![Finale versie — variant doorlopende eiken L-plank onder 105×40×20 cm 3-deurs hangkast](impressie-4-l-plank.jpg)
+
+*Vergelijkingsvariant op basis van `impressie-2.jpg` (Google Flow): de zwevende eiken plank (`H 150 cm`) loopt in één **L-vorm de hoek om langs de Garagemuur** (tot `~15 cm` voor het garagedeurkozijn), met daarop een lagere, slankere **greeploze 3-deurs hangkast (`105 × 40 × 20 cm`, `3 × 35 cm`, géén LED)**. **MKO-check:** een zwevende wandplank zit niet standaard in de webshop, maar extra losse **`36 mm` (of `18 mm`) panelen/tabletten in Essential Oak Naturel** kunnen bij een kastbestelling via `info@maatkastenonline.be` mee besteld worden (max. `277 cm`, L-vorm als **2 rechte delen** koud tegen elkaar, **zonder** blinde wanddragers — die voorzie je zelf, of extern in massief/fineer eik). *(De tekeningen en maattabellen hieronder tonen nog de oorspronkelijke `124 cm` 3-deurs versie.)**
+
+### 1.4 Variant: Eiken L-plank tot tegen `105 × 40 × 20 cm` 3-deurs hangkast (`impressie-4b-l-plank-tot-kast.jpg`)
+
+![Finale versie — variant eiken L-plank tot tegen 105×40×20 cm 3-deurs hangkast](impressie-4b-l-plank-tot-kast.jpg)
+
+*Vergelijkingsvariant op basis van `impressie-4-l-plank.jpg` (Google Flow): de zwevende eiken L-plank (`H 150 cm`, zelfde `20 cm` diepte) stopt **strak tegen de linkerzijkant van de hangkast**, dus zónder houten plank onder de hangkast of uitsteeksel rechts. De **onderkant van de L-plank en de onderkant van de hangkast liggen op één strakke, ononderbroken horizontale lijn** (`H 150 cm`), zodat de 3-deurs hangkast (`105 × 40 × 20 cm`, `3 × 35 cm`, greeploos, géén LED) en de plank één rustig geheel vormen en het korte rechter plankdeel (`~105 cm`) ook stevig tegen de kastzijwand verankerd kan worden.*
+
+### 1.5 Variant: Losse `105 × 40 × 20 cm` hangkast met 3 slanke deuren (`impressie-5-hangkast-105-3d.jpg`)
+
+![Finale versie — variant losse 105×40×20 cm hangkast met 3 slanke deuren](impressie-5-hangkast-105-3d.jpg)
+
+*Vergelijkingsvariant op basis van `impressie-2.jpg` (Google Flow): de `124 × 50 cm` hangkast is vervangen door een lagere, smallere **greeploze 3-deurs hangkast (`105 × 40 × 20 cm`, `3 × 35 cm` deuren, géén LED)**, gecentreerd boven droogkast en wasmachine met **`~15 cm` vrije muur** naast het garagedeurkozijn en onderaan uitgelijnd met de zwevende plank op de Blinde muur. **MKO-check:** rechtstreeks configureerbaar in de plafondkast-configurator (live grenzen: `B 35–800 cm`, `H 35–140 cm`, `D 16–60 cm`).*
+
+### 1.6 Variant: Losse `116 × 40 × 20 cm` hangkast met 4 smalle deuren (`impressie-6-hangkast-4d.jpg`)
+
+![Finale versie — variant losse 116×40×20 cm hangkast met 4 smalle deuren](impressie-6-hangkast-4d.jpg)
+
+*Vergelijkingsvariant op basis van `impressie-2.jpg` (Google Flow): **greeploze 4-deurs hangkast (`116 × 40 × 20 cm`, `4 × 29 cm` deuren, géén LED)**, gecentreerd boven de toestellen zodat de middennaad exact doorloopt boven de tussenstijl (2 smalle deurtjes per toestel), met **`~10 cm` vrije muur** naast het garagedeurkozijn en onderaan uitgelijnd met de zwevende plank. **MKO-check:** live bevestigd in de Maatkasten Online plafondkast-configurator (`116 × 40 × 20 cm`, `Vrijstaand`, `min="2"` / `max="4"` indelingen = 2 dubbele modules / **4 deuren** toegestaan).*
+
 ---
 
 ## 2. Schaaltekeningen in SVG (`1 cm = 2 px`, `1:50` bij 100%)
