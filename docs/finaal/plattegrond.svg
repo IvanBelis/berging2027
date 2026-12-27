@@ -11,7 +11,7 @@
 
   <rect width="760" height="920" fill="#FBF8F3"/>
   <text x="329" y="30" text-anchor="middle" font-size="17.5" font-weight="700" fill="#2E2D24">Finale Versie: "Natural Sage &amp; Essential Oak Naturel"</text>
-  <text x="329" y="49" text-anchor="middle" font-size="9.9" fill="#6A5F53">Bovenaanzicht · 1 cm = 2 px · 208,5×325 cm · open L-hoekkast (2 schappen, geen deuren) · Pure messing · medicijnkast 124×20×50</text>
+  <text x="329" y="49" text-anchor="middle" font-size="9.6" fill="#6A5F53">Bovenaanzicht · 1 cm = 2 px · 208,5×325 cm · open L-hoekkast (45 cm open, 2 vakken) · L-plank + hangkast 105×20×40 (3d)</text>
 
   <!-- Vloer (warm greige basis #EFE8DC) -->
   <rect x="120" y="100" width="417" height="650" fill="#EFE8DC"/>
@@ -28,36 +28,38 @@
     <line x1="120" y1="700" x2="537" y2="700"/>
   </g>
 
-  <!-- ===== 1. HOGE KAST NAAST HOEKKAST (x = 0..80 cm, y = 0..55 cm -> X=120..280, Y=100..210, 2 deuren à 40 cm, Pure messing) ===== -->
-  <rect x="120" y="100" width="160" height="110" fill="#ABA895" stroke="#73705E" stroke-width="1.5"/>
-  <line x1="200" y1="100" x2="200" y2="210" stroke="#73705E" stroke-width="1.1"/>
+  <!-- ===== 1. VERBREDE HOGE KAST NAAST HOEKKAST (x = 0..98,5 cm, y = 0..55 cm -> X=120..317, Y=100..210, 2 deuren à 49,25 cm, Pure messing) ===== -->
+  <rect x="120" y="100" width="197" height="110" fill="#ABA895" stroke="#73705E" stroke-width="1.5"/>
+  <line x1="218.5" y1="100" x2="218.5" y2="210" stroke="#73705E" stroke-width="1.1"/>
   <!-- 2 Pure messing handgrepen (20 cm verticaal, bovenaanzicht profiel op voorrand Y=210) -->
-  <rect x="192" y="209" width="4" height="4.5" rx="1" fill="#C6A45B" stroke="#8C6F32" stroke-width="0.6"/>
-  <rect x="204" y="209" width="4" height="4.5" rx="1" fill="#C6A45B" stroke="#8C6F32" stroke-width="0.6"/>
-  <text x="200" y="141" text-anchor="middle" font-size="8.8" font-weight="700" fill="#2E2D24">HOGE KAST</text>
-  <text x="200" y="154" text-anchor="middle" font-size="7.6" fill="#454337">80×55 · H 248</text>
-  <text x="200" y="166" text-anchor="middle" font-size="6.8" fill="#454337">2 deuren (2×40)</text>
-  <text x="200" y="177" text-anchor="middle" font-size="6.4" font-weight="600" fill="#7D5E3C">Pure messing grepen</text>
+  <rect x="210.5" y="209" width="4" height="4.5" rx="1" fill="#C6A45B" stroke="#8C6F32" stroke-width="0.6"/>
+  <rect x="222.5" y="209" width="4" height="4.5" rx="1" fill="#C6A45B" stroke="#8C6F32" stroke-width="0.6"/>
+  <text x="218.5" y="141" text-anchor="middle" font-size="8.8" font-weight="700" fill="#2E2D24">HOGE KAST</text>
+  <text x="218.5" y="154" text-anchor="middle" font-size="7.6" fill="#454337">98,5×55 · H 248</text>
+  <text x="218.5" y="166" text-anchor="middle" font-size="6.8" fill="#454337">2 deuren (2×49,3)</text>
+  <text x="218.5" y="177" text-anchor="middle" font-size="6.4" font-weight="600" fill="#7D5E3C">Pure messing grepen</text>
 
-  <!-- ===== 2. OPEN L-VORMIGE HOEKKAST ZONDER DEUREN (Links: 128,5×55, Rechts: 95×65, H 90, 2 schappen) ===== -->
-  <polygon points="280,100 537,100 537,290 407,290 407,210 280,210" fill="#C5A27A" stroke="#7D5E3C" stroke-width="1.5"/>
+  <!-- ===== 2. OPEN L-VORMIGE HOEKKAST ZONDER DEUREN (Links: 110×55, Rechts: 95×65, H 90, 2 vakken / 1 middenplank) ===== -->
+  <polygon points="317,100 537,100 537,290 407,290 407,210 317,210" fill="#C5A27A" stroke="#7D5E3C" stroke-width="1.5"/>
 
-  <!-- Gestippelde open voorranden (géén deuren, 2 schappen!) -->
-  <line x1="280" y1="210" x2="407" y2="210" stroke="#73705E" stroke-width="2.2" stroke-dasharray="4,2.5"/>
+  <!-- Gestippelde open voorranden (géén deuren, 2 vakken!) -->
+  <line x1="317" y1="210" x2="407" y2="210" stroke="#73705E" stroke-width="2.2" stroke-dasharray="4,2.5"/>
   <line x1="407" y1="210" x2="407" y2="290" stroke="#73705E" stroke-width="2.2" stroke-dasharray="4,2.5"/>
-  <text x="343.5" y="222" text-anchor="middle" font-size="6.3" font-weight="700" fill="#2E2D24">63,5 open · 2 schappen</text>
+  <text x="362" y="222" text-anchor="middle" font-size="6.2" font-weight="700" fill="#2E2D24">45 open · 2 vakken</text>
   <text x="398" y="250" text-anchor="middle" font-size="5.6" font-weight="700" fill="#2E2D24" transform="rotate(-90 398 250)">~38 open</text>
 
-  <!-- 1 zwevende Essential Oak Naturel plank (105 cm = 210 px -> X=303..513) -->
-  <rect x="303" y="103" width="210" height="14" fill="none" stroke="#FBF8F3" stroke-width="0.9" stroke-dasharray="3,2" opacity="0.92"/>
-  <!-- Enkele bronzen/messing handdoekstang onder de plank (60 cm = 120 px -> X=348..468) -->
-  <line x1="348" y1="122" x2="468" y2="122" stroke="#C6A45B" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Zwevende Essential Oak Naturel L-plank (20 cm diep = 40 px: 110 cm Blinde muur + 105 cm Garagemuur, H 150) -->
+  <polygon points="317,100 537,100 537,310 497,310 497,140 317,140" fill="none" stroke="#FBF8F3" stroke-width="1.2" stroke-dasharray="4,2.5" opacity="0.95"/>
+  <!-- Messing handdoekstang onder deel 1 (Blinde muur, 60 cm = 120 px -> X=347..467) -->
+  <line x1="347" y1="120" x2="467" y2="120" stroke="#C6A45B" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Optionele 2e messing droogstaaf onder deel 2 (Garagemuur, ~50 cm = 100 px -> Y=175..275) -->
+  <line x1="517" y1="175" x2="517" y2="275" stroke="#C6A45B" stroke-width="2.4" stroke-dasharray="4,2.5" stroke-linecap="round"/>
 
   <!-- Labels open L-hoekkast -->
-  <text x="415" y="155" text-anchor="middle" font-size="8.4" font-weight="700" fill="#FBF8F3">OPEN L-HOEKKAST</text>
-  <text x="415" y="167" text-anchor="middle" font-size="7.1" font-weight="600" fill="#F5F1E8">Links 128,5×55 · Rechts 95×65</text>
-  <text x="415" y="179" text-anchor="middle" font-size="6.8" fill="#F5F1E8">H 90 · 2 schappen · géén deuren</text>
-  <text x="415" y="191" text-anchor="middle" font-size="6.1" fill="#F5F1E8">1 plank 105 · stang 60</text>
+  <text x="415" y="159" text-anchor="middle" font-size="8.0" font-weight="700" fill="#FBF8F3">OPEN L-HOEKKAST</text>
+  <text x="415" y="171" text-anchor="middle" font-size="6.8" font-weight="600" fill="#F5F1E8">Links 110×55 · Rechts 95×65</text>
+  <text x="415" y="182" text-anchor="middle" font-size="6.5" fill="#F5F1E8">H 90 · 2 vakken · géén deuren</text>
+  <text x="415" y="193" text-anchor="middle" font-size="5.9" fill="#F5F1E8">L-plank 110+105 · stang 60 (+50 opt.)</text>
 
   <!-- ===== 3. LAGE WASKAST GARAGEMUUR (B 126,4 × H 90 × D 65 -> X=407..537, Y=290..542.8) ===== -->
   <rect x="407" y="290" width="130" height="252.8" fill="#ABA895" stroke="#73705E" stroke-width="1.5"/>
@@ -81,11 +83,15 @@
   <!-- Scheidingslijn tussen droogkast & wasmachine -->
   <line x1="407" y1="416.4" x2="527" y2="416.4" stroke="#73705E" stroke-width="1.4"/>
 
-  <!-- ===== 4. MEDICIJNKAST (B 124 × H 50 × D 20, H 145–195, gecentreerd op y=96,2..220,2 -> X=497..537, Y=292.4..540.4) ===== -->
-  <rect x="497" y="292.4" width="40" height="248" fill="#2E2D24" fill-opacity="0.10" stroke="#2E2D24" stroke-width="1.4" stroke-dasharray="5,3"/>
-  <line x1="497" y1="375.1" x2="537" y2="375.1" stroke="#2E2D24" stroke-width="0.8" stroke-dasharray="2,2" opacity="0.55"/>
-  <line x1="497" y1="457.7" x2="537" y2="457.7" stroke="#2E2D24" stroke-width="0.8" stroke-dasharray="2,2" opacity="0.55"/>
-  <text x="507" y="416" text-anchor="middle" font-size="5.9" font-weight="700" fill="#2E2D24" transform="rotate(90 507 416)">medicijnkast 124×20×50 (H 145–195 · 3d)</text>
+  <!-- ===== 4. 3-DEURS HANGKAST (B 105 × D 20 × H 40, H 150–190, y = 105..210 -> X=497..537, Y=310..520) ===== -->
+  <rect x="497" y="310" width="40" height="210" fill="#2E2D24" fill-opacity="0.10" stroke="#2E2D24" stroke-width="1.4" stroke-dasharray="5,3"/>
+  <line x1="497" y1="380" x2="537" y2="380" stroke="#2E2D24" stroke-width="0.8" stroke-dasharray="2,2" opacity="0.55"/>
+  <line x1="497" y1="450" x2="537" y2="450" stroke="#2E2D24" stroke-width="0.8" stroke-dasharray="2,2" opacity="0.55"/>
+  <text x="507" y="415" text-anchor="middle" font-size="5.6" font-weight="700" fill="#2E2D24" transform="rotate(90 507 415)">hangkast 105×20×40 (H 150–190 · 3d)</text>
+
+  <!-- 15 cm vrije wand tussen hangkast en garagedeurkozijn (y 210..225 -> Y=520..550) -->
+  <line x1="544" y1="520" x2="544" y2="550" stroke="#3A5A7A" stroke-width="0.9"/>
+  <text x="533" y="534" text-anchor="end" font-size="5.3" font-weight="700" fill="#3A5A7A">15 vrij</text>
 
   <!-- Voetregel lage waskast -->
   <rect x="409" y="525" width="116" height="14" rx="3" fill="#9E9B88" opacity="0.96"/>
@@ -181,8 +187,8 @@
   <!-- ===== MATEN ===== -->
   <g font-size="8.4" fill="#3A5A7A" text-anchor="middle">
     <line x1="120" y1="64" x2="537" y2="64" stroke="#3A5A7A" stroke-width="0.8"/>
-    <text x="200" y="61">80 (hoge kast 55d)</text>
-    <text x="408.5" y="61">128,5 (open hoekkast links 55d)</text>
+    <text x="218.5" y="61">98,5 (hoge kast 55d)</text>
+    <text x="427" y="61">110 (open hoekkast links 55d)</text>
 
     <line x1="90" y1="100" x2="90" y2="750" stroke="#3A5A7A" stroke-width="0.8"/>
     <g text-anchor="end">
@@ -198,13 +204,14 @@
     <text x="616" y="105" text-anchor="start">0</text>
     <text x="616" y="195" text-anchor="start">open hoek 0–95 (95)</text>
     <text x="616" y="416" text-anchor="start">waskast 95–221,4 (126,4)</text>
-    <text x="616" y="547" text-anchor="start">vrij 3,6</text>
+    <text x="616" y="527" text-anchor="start">hangkast 105–210 (15 vrij)</text>
+    <text x="616" y="547" text-anchor="start">waskast vrij 3,6</text>
     <text x="616" y="650" text-anchor="start">garagedeur 225–322</text>
     <text x="616" y="748" text-anchor="start">325 (3 eind*)</text>
   </g>
 
   <!-- ===== LEGENDE ===== -->
-  <g transform="translate(55,820)" font-size="8.8" fill="#4A4036">
+  <g transform="translate(55,820)" font-size="8.6" fill="#4A4036">
     <rect x="0" y="0" width="650" height="88" rx="8" fill="#FFFFFF" stroke="#D6CCBC"/>
     <rect x="14" y="12" width="16" height="12" fill="#ABA895" stroke="#73705E"/><text x="36" y="22">Natural Sage (NCS S3005-G80Y)</text>
     <rect x="218" y="12" width="16" height="12" fill="#C5A27A" stroke="#7D5E3C"/><text x="240" y="22">Essential Oak Naturel</text>
@@ -212,11 +219,11 @@
     <rect x="556" y="12" width="16" height="12" fill="url(#hatch)" stroke="#7D5E3C"/><text x="577" y="22">5 cm leiding</text>
 
     <rect x="14" y="34" width="16" height="12" fill="#F3E6C9" stroke="#A9773E"/><text x="36" y="44">Te behouden open kast (40×60)</text>
-    <rect x="218" y="34" width="16" height="12" fill="#2E2D24" fill-opacity="0.12" stroke="#2E2D24" stroke-dasharray="3,2"/><text x="240" y="44">Medicijnkast 124×20×50 (greeploos, 3d)</text>
-    <line x1="468" y1="40" x2="484" y2="40" stroke="#73705E" stroke-width="2" stroke-dasharray="4,2"/><text x="490" y="44">Open hoek (2 schappen)</text>
+    <rect x="218" y="34" width="16" height="12" fill="#2E2D24" fill-opacity="0.12" stroke="#2E2D24" stroke-dasharray="3,2"/><text x="240" y="44">Hangkast 105×20×40 (greeploos, 3d)</text>
+    <line x1="468" y1="40" x2="484" y2="40" stroke="#73705E" stroke-width="2" stroke-dasharray="4,2"/><text x="490" y="44">Open hoek (2 vakken)</text>
 
     <line x1="14" y1="60" x2="30" y2="60" stroke="#C47A5A" stroke-width="1.8" stroke-dasharray="4,3"/><text x="36" y="64">Deurzwaai (#C47A5A)</text>
-    <text x="180" y="64" font-size="8.2" fill="#4A4036">Blinde muur: 80 + 128,5 = 208,5 cm · Buitenmuur: 55 + 8 + 104 + 38 + 80 + 40 = 325 cm</text>
-    <text x="14" y="80" font-size="8.1" fill="#7A6E60">Garagemuur: 95 + 126,4 + 3,6 + 97 + 3 = 325 cm. Wasmachine &amp; droger op vloerniveau (H 90). *6 cm in deursom 328 cm.</text>
+    <text x="180" y="64" font-size="8.0" fill="#4A4036">Blinde muur: 98,5 + 110 = 208,5 cm · Buitenmuur: 55 + 8 + 104 + 38 + 80 + 40 = 325 cm</text>
+    <text x="14" y="80" font-size="7.9" fill="#7A6E60">Garagemuur: 95 + 126,4 + 3,6 + 97 + 3 = 325 cm · L-plank 110+105 cm (H 150) · 2e droogstaaf (50 cm) optioneel · *6 in 328.</text>
   </g>
 </svg>
